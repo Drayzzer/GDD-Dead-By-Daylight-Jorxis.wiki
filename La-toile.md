@@ -4,6 +4,7 @@ La toile se présente au joueur sous la forme d'une **arborescence** avec plusie
 
 <img width="700" height="646" alt="Capture d&#39;écran 2026-09-11 111939" src="https://github.com/user-attachments/assets/e8bb2721-d8da-447e-9623-6934979f8f5b" />
 
+
 **Chaque personnage** a une **toile** qui lui est **spécifique**, et la toile **augmente** de **niveau** à chaque **arborescence complétée**, du niveau **1 à 50**.
 
 <img width="700" height="784" alt="Capture d&#39;écran 2026-09-11 113011" src="https://github.com/user-attachments/assets/8e69cd87-13ad-415b-aaff-7633522e82a6" />
@@ -15,6 +16,7 @@ Plus le **niveau** de toile est **élevé**, plus la toile contient de **récomp
 <img width="700" height="793" alt="Capture d&#39;écran 2026-09-11 114407" src="https://github.com/user-attachments/assets/f774bcbb-95fd-4477-90c7-3f9084e6dc47" />
 
 En comparaison, la toile de niveau 1 de Mikaela Reid est bien dégarnie.
+
 
 Lorsque l'on échange des récompenses dans la toile, l'entité en bloquera d'autre au fur et à mesure que l'on progresse dans l'arborescence.
 
@@ -34,7 +36,9 @@ Les **niveaux** de **prestige** sont répartis du **niveau 0** au **niveau 100**
 <img width="363" height="90" alt="Capture d&#39;écran 2026-09-11 121113" src="https://github.com/user-attachments/assets/7470d0e6-b447-45cc-8cad-46326caab415" />
 <img width="363" height="90" alt="Capture d&#39;écran 2026-09-11 120618" src="https://github.com/user-attachments/assets/83bf5fc9-4f9c-4fa7-ba50-ccf5f0574d75" />
 
-Le joueur est récompensé lorsqu'il débloque les niveaux de prestiges 1,2,3,4,5,6,7,8,9,25,50,75 et 100.
+
+Le joueur est récompensé lorsqu'il débloque les niveaux de prestiges 1, 2, 3, 4, 5, 6, 7, 8, 9, 25, 50, 75 et 100.
+
 <img width="1419" height="213" alt="Capture d&#39;écran 2026-09-11 121733" src="https://github.com/user-attachments/assets/cd386e7f-56e1-426a-ac30-fcaa53768766" />
 <img width="1367" height="210" alt="Capture d&#39;écran 2026-09-11 121747" src="https://github.com/user-attachments/assets/2fc92282-70c9-4971-adea-ef0a0616cc24" />
 
