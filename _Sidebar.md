@@ -8,6 +8,7 @@
 1. [Ressources](https://github.com/Drayzzer/GDD-Dead-By-Daylight-Jorxis/wiki/Ressources)
 1. [Profil de joueur](https://github.com/Drayzzer/GDD-Dead-By-Daylight-Jorxis/wiki/Profil-de-joueur)
 1. [Toile](https://github.com/Drayzzer/GDD-Dead-By-Daylight-Jorxis/wiki/La-toile)
+   1. [Niveaux de la toile](https://github.com/Drayzzer/GDD-Dead-By-Daylight-Jorxis/wiki/La-toile#niveaux-de-la-toile)
 1. [Camera tueur](https://github.com/Drayzzer/GDD-Dead-By-Daylight-Jorxis/wiki/Camera-tueur)
 1. [Controller tueur](https://github.com/Drayzzer/GDD-Dead-By-Daylight-Jorxis/wiki/Controller-tueur)
 1. [Character tueur](https://github.com/Drayzzer/GDD-Dead-By-Daylight-Jorxis/wiki/Character-tueur)
