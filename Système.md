@@ -1,5 +1,105 @@
 # Tueurs
 
+Le tueur doit regarder autour lui afin de repérer des traces rouges au sol puis s'il vois un survivant courir, il le chase/poursuit puis le tueur doit toucher 2 fois pour mettre a terre Un survivant quand le tueur porte un coup, il a une recovery qui le ralentis qui permet au survivant de reprendre un peu d'avance. Au bout de 2 coups le survivant est a terre et Le tueur dois le porter afin de l'accrocher a un crochet et doit répéter ça jusqu'à tuer tout le monde.
 
+<img width="500" height="300" alt="image" src="https://github.com/user-attachments/assets/98c20e72-b16d-4bc0-a7c1-53139f763ae4" />
+
+Pour ralentir la progression des joueurs, le tueur peut casser des générateurs ce qui provoquera une régression de la progression du générateur.
+
+<img width="500" height="300" alt="image" src="https://github.com/user-attachments/assets/761b8ac1-196f-4fe3-9602-38a49e174c45" />
+
+
+## crochet  
+
+Quand un tueur met a terre un survivant il dois le transporter jusqu'à un crochet.
+
+<img width="500" height="300" alt="image" src="https://github.com/user-attachments/assets/cc4a2cce-6323-4fee-9e7f-9c20fab7d657" />
+
+Quand un joueur est accroché il a 2 phase : 
+
+- La première le joueur accroché sera passif et verra une jauge qui s'affiche descendre, si on ne le libère pas avant il passera en phase 2. A l'inverse si on le libère il ne passera pas en phase 2 jusqu'à qu'il se fait accroché de nouveau par le tueur.
+
+<img width="500" height="300" alt="image" src="https://github.com/user-attachments/assets/c79dfd71-c0be-4010-90e1-9588dc7473fa" />
+<img width="500" height="300" alt="image" src="https://github.com/user-attachments/assets/c2ea73f4-98a1-4571-9e6f-3758d559c18a" />
+
+- La deuxième phase le joueur sera soumis régulièrement a des skillchecks, la jauge descend peu importe si on réussi ou non mais la vitesse va varier si on réussi nos skillchecks elle descendra lentement et a l'inverse si on les rate ca accentuera la vitesse de progression de la jauge.
+
+<img width="500" height="300" alt="image" src="https://github.com/user-attachments/assets/5f4c5b6a-d860-44f7-aa80-6c3b43e6d11a" />
+
+- Si personne vient décroché le joueur alors il mourra et si on vient le sauver alors il pourra continuer la partie jusqu'à qu'il se fasse accroché une troisième fois.
+
+si un tueur met a terre un survivant mais qu'il ne le porte pas alors le joueur aura une jauge qui descendra et les survivants pourront venir le sauver. Si personne vient relever le survivant a terre jusqu'à que la barre se vide totalement, alors il meurt et le tueur ne gagnera pas de point a la fin de la partie.
 
 # Survivants
+
+En tant que survivant, les joueurs doivent réparer 5 générateurs quand c'est fait 2 portes de sortie sont alimenté et peuvent s'ouvrir.
+Les joueurs doivent coopérer en (réparant les générateurs a plusieurs, soignant ses alliés, décrochant ses alliés du crochet) 
+
+Un joueur a 3 états de santé; 
+
+- En plein santé : 
+- Blessé : émet des gémissement de douleurs que le tueur peut entendre, laisse des flaques de sang derrière eux, animation de marche différentes, peut se soigner via une trousse de soin, une compétence précise ou par ses alliés.
+- A terre : rampe au sol, barre de revive qui se remplis tout seul quand le joueur ne bouge pas jusqu'a 90% et se bloque.
+
+peut bénéficier d'états spéciaux. 
+
+## Générateur 
+
+Un générateur se répare plus ou moins rapidement en fonction du nombre de joueurs sur le générateur;
+
+- 1 joueur : 90 secondes
+- 2 joueurs : 53 secondes
+- 3 joueurs : 43 secondes
+- 4 joueurs : 41 secondes 
+
+peut être améliorer via des compétences ou objets.
+
+## Porte de sortie 
+
+La porte de sortie met 20 secondes a s'ouvrir.
+
+Peut être améliorer via des compétences.
+
+## Soigner des alliés
+
+soigner des alliés peut se faire plus ou moins rapidement en fonction du nombre de joueurs soignant la personne mais contrairement au générateur il ne peut pas avoir plus de 2 personnes qui soignent la même personne ;
+
+1 joueur : 16 secondes 
+2 joueurs : 8 secondes 
+
+peut être améliorer via des compétences ou objets.
+
+## Obstacles 
+
+Dans dead by daylight il y a 2 sortes d'obstacles
+
+- Palettes en bois : obstacle que le joueur peut faire tomber (provoque du bruit) et si ca tombe au moment ou le tueur passe devant ca le stunt ce qui réduira grandement son champ de vision et le ralentira énormément. 
+
+<img width="500" height="300" alt="image" src="https://github.com/user-attachments/assets/63f67652-9084-45f7-a0bb-9d1e3390da22" />
+
+Le tueur peut casser la palette ce qui aura pour cause de le ralentir (il mettra 2.3 secondes).
+
+- Fenêtres : Le joueur peut traverse une fenêtre, de 3 manières différentes;
+
+  - En courant droit devant ce qui aura pour effet de traverser rapidement la fenêtre ce qui provoquera du bruit (fast vault, 0.5 secondes).
+  - En courant sur le coté ce qui aura pour effet d'avoir de traverser a vitesse moyenne ce qui provoquera du bruit (même animation que celle en marchant mais en plus rapide) (médium vault, 0.9 secondes).
+  - En marchant vers la fenêtre ce qui ne provoquera pas de bruit (slow vault, 1.5 secondes).
+
+le tueur aussi peut traverser une fenêtre, il mettra 1.7 secondes.
+
+- Palette déjà renverser de 2 manières différentes;
+
+  -  En courant vers la palette peu importe la direction ce qui aura pour effet de traverser rapidement la palette ce qui provoque du bruit (fast vault 1.1 secondes).
+  -  En marchant vers la fenêtre ce qui ne provoque pas de bruit (2 secondes).
+
+le tueur met 2.3 secondes a casser la palette
+
+## Bruits 
+
+Les bruits dans Dead by daylight sont très important si un survivant rate un skillcheck ou traverse un obstacle trop rapidement cela va émettre une alerte dans la pov du tueur qui aura une information sur la position du ou des survivants.
+
+Les joueurs ne verront pas mais pourront quand même le comprendre via un feedback sonore pour tout les joueurs proche;
+
+- Un joueur fais un générateur et rate son skillcheck alors le générateur explose.
+- Un joueur soigne un alliées et rate un skillcheck alors le survivant qui se fait soigner pousse un cri.
+- Un joueur qui franchit un obstacle rapidement entendra un bruit particulier et les joueurs aussi pourront l'entendre.
