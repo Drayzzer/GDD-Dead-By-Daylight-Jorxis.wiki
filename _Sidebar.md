@@ -12,6 +12,7 @@
 1. [Controller survivant](https://github.com/Drayzzer/GDD-Dead-By-Daylight-Jorxis/wiki/Controller-survivant)
 1. [Character survivant](https://github.com/Drayzzer/GDD-Dead-By-Daylight-Jorxis/wiki/Character-survivant)
 1. [Level design](https://github.com/Drayzzer/GDD-Dead-By-Daylight-Jorxis/wiki/Level-design)
+1. [Tutoriel](https://github.com/Drayzzer/GDD-Dead-By-Daylight-Jorxis/wiki/Tutoriel)
 1. [Modes spéciaux](https://github.com/Drayzzer/GDD-Dead-By-Daylight-Jorxis/wiki/Modes-sp%C3%A9ciaux)
 1. [Temple des secrets](https://github.com/Drayzzer/GDD-Dead-By-Daylight-Jorxis/wiki/Temple-des-secrets)
 1. [Magasin](https://github.com/Drayzzer/GDD-Dead-By-Daylight-Jorxis/wiki/Magasin)
