@@ -9,10 +9,10 @@ Le jeu consiste a opposé un tueur contre 4 survivants, chacun avec son propre o
 
 - Développeur : Behaviour Interactive et 505 Games ( Mathieu côté (figures majeures de l'équipe) et dave richard ( Directeur créatif du jeu )
 
-- éditeur : Behaviour Interactive
+- Editeur : Behaviour Interactive
 
 - Année de sortie : 14 juin 2016
 
 - Support : Pc, console de salon, console portables et mobiles
 
-- nombres de joueurs : 1 a 5
+- Nombre de joueurs : 1 a 5
