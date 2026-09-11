@@ -93,7 +93,16 @@ Peut être améliorer via des compétences.
 
 ## Trappe
 
+La trappe se découvre a partir du moment où il reste 1 survivant.
 
+La trappe spawn quelque part sur la map de manière aléatoire et émet un bruit sourd ou il faut pencher l'oreille pour l'entendre et un vfx de fumée noir se degage du trou de manière discrète.
+
+Quand elle s'ouvre c'est au plus rapide pour la trouver car si c'est le tueur il pourra fermer la trappe ce qui forcera le survivant a ouvrir les portes de sorties ( même si tout les générateurs n'ont pas était finis ).
+Cependant si le survivant possède l'objet clés alors il pourra ré-ouvrir la trappe et s'enfuir donc gagner la partie.
+
+A l'inverse si c'est le survivant qui trouve la trappe en premier alors la partie se finis.
+
+Si les deux trouvent la trappe en premier. Ca sera le premier qui interagis avec elle pour avoir la priorité.
 
 ## Obstacles 
 
