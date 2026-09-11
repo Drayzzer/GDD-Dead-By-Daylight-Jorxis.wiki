@@ -3,6 +3,7 @@
 1. [Direction artistique](https://github.com/Drayzzer/GDD-Dead-By-Daylight-Jorxis/wiki/D.A.)
 1. [But et Objectif tueur](https://github.com/Drayzzer/GDD-Dead-By-Daylight-Jorxis/wiki/But-et-objectif)
 1. [But et objectif survivant](https://github.com/Drayzzer/GDD-Dead-By-Daylight-Jorxis/wiki/But-et-objectif-Survivant)
+1. [U.I.)(https://github.com/Drayzzer/GDD-Dead-By-Daylight-Jorxis/wiki/U.I.)
 1. [Ressources](https://github.com/Drayzzer/GDD-Dead-By-Daylight-Jorxis/wiki/Ressources)
 1. [Profil de joueur](https://github.com/Drayzzer/GDD-Dead-By-Daylight-Jorxis/wiki/Profil-de-joueur)
 1. [Toile](https://github.com/Drayzzer/GDD-Dead-By-Daylight-Jorxis/wiki/La-toile)
@@ -21,5 +22,5 @@
 1. [Passe de la faille](https://github.com/Drayzzer/GDD-Dead-By-Daylight-Jorxis/wiki/Passe-de-la-faille)
 1. [Quêtes](https://github.com/Drayzzer/GDD-Dead-By-Daylight-Jorxis/wiki/Qu%C3%AAtes)
 1. [Chat](https://github.com/Drayzzer/GDD-Dead-By-Daylight-Jorxis/wiki/Chat)
-
 1. [Jeu mobile](https://github.com/Drayzzer/GDD-Dead-By-Daylight-Jorxis/wiki/Mobile)
+1. [Spin-Offs]
