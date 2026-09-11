@@ -30,3 +30,9 @@ Une fois le **niveau 50 complété**, Le joueur a la possibilité de débloquer 
 
 
 Les **niveaux** de **prestige** sont répartis du **niveau 0** au **niveau 100**.
+
+<img width="363" height="90" alt="Capture d&#39;écran 2026-09-11 121113" src="https://github.com/user-attachments/assets/7470d0e6-b447-45cc-8cad-46326caab415" />
+<img width="353" height="87" alt="Capture d&#39;écran 2026-09-11 120618" src="https://github.com/user-attachments/assets/83bf5fc9-4f9c-4fa7-ba50-ccf5f0574d75" />
+
+
+
