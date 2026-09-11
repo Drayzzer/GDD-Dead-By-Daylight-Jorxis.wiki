@@ -7,8 +7,11 @@ Les tueurs sont aussi (presque) tous en caméra à la première personne.
 
 ### The Trapper
 Rayon de terreur : 
+
 Vitesse de déplacement : 
+
 Taille : 
+
 Pouvoir : 
 
 Image
@@ -17,8 +20,11 @@ Image
 
 ### The Wraith
 Rayon de terreur : 
+
 Vitesse de déplacement : 
+
 Taille : 
+
 Pouvoir : 
 
 Image
@@ -27,8 +33,11 @@ Image
 
 ### The Hillbilly
 Rayon de terreur : 
+
 Vitesse de déplacement : 
+
 Taille : 
+
 Pouvoir : 
 
 Image
@@ -37,8 +46,11 @@ Image
 
 ### The Nurse
 Rayon de terreur : 
+
 Vitesse de déplacement : 
+
 Taille : 
+
 Pouvoir : 
 
 Image
@@ -47,8 +59,11 @@ Image
 
 ### The Hag
 Rayon de terreur : 
+
 Vitesse de déplacement : 
+
 Taille : 
+
 Pouvoir : 
 
 Image
@@ -57,8 +72,11 @@ Image
 
 ### The doctor
 Rayon de terreur : 
+
 Vitesse de déplacement : 
+
 Taille : 
+
 Pouvoir : 
 
 Image
@@ -67,8 +85,11 @@ Image
 
 ### The Cannibal
 Rayon de terreur : 
+
 Vitesse de déplacement : 
+
 Taille : 
+
 Pouvoir : 
 
 Image
@@ -77,8 +98,11 @@ Image
 
 ### The Huntress
 Rayon de terreur : 
+
 Vitesse de déplacement : 
+
 Taille : 
+
 Pouvoir : 
 
 Image
@@ -87,8 +111,11 @@ Image
 
 ### The Nightmare
 Rayon de terreur : 
+
 Vitesse de déplacement : 
+
 Taille : 
+
 Pouvoir : 
 
 Image
@@ -97,8 +124,11 @@ Image
 
 ### The Pig
 Rayon de terreur : 
+
 Vitesse de déplacement : 
+
 Taille : 
+
 Pouvoir : 
 
 Image
@@ -107,8 +137,11 @@ Image
 
 ### The Clown
 Rayon de terreur : 
+
 Vitesse de déplacement : 
+
 Taille : 
+
 Pouvoir : 
 
 Image
@@ -117,8 +150,11 @@ Image
 
 ### The spirit
 Rayon de terreur : 
+
 Vitesse de déplacement : 
+
 Taille : 
+
 Pouvoir : 
 
 Image
@@ -127,8 +163,11 @@ Image
 
 ### The Legion
 Rayon de terreur : 
+
 Vitesse de déplacement : 
+
 Taille : 
+
 Pouvoir : 
 
 Image
@@ -137,8 +176,11 @@ Image
 
 ### The Plague
 Rayon de terreur : 
+
 Vitesse de déplacement : 
+
 Taille : 
+
 Pouvoir : 
 
 Image
@@ -147,8 +189,11 @@ Image
 
 ### The Ghost Face
 Rayon de terreur : 
+
 Vitesse de déplacement : 
+
 Taille : 
+
 Pouvoir : 
 
 Image
@@ -157,8 +202,11 @@ Image
 
 ### The Demogorgon
 Rayon de terreur : 
+
 Vitesse de déplacement : 
+
 Taille : 
+
 Pouvoir : 
 
 Image
@@ -167,8 +215,11 @@ Image
 
 ### The Oni
 Rayon de terreur : 
+
 Vitesse de déplacement : 
+
 Taille : 
+
 Pouvoir : 
 
 Image
@@ -177,8 +228,11 @@ Image
 
 ### The Deathslinger
 Rayon de terreur : 
+
 Vitesse de déplacement : 
+
 Taille : 
+
 Pouvoir : 
 
 Image
@@ -187,8 +241,11 @@ Image
 
 ### The Executioner
 Rayon de terreur : 
+
 Vitesse de déplacement : 
+
 Taille : 
+
 Pouvoir : 
 
 Image
@@ -197,8 +254,11 @@ Image
 
 ### The Blight
 Rayon de terreur : 
+
 Vitesse de déplacement : 
+
 Taille : 
+
 Pouvoir : 
 
 Image
@@ -207,8 +267,11 @@ Image
 
 ### The Twins
 Rayon de terreur : 
+
 Vitesse de déplacement : 
+
 Taille : 
+
 Pouvoir : 
 
 Image
@@ -217,8 +280,11 @@ Image
 
 ### The Trickster
 Rayon de terreur : 
+
 Vitesse de déplacement : 
+
 Taille : 
+
 Pouvoir : 
 
 Image
@@ -227,8 +293,11 @@ Image
 
 ### The Nemesis
 Rayon de terreur : 
+
 Vitesse de déplacement : 
+
 Taille : 
+
 Pouvoir : 
 
 Image
@@ -237,8 +306,11 @@ Image
 
 ### The Cenobite
 Rayon de terreur : 
+
 Vitesse de déplacement : 
+
 Taille : 
+
 Pouvoir : 
 
 Image
@@ -247,8 +319,11 @@ Image
 
 ### The Artist
 Rayon de terreur : 
+
 Vitesse de déplacement : 
+
 Taille : 
+
 Pouvoir : 
 
 Image
@@ -257,8 +332,11 @@ Image
 
 ### The Onryō
 Rayon de terreur : 
+
 Vitesse de déplacement : 
+
 Taille : 
+
 Pouvoir : 
 
 Image
@@ -267,8 +345,11 @@ Image
 
 ### The Dredge
 Rayon de terreur : 
+
 Vitesse de déplacement : 
+
 Taille : 
+
 Pouvoir : 
 
 Image
@@ -277,8 +358,11 @@ Image
 
 ### The Mastermind
 Rayon de terreur : 
+
 Vitesse de déplacement : 
+
 Taille : 
+
 Pouvoir : 
 
 Image
@@ -287,8 +371,11 @@ Image
 
 ### The Knight
 Rayon de terreur : 
+
 Vitesse de déplacement : 
+
 Taille : 
+
 Pouvoir : 
 
 Image
@@ -297,8 +384,11 @@ Image
 
 ### The Skull Merchant
 Rayon de terreur : 
+
 Vitesse de déplacement : 
+
 Taille : 
+
 Pouvoir : 
 
 Image
@@ -307,8 +397,11 @@ Image
 
 ### The Singularity
 Rayon de terreur : 
+
 Vitesse de déplacement : 
+
 Taille : 
+
 Pouvoir : 
 
 Image
@@ -317,8 +410,11 @@ Image
 
 ### The Xenomorph
 Rayon de terreur : 
+
 Vitesse de déplacement : 
+
 Taille : 
+
 Pouvoir : 
 
 Image
@@ -327,8 +423,11 @@ Image
 
 ### The Good Guy
 Rayon de terreur : 
+
 Vitesse de déplacement : 
+
 Taille : 
+
 Pouvoir : 
 
 Image
@@ -337,8 +436,11 @@ Image
 
 ### The Unkwown
 Rayon de terreur : 
+
 Vitesse de déplacement : 
+
 Taille : 
+
 Pouvoir : 
 
 Image
@@ -347,8 +449,11 @@ Image
 
 ### The Lich
 Rayon de terreur : 
+
 Vitesse de déplacement : 
+
 Taille : 
+
 Pouvoir : 
 
 Image
@@ -357,8 +462,11 @@ Image
 
 ### The Dark Lord
 Rayon de terreur : 
+
 Vitesse de déplacement : 
+
 Taille : 
+
 Pouvoir : 
 
 Image
@@ -367,8 +475,11 @@ Image
 
 ### The Houndmaster
 Rayon de terreur : 
+
 Vitesse de déplacement : 
+
 Taille : 
+
 Pouvoir : 
 
 Image
@@ -377,8 +488,11 @@ Image
 
 ### The Ghoul
 Rayon de terreur : 
+
 Vitesse de déplacement : 
+
 Taille : 
+
 Pouvoir : 
 
 Image
@@ -387,8 +501,11 @@ Image
 
 ### The Animatronic
 Rayon de terreur : 
+
 Vitesse de déplacement : 
+
 Taille : 
+
 Pouvoir : 
 
 Image
@@ -397,8 +514,11 @@ Image
 
 ### The Krasue
 Rayon de terreur : 
+
 Vitesse de déplacement : 
+
 Taille : 
+
 Pouvoir : 
 
 Image
@@ -407,8 +527,11 @@ Image
 
 ### The First
 Rayon de terreur : 
+
 Vitesse de déplacement : 
+
 Taille : 
+
 Pouvoir : 
 
 Image
@@ -417,17 +540,24 @@ Image
 
 ### The Slasher
 Rayon de terreur : 
+
 Vitesse de déplacement : 
+
 Taille : 
+
 Pouvoir : 
 
 Image
 
 *** 
 
-### The JudgmentRayon de terreur : 
+### The Judgment
+Rayon de terreur : 
+
 Vitesse de déplacement : 
+
 Taille : 
+
 Pouvoir : 
 
 Image
