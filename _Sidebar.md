@@ -4,6 +4,7 @@
 1. [But et Objectif tueur](https://github.com/Drayzzer/GDD-Dead-By-Daylight-Jorxis/wiki/But-et-objectif)
 1. [But et objectif survivant](https://github.com/Drayzzer/GDD-Dead-By-Daylight-Jorxis/wiki/But-et-objectif-Survivant)
 1. [Ressources](https://github.com/Drayzzer/GDD-Dead-By-Daylight-Jorxis/wiki/Ressources)
+1. [Profil de joueur](https://github.com/Drayzzer/GDD-Dead-By-Daylight-Jorxis/wiki/Profil-de-joueur)
 1. [Toile](https://github.com/Drayzzer/GDD-Dead-By-Daylight-Jorxis/wiki/La-toile)
 1. [Camera tueur](https://github.com/Drayzzer/GDD-Dead-By-Daylight-Jorxis/wiki/Camera-tueur)
 1. [Controller tueur](https://github.com/Drayzzer/GDD-Dead-By-Daylight-Jorxis/wiki/Controller-tueur)
