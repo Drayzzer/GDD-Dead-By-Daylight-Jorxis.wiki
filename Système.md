@@ -30,16 +30,26 @@ Quand un joueur est accroché il a 2 phase :
 
 si un tueur met a terre un survivant mais qu'il ne le porte pas alors le joueur aura une jauge qui descendra et les survivants pourront venir le sauver. Si personne vient relever le survivant a terre jusqu'à que la barre se vide totalement, alors il meurt et le tueur ne gagnera pas de point a la fin de la partie.
 
+## Rayon de terreur 
+
+le rayon de terreur est une zone invisible autour du tueur qui prévient le survivant de sa proximité grâce une musique qui se lance et s'accentue s'il se rapproche. En moyenne le rayon est de 32 mètres ( peuvent varier selon le tueur). Il est aussi représenter par un battement de cœur visuelle au milieu de l'écran et sonore.
+
+la musique du rayon de terreur se divise en 4 phase les 3 premières représente la distance entre le tueur et le survivant et la 4ème phase s'enclenche des qu'il y a une poursuite.
+
 # Survivants
 
 En tant que survivant, les joueurs doivent réparer 5 générateurs quand c'est fait 2 portes de sortie sont alimenté et peuvent s'ouvrir.
-Les joueurs doivent coopérer en (réparant les générateurs a plusieurs, soignant ses alliés, décrochant ses alliés du crochet) 
+Les joueurs doivent coopérer en (réparant les générateurs a plusieurs, soignant ses alliés, décrochant ses alliés du crochet).
+
+les joueurs peuvent savoir quand le tueur est proche grâce a la rayon de terreur représenter par un cœur au centre de l'écran, la mélodie ou la lumière rouge le tueur.
 
 Un joueur a 3 états de santé; 
 
 - En plein santé : 
 - Blessé : émet des gémissement de douleurs que le tueur peut entendre, laisse des flaques de sang derrière eux, animation de marche différentes, peut se soigner via une trousse de soin, une compétence précise ou par ses alliés.
 - A terre : rampe au sol, barre de revive qui se remplis tout seul quand le joueur ne bouge pas jusqu'a 90% et se bloque.
+
+<img width="500" height="300" alt="image" src="https://github.com/user-attachments/assets/fcd6c128-526f-4a6c-89f6-0a4b043d4e6b" />
 
 peut bénéficier d'états spéciaux. 
 
