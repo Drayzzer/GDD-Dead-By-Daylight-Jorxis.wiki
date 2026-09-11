@@ -24,6 +24,18 @@ Lorsque l'on échange des récompenses dans la toile, l'entité en bloquera d'au
 
 On voit ici des récompenses bloquées recouvertes de noir.
 
+
+Il existe une fonction pour **récupérer automatiquement** les récompenses du niveau de **toile en cours**.
+
+<img width="617" height="133" alt="Capture d&#39;écran 2026-09-11 122853" src="https://github.com/user-attachments/assets/9f61b0eb-467e-4939-ac38-ee5b6c23c574" />
+
+
+Et il existe aussi une fonction pour **récupérer automatiquement plusieurs** niveaux de **toiles**.
+
+<img width="708" height="229" alt="Capture d&#39;écran 2026-09-11 122923" src="https://github.com/user-attachments/assets/a2e266d8-7269-42a9-b5cc-c15985dc1733" />
+<img width="1360" height="723" alt="Capture d&#39;écran 2026-09-11 122935" src="https://github.com/user-attachments/assets/88997af6-3149-4d12-8c9f-b6463cc8c277" />
+
+
 ***
 
 Une fois le **niveau 50 complété**, Le joueur a la possibilité de débloquer un **niveau de prestige**.
