@@ -25,6 +25,6 @@ features très recentes dans le jeu qui permet d'avoir des objets et d'interagir
 
 <img width="1000" height="500" alt="image" src="https://github.com/user-attachments/assets/347ba505-816a-4cbf-8812-25b09f36095b" />
 
-<img width="500" height="300" alt="image" src="https://github.com/user-attachments/assets/37de6b7e-f636-4f63-98a8-1dccf8005979" /> 
-<img width="500" height="300" alt="image" src="https://github.com/user-attachments/assets/492e05ec-7c64-41a5-a8a3-8569ae543c53" />
+<img width="450" height="300" alt="image" src="https://github.com/user-attachments/assets/37de6b7e-f636-4f63-98a8-1dccf8005979" /> 
+<img width="450" height="300" alt="image" src="https://github.com/user-attachments/assets/492e05ec-7c64-41a5-a8a3-8569ae543c53" />
 
