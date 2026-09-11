@@ -39,7 +39,7 @@ Et il existe aussi une fonction pour **récupérer automatiquement plusieurs** n
 
 
 ***
-###Les niveaux de prestige
+### Niveaux de prestige
 
 Une fois le **niveau 50 complété**, Le joueur a la possibilité de débloquer un **niveau de prestige**.
 
