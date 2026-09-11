@@ -4,7 +4,7 @@
 1. [But et Objectif tueur](https://github.com/Drayzzer/GDD-Dead-By-Daylight-Jorxis/wiki/But-et-objectif)
 1. [But et objectif survivant](https://github.com/Drayzzer/GDD-Dead-By-Daylight-Jorxis/wiki/But-et-objectif-Survivant)
 1. [Ressources](https://github.com/Drayzzer/GDD-Dead-By-Daylight-Jorxis/wiki/Ressources)
-1. [La toile](https://github.com/Drayzzer/GDD-Dead-By-Daylight-Jorxis/wiki/La-toile)
+1. [Toile](https://github.com/Drayzzer/GDD-Dead-By-Daylight-Jorxis/wiki/La-toile)
 1. [Camera tueur](https://github.com/Drayzzer/GDD-Dead-By-Daylight-Jorxis/wiki/Camera-tueur)
 1. [Controller tueur](https://github.com/Drayzzer/GDD-Dead-By-Daylight-Jorxis/wiki/Controller-tueur)
 1. [Character tueur](https://github.com/Drayzzer/GDD-Dead-By-Daylight-Jorxis/wiki/Character-tueur)
@@ -12,5 +12,7 @@
 1. [Controller survivant](https://github.com/Drayzzer/GDD-Dead-By-Daylight-Jorxis/wiki/Controller-survivant)
 1. [Character survivant](https://github.com/Drayzzer/GDD-Dead-By-Daylight-Jorxis/wiki/Character-survivant)
 1. [Level design](https://github.com/Drayzzer/GDD-Dead-By-Daylight-Jorxis/wiki/Level-design)
-1. [Le magasin](https://github.com/Drayzzer/GDD-Dead-By-Daylight-Jorxis/wiki/Magasin)
+1. [Magasin](https://github.com/Drayzzer/GDD-Dead-By-Daylight-Jorxis/wiki/Magasin)
+1. [Chat](https://github.com/Drayzzer/GDD-Dead-By-Daylight-Jorxis/wiki/Chat)
+
 1. [Jeu mobile](https://github.com/Drayzzer/GDD-Dead-By-Daylight-Jorxis/wiki/Mobile)
