@@ -71,35 +71,43 @@ peut être améliorer via des compétences ou objets.
 
 ## Obstacles 
 
-Dans dead by daylight il y a 2 sortes d'obstacles
+Dans dead by daylight il y a 3 sortes d'obstacles
 
-- Palettes en bois : obstacle que le joueur peut faire tomber (provoque du bruit) et si ca tombe au moment ou le tueur passe devant ca le stunt ce qui réduira grandement son champ de vision et le ralentira énormément. 
+### Palettte
+
+- Palettes en bois : obstacle que le joueur peut faire tomber (provoque du bruit) et si ca tombe au moment ou le tueur passe devant ca le stunt ce qui réduira grandement son champ de vision et le ralentis (durée du stun 2 secondes). 
 
 <img width="500" height="300" alt="image" src="https://github.com/user-attachments/assets/63f67652-9084-45f7-a0bb-9d1e3390da22" />
 
-Le tueur peut casser la palette ce qui aura pour cause de le ralentir (il mettra 2.3 secondes).
-
-- Fenêtres : Le joueur peut traverse une fenêtre, de 3 manières différentes;
-
-  - En courant droit devant ce qui aura pour effet de traverser rapidement la fenêtre ce qui provoquera du bruit (fast vault, 0.5 secondes).
-  - En courant sur le coté ce qui aura pour effet d'avoir de traverser a vitesse moyenne ce qui provoquera du bruit (même animation que celle en marchant mais en plus rapide) (médium vault, 0.9 secondes).
-  - En marchant vers la fenêtre ce qui ne provoquera pas de bruit (slow vault, 1.5 secondes).
-
-le tueur aussi peut traverser une fenêtre, il mettra 1.7 secondes.
-
-- Palette déjà renverser de 2 manières différentes;
+- Une Palette déjà renverser peut être traverser de 2 manières différentes;
 
   -  En courant vers la palette peu importe la direction ce qui aura pour effet de traverser rapidement la palette ce qui provoque du bruit (fast vault 1.1 secondes).
   -  En marchant vers la fenêtre ce qui ne provoque pas de bruit (2 secondes).
 
-le tueur met 2.3 secondes a casser la palette
+le tueur met 2.3 secondes a casser la palette.
+
+ ***
+
+### Fenêtres
+
+- Le joueur peut traverser une fenêtre de 3 manières différentes;
+
+  - En courant droit devant ce qui a pour effet de traverser rapidement la fenêtre ce qui provoque du bruit (fast vault, 0.5 secondes).
+  - En courant sur le coté ce qui a pour effet de traverser a vitesse moyenne ce qui provoque du bruit (même animation que celle en marchant mais en plus rapide) (médium vault, 0.9 secondes).
+  - En marchant vers la fenêtre ce qui ne provoque pas de bruit (slow vault, 1.5 secondes).
+
+le tueur aussi peut traverser une fenêtre, il mettra 1.7 secondes.
+
+### Mur Destructibles
+
+Le mur destructible ne peut être détruit que par le tueur et met 2.3 secondes a exécuter l'action. le survivant ne peut pas interagir d'une quelconque manière. 
 
 ## Bruits 
 
-Les bruits dans Dead by daylight sont très important si un survivant rate un skillcheck ou traverse un obstacle trop rapidement cela va émettre une alerte dans la pov du tueur qui aura une information sur la position du ou des survivants.
+Les bruits dans Dead by daylight sont très important si un survivant rate un skillcheck ou traverse un obstacle trop rapidement cela va émettre une alerte dans la pov du tueur qui donne une information sur la position du ou des survivants.
 
-Les joueurs ne verront pas mais pourront quand même le comprendre via un feedback sonore pour tout les joueurs proche;
+Les joueurs ne vois pas mais peuvent quand même le comprendre via un feedback sonore pour tout les joueurs proche;
 
 - Un joueur fais un générateur et rate son skillcheck alors le générateur explose.
-- Un joueur soigne un alliées et rate un skillcheck alors le survivant qui se fait soigner pousse un cri.
-- Un joueur qui franchit un obstacle rapidement entendra un bruit particulier et les joueurs aussi pourront l'entendre.
+- Un joueur soigne un alliés et rate un skillcheck alors le survivant qui se fait soigner pousse un cri.
+- Un joueur qui franchit un obstacle rapidement entend un bruit particulier et les joueurs aussi peuvent l'entendre.
