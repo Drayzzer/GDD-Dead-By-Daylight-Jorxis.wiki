@@ -14,6 +14,7 @@
 1. [Level design](https://github.com/Drayzzer/GDD-Dead-By-Daylight-Jorxis/wiki/Level-design)
 1. [Temple des secrets](https://github.com/Drayzzer/GDD-Dead-By-Daylight-Jorxis/wiki/Temple-des-secrets)
 1. [Magasin](https://github.com/Drayzzer/GDD-Dead-By-Daylight-Jorxis/wiki/Magasin)
+1. [Passe de la faille](https://github.com/Drayzzer/GDD-Dead-By-Daylight-Jorxis/wiki/Passe-de-la-faille)
 1. [Quêtes](https://github.com/Drayzzer/GDD-Dead-By-Daylight-Jorxis/wiki/Qu%C3%AAtes)
 1. [Chat](https://github.com/Drayzzer/GDD-Dead-By-Daylight-Jorxis/wiki/Chat)
 
