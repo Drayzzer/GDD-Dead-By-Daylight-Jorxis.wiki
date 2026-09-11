@@ -6,3 +6,4 @@
 1. [Camera tueur](https://github.com/Drayzzer/GDD-Dead-By-Daylight-Jorxis/wiki/Camera-tueur)
 1. [Controller tueur](https://github.com/Drayzzer/GDD-Dead-By-Daylight-Jorxis/wiki/Controller-tueur)
 1. [Character tueur](https://github.com/Drayzzer/GDD-Dead-By-Daylight-Jorxis/wiki/Character-tueur)
+1. [Camera survivant](https://github.com/Drayzzer/GDD-Dead-By-Daylight-Jorxis/wiki/Camera-survivant)
