@@ -150,6 +150,9 @@ Le mur destructible ne peut être détruit que par le tueur et met 2.3 secondes 
 
 <img width="500" height="300" alt="image" src="https://github.com/user-attachments/assets/1401ba18-9c87-4926-9f6c-e67e66ed116f" />
 
+## interactable 
+
+Dans la map il y a des casiers et des coffres ou les tueurs et survivants peuvent interagir avec 
 
 ## Bruits 
 
