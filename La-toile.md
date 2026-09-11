@@ -6,6 +6,6 @@ La toile se présente au joueur sous la forme d'une arborescence avec plusieurs 
 
 Chaque personnage a une toile qui lui est spécifique, et la toile augmente de niveau à chaque arborescence complétée, du niveau 1 à 50.
 
-<img width="700" height="700" alt="Capture d&#39;écran 2026-09-11 113011" src="https://github.com/user-attachments/assets/b1fed5dd-6f12-43f7-8014-5e8ff124f483" />
+<img width="700" height="784" alt="Capture d&#39;écran 2026-09-11 113011" src="https://github.com/user-attachments/assets/9904342e-9e73-401b-950b-10db512b2a2c" />
 
 Ici, il s'agit de la toile de Lee Yun-Jin, dont le niveau est de 50.
