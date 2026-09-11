@@ -24,4 +24,9 @@ On voit ici des récompenses bloquées recouvertes de noir.
 
 ***
 
-Une fois le niveau 
+Une fois le **niveau 50 complété**, Le joueur a la possibilité de débloquer un **niveau de prestige**.
+
+<img width="700" height="586" alt="Capture d&#39;écran 2026-09-11 120138" src="https://github.com/user-attachments/assets/628a1a00-709b-4931-aa41-ff38ce97dd04" />
+
+
+Les **niveaux** de **prestige** sont répartis du **niveau 0** au **niveau 100**.
