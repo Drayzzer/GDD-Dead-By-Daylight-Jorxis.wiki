@@ -6,4 +6,4 @@ Il est accessible depuis le **lobby d'avant partie**, pour les **survivants** co
 
 Le sanctuaire des secrets propose chaque semaine une **sélections** de **4 compétences personnelles** de **tueurs** et de **survivants**. Les compétences disponibles sont toujours **2 compétences** de **tueurs** et **2 compétences** de **survivants**.
 
-<img width="7000" height="437" alt="Capture d&#39;écran 2026-09-11 141644" src="https://github.com/user-attachments/assets/4cb59cfa-2e08-4bd6-9a1d-01d6e9f856ad" />
+<img width="700" height="437" alt="Capture d&#39;écran 2026-09-11 141644" src="https://github.com/user-attachments/assets/4cb59cfa-2e08-4bd6-9a1d-01d6e9f856ad" />
