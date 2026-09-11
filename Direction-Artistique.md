@@ -12,3 +12,19 @@ Bien que les survivants et les tueurs soient piégés dans les épreuves pour to
 Le royaume du Vide est une sorte de décharge, remplie de tous ceux qui ont été entièrement vidés de la moindre once d'émotion. C'est le royaume désolé du vide et de la décomposition, occupé par les souvenirs des rejetés, aussi connus sous le nom de Tourmentés. On ne sait que très peu de choses sur ces Tourmentés et leurs intentions.
 
 Durant un interview dave richard ( directeur artistique) a dis l'idée du royaume du Vide est le fruit d'une étrange réflexion. « Nous voulions créer un lieu qui évoque le concept d'un destin pire qu'un cycle infini de mort et de souffrance », explique Richard. « Ne serait-ce pas terrifiant si le seul moyen de vraiment échapper aux épreuves était d'être complètement dépourvu de toute émotion, pour ensuite finir dans un autre cauchemar ? »
+
+## Tomes
+
+Dans le jeu il existe les tomes qui etait sous forme de defis qu'on doit remplir pour accéder a du lore du jeu sur certains personnages du jeu que ce soit comment ils sont arrivé la ou comment ils survivent dedans ou meme savoir qu'ils sont a travers leur passé, leur vies, leur trauma.
+
+<img width="1000" height="500" alt="image" src="https://github.com/user-attachments/assets/2bb9f03e-f827-49a9-9d0b-458274147a2f" />
+
+## Archives
+
+features très recentes dans le jeu qui permet d'avoir des objets et d'interagir avec eux afin d'avoir des details sur le lore du jeu
+
+<img width="1000" height="500" alt="image" src="https://github.com/user-attachments/assets/347ba505-816a-4cbf-8812-25b09f36095b" />
+
+<img width="500" height="300" alt="image" src="https://github.com/user-attachments/assets/37de6b7e-f636-4f63-98a8-1dccf8005979" /> 
+<img width="500" height="300" alt="image" src="https://github.com/user-attachments/assets/492e05ec-7c64-41a5-a8a3-8569ae543c53" />
+
