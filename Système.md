@@ -152,7 +152,19 @@ Le mur destructible ne peut être détruit que par le tueur et met 2.3 secondes 
 
 ## interactable 
 
-Dans la map il y a des casiers et des coffres ou les tueurs et survivants peuvent interagir avec 
+Dans la map il y a des casiers et des coffres ou les survivants peuvent interagir avec et le tueur peut interagir seulement avec les casiers.
+
+### coffres 
+
+Dans les coffres, les survivants peuvent trouver des objets de manière aléatoire avec une rareté différentes.
+
+### casiers 
+
+Les survivants peuvent interagir/entrer dedans avec le casier afin de se cacher et être indétectable auprès du tueur.
+Cependant si les survivants entre dans le casier en courant ça créera du bruit.
+
+Le tueur peut interagir/ouvrir le casier et s'il y a un survivant dedans le tueur ignore l'état de santé du joueur et le porte directement.
+Cependant s'il y a personne dedans alors il se passe rien le tueur referme le casier 
 
 ## Bruits 
 
@@ -168,6 +180,8 @@ Les joueurs ne vois pas mais peuvent quand même le comprendre via un feedback s
 - Un joueur fais un générateur et rate son skillcheck alors le générateur explose.
 
 - Un joueur qui franchit un obstacle rapidement entend un bruit particulier et les joueurs aussi peuvent l'entendre.
+
+- un joueur entre en courant dans le casier.
 
 <img width="500" height="300" alt="image" src="https://github.com/user-attachments/assets/29403576-7021-4d29-9b40-0733e45e7c16" />
 
