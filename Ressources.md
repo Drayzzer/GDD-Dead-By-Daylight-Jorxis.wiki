@@ -1,0 +1,1 @@
+cellules auriques, éclats iridescents, points de sang
