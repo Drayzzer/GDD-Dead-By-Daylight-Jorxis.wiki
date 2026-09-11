@@ -20,7 +20,7 @@ Lorsque l'on échange des récompenses dans la toile, l'entité en bloquera d'au
 
 <img width="700" height="677" alt="Capture d&#39;écran 2026-09-11 115551" src="https://github.com/user-attachments/assets/d7515c85-a7ab-47d4-844b-d54a8fbb798a" />
 
-
+On voit ici des récompenses bloquées recouvertes de noir.
 
 ***
 
