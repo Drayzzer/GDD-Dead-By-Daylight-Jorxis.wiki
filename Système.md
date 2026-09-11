@@ -47,7 +47,7 @@ la musique du rayon de terreur se divise en 4 phases les 3 premières représent
 En tant que survivant, les joueurs doivent réparer 5 générateurs quand c'est fait 2 portes de sortie sont alimenté et peuvent s'ouvrir.
 Les joueurs doivent coopérer en (réparant les générateurs a plusieurs, soignant ses alliés, décrochant ses alliés du crochet).
 
-les joueurs peuvent savoir quand le tueur est proche grâce a la rayon de terreur représenter par un cœur au centre de l'écran, la mélodie ou la lumière rouge le tueur.
+les joueurs peuvent savoir quand le tueur est proche grâce a la rayon de terreur représenter par un cœur au centre de l'écran, la berceuse ou la lumière rouge le tueur.
 
 Un joueur a 3 états de santé; 
 
