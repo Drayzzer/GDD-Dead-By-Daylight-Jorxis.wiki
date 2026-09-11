@@ -44,3 +44,5 @@ Le joueur est **récompensé** lorsqu'il débloque les niveaux de **prestiges** 
 
 
 Une fois le niveau de **prestige 100 débloqué**, la toile proposera toujours des **récompenses** de **niveau 50**.
+
+<img width="700" height="873" alt="Capture d&#39;écran 2026-09-11 122415" src="https://github.com/user-attachments/assets/6657f4c3-de8b-4043-b506-da9fb423d6e1" />
