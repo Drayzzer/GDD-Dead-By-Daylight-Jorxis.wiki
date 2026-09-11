@@ -13,3 +13,4 @@
 1. [Character survivant](https://github.com/Drayzzer/GDD-Dead-By-Daylight-Jorxis/wiki/Character-survivant)
 1. [Level design](https://github.com/Drayzzer/GDD-Dead-By-Daylight-Jorxis/wiki/Level-design)
 1. [Jeu mobile](https://github.com/Drayzzer/GDD-Dead-By-Daylight-Jorxis/wiki/Mobile)
+1. [Le magasin](https://github.com/Drayzzer/GDD-Dead-By-Daylight-Jorxis/wiki/Magasin)
