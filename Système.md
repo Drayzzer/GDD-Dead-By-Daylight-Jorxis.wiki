@@ -34,12 +34,13 @@ si un tueur met a terre un survivant mais qu'il ne le porte pas alors le joueur 
 
 le rayon de terreur est une zone invisible autour du tueur qui prévient le survivant de sa proximité grâce une musique qui se lance et s'accentue s'il se rapproche. En moyenne le rayon est de 32 mètres ( peuvent varier selon le tueur). Il est aussi représenter par un battement de cœur visuelle au milieu de l'écran qui grossis en fonction de la distance et sonore qui devient plus forte.
 
-la musique du rayon de terreur se divise en 4 phases les 3 premières représente la distance entre le tueur et le survivant et la 4ème phase s'enclenche des qu'il y a une poursuite.
+<img width="300" height="400" alt="image" src="https://github.com/user-attachments/assets/3c2b5a47-a53e-4fa1-b024-7b77d54a1414" />
 
 le rayon de terreur peut être sous forme de berceuse qui n'affiche pas de portées que ce soit sonore ou visuelle.
 
-<img width="500" height="300" alt="image" src="https://github.com/user-attachments/assets/4641b2d4-5c39-4b35-ac96-aad62970eb2a" />
+<img width="300" height="500" alt="image" src="https://github.com/user-attachments/assets/4641b2d4-5c39-4b35-ac96-aad62970eb2a" />
 
+la musique du rayon de terreur se divise en 4 phases les 3 premières représente la distance entre le tueur et le survivant et la 4ème phase s'enclenche des qu'il y a une poursuite. 
 
 # Survivants
 
@@ -67,13 +68,9 @@ Un générateur se répare plus ou moins rapidement en fonction du nombre de jou
 - 3 joueurs : 43 secondes
 - 4 joueurs : 41 secondes 
 
+<img width="500" height="300" alt="image" src="https://github.com/user-attachments/assets/96ff9fc0-0a24-4a3b-8bb4-1393942d0128" />
+
 peut être améliorer via des compétences ou objets.
-
-## Porte de sortie 
-
-La porte de sortie met 20 secondes a s'ouvrir.
-
-Peut être améliorer via des compétences.
 
 ## Soigner des alliés
 
@@ -82,7 +79,21 @@ soigner des alliés peut se faire plus ou moins rapidement en fonction du nombre
 1 joueur : 16 secondes 
 2 joueurs : 8 secondes 
 
+<img width="500" height="300" alt="image" src="https://github.com/user-attachments/assets/1321a387-5de9-43ee-834f-ac8affb3f0e2" />
+
 peut être améliorer via des compétences ou objets.
+
+## Porte de sortie 
+
+La porte de sortie met 20 secondes a s'ouvrir.
+
+<img width="500" height="300" alt="image" src="https://github.com/user-attachments/assets/9cb01b70-cae6-41c3-8251-1efb26a9bc64" />
+
+Peut être améliorer via des compétences.
+
+## Trappe
+
+
 
 ## Obstacles 
 
@@ -97,9 +108,15 @@ Dans dead by daylight il y a 3 sortes d'obstacles
 - Une Palette déjà renverser peut être traverser de 2 manières différentes;
 
   -  En courant vers la palette peu importe la direction ce qui aura pour effet de traverser rapidement la palette ce qui provoque du bruit (fast vault 1.1 secondes).
+
+<img width="500" height="300" alt="image" src="https://github.com/user-attachments/assets/82211c3b-4978-4ce1-a6f8-335c5798b97d" />
+
   -  En marchant vers la fenêtre ce qui ne provoque pas de bruit (2 secondes).
 
 le tueur met 2.3 secondes a casser la palette.
+
+<img width="500" height="300" alt="image" src="https://github.com/user-attachments/assets/038ce6f9-b75d-41f7-96f5-861e09173324" />
+
 
  ***
 
@@ -108,8 +125,13 @@ le tueur met 2.3 secondes a casser la palette.
 - Le joueur peut traverser une fenêtre de 3 manières différentes;
 
   - En courant droit devant ce qui a pour effet de traverser rapidement la fenêtre ce qui provoque du bruit (fast vault, 0.5 secondes).
+
+<img width="500" height="300" alt="image" src="https://github.com/user-attachments/assets/702f00df-11f7-4df0-b099-20257bc460a1" />
+
   - En courant sur le coté ce qui a pour effet de traverser a vitesse moyenne ce qui provoque du bruit (même animation que celle en marchant mais en plus rapide) (médium vault, 0.9 secondes).
   - En marchant vers la fenêtre ce qui ne provoque pas de bruit (slow vault, 1.5 secondes).
+
+<img width="500" height="300" alt="image" src="https://github.com/user-attachments/assets/2054b066-72b9-43c4-932b-9357f108f187" />
 
 le tueur aussi peut traverser une fenêtre, il mettra 1.7 secondes.
 
@@ -117,12 +139,26 @@ le tueur aussi peut traverser une fenêtre, il mettra 1.7 secondes.
 
 Le mur destructible ne peut être détruit que par le tueur et met 2.3 secondes a exécuter l'action. le survivant ne peut pas interagir d'une quelconque manière. 
 
+<img width="500" height="300" alt="image" src="https://github.com/user-attachments/assets/1401ba18-9c87-4926-9f6c-e67e66ed116f" />
+
+
 ## Bruits 
 
-Les bruits dans Dead by daylight sont très important si un survivant rate un skillcheck ou traverse un obstacle trop rapidement cela va émettre une alerte dans la pov du tueur qui donne une information sur la position du ou des survivants.
+Les bruits dans Dead by daylight sont très important si un survivant rate un skillcheck ou traverse un obstacle trop rapidement cela va émettre une alerte dans la pov du tueur qui donne une information sur la position du ou des survivants. Le tueur reçoit aussi une alerte quand un générateur est finis et quand tout les générateurs sont finis
+
+<img width="500" height="300" alt="image" src="https://github.com/user-attachments/assets/c036e8b4-473b-48a7-8d31-2774c5da1204" />
+
+<img width="400" height="300" alt="image" src="https://github.com/user-attachments/assets/2f0f8c2d-a5e2-4d78-978f-4a69e044b112" />
+
 
 Les joueurs ne vois pas mais peuvent quand même le comprendre via un feedback sonore pour tout les joueurs proche;
 
 - Un joueur fais un générateur et rate son skillcheck alors le générateur explose.
-- Un joueur soigne un alliés et rate un skillcheck alors le survivant qui se fait soigner pousse un cri.
+
 - Un joueur qui franchit un obstacle rapidement entend un bruit particulier et les joueurs aussi peuvent l'entendre.
+
+<img width="500" height="300" alt="image" src="https://github.com/user-attachments/assets/29403576-7021-4d29-9b40-0733e45e7c16" />
+
+- Un joueur soigne un alliés et rate un skillcheck alors le survivant qui se fait soigner pousse un cri.
+
+<img width="500" height="300" alt="image" src="https://github.com/user-attachments/assets/937a0676-40c1-4b5c-9e94-02a1a048806e" />
