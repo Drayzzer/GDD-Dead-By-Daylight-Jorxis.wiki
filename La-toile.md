@@ -9,3 +9,9 @@ Chaque personnage a une toile qui lui est spécifique, et la toile augmente de n
 <img width="700" height="784" alt="Capture d&#39;écran 2026-09-11 113011" src="https://github.com/user-attachments/assets/8e69cd87-13ad-415b-aaff-7633522e82a6" />
 
 Ici, il s'agit de la toile de Lee Yun-Jin, dont le niveau est de 50.
+
+Plus le niveau de toile est élevé, plus la toile contient de récompenses à échanger. 
+
+<img width="700" height="793" alt="Capture d&#39;écran 2026-09-11 114407" src="https://github.com/user-attachments/assets/f774bcbb-95fd-4477-90c7-3f9084e6dc47" />
+
+En comparaison, la toile de niveau 1 de Mikaela Reid est bien dégarnie.
