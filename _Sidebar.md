@@ -36,6 +36,8 @@
 
 1. [Objets](https://github.com/Drayzzer/GDD-Dead-By-Daylight-Jorxis/wiki/Objets)
 
+1. [Etats spéciaux](https://github.com/Drayzzer/GDD-Dead-By-Daylight-Jorxis/wiki/Etats-sp%C3%A9ciaux)
+
 1. [Level design](https://github.com/Drayzzer/GDD-Dead-By-Daylight-Jorxis/wiki/Level-design)
 
 1. [Tutoriel](https://github.com/Drayzzer/GDD-Dead-By-Daylight-Jorxis/wiki/Tutoriel)
