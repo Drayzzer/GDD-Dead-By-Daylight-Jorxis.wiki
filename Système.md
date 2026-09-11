@@ -150,13 +150,25 @@ Le mur destructible ne peut être détruit que par le tueur et met 2.3 secondes 
 
 <img width="500" height="300" alt="image" src="https://github.com/user-attachments/assets/1401ba18-9c87-4926-9f6c-e67e66ed116f" />
 
-## interactable 
+## éléments interactif 
 
 Dans la map il y a des casiers et des coffres ou les survivants peuvent interagir avec et le tueur peut interagir seulement avec les casiers.
 
 ### coffres 
 
 Dans les coffres, les survivants peuvent trouver des objets de manière aléatoire avec une rareté différentes.
+
+### totems 
+
+Dans la map il y a des totems qui sont générés aléatoirement sur la map qui sont passif et les survivants peuvent le détruire ce qui permet de juste gagne des points de sang.
+
+### totems ensorcelé 
+
+Certaines compétences du tueur sont retranscris a travers les totems ensorcelé et peuvent s'activer soit depuis le début de partie soit suite à une action nécessaire a l'invocation du totem ensorcelé et le joueur peut le casser ce qui rapport plus de point et annule la compétence du tueur.
+
+### totems de bénédictions 
+
+Il y a certaines compétences des survivants qui peuvent s'activer en bénissant un totem (en interagissant avec) ce qui active la compétence en question 
 
 ### casiers 
 
