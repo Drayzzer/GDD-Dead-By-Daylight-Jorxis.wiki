@@ -34,5 +34,8 @@ Les **niveaux** de **prestige** sont répartis du **niveau 0** au **niveau 100**
 <img width="363" height="90" alt="Capture d&#39;écran 2026-09-11 121113" src="https://github.com/user-attachments/assets/7470d0e6-b447-45cc-8cad-46326caab415" />
 <img width="363" height="90" alt="Capture d&#39;écran 2026-09-11 120618" src="https://github.com/user-attachments/assets/83bf5fc9-4f9c-4fa7-ba50-ccf5f0574d75" />
 
+Le joueur est récompensé lorsqu'il débloque les niveaux de prestiges 1,2,3,4,5,6,7,8,9,25,50,75 et 100.
+<img width="1419" height="213" alt="Capture d&#39;écran 2026-09-11 121733" src="https://github.com/user-attachments/assets/cd386e7f-56e1-426a-ac30-fcaa53768766" />
+<img width="1367" height="210" alt="Capture d&#39;écran 2026-09-11 121747" src="https://github.com/user-attachments/assets/2fc92282-70c9-4971-adea-ef0a0616cc24" />
 
 
