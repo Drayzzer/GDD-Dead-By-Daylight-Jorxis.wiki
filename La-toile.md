@@ -15,3 +15,13 @@ Plus le **niveau** de toile est **élevé**, plus la toile contient de **récomp
 <img width="700" height="793" alt="Capture d&#39;écran 2026-09-11 114407" src="https://github.com/user-attachments/assets/f774bcbb-95fd-4477-90c7-3f9084e6dc47" />
 
 En comparaison, la toile de niveau 1 de Mikaela Reid est bien dégarnie.
+
+Lorsque l'on échange des récompenses dans la toile, l'entité en bloquera d'autre au fur et à mesure que l'on progresse dans l'arborescence.
+
+<img width="700" height="677" alt="Capture d&#39;écran 2026-09-11 115551" src="https://github.com/user-attachments/assets/d7515c85-a7ab-47d4-844b-d54a8fbb798a" />
+
+
+
+***
+
+Une fois le niveau 
