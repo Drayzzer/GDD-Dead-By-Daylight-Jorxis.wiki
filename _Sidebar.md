@@ -5,3 +5,4 @@
 1. [But et objectif survivant](https://github.com/Drayzzer/GDD-Dead-By-Daylight-Jorxis/wiki/But-et-objectif-Survivant)
 1. [Camera tueur](https://github.com/Drayzzer/GDD-Dead-By-Daylight-Jorxis/wiki/Camera-tueur)
 1. [Controller tueur](https://github.com/Drayzzer/GDD-Dead-By-Daylight-Jorxis/wiki/Controller-tueur)
+1. [Character tueur](https://github.com/Drayzzer/GDD-Dead-By-Daylight-Jorxis/wiki/Character-tueur)
