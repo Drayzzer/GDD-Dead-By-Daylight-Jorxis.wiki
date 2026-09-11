@@ -156,7 +156,7 @@ Dans la map il y a des casiers et des coffres ou les survivants peuvent interagi
 
 ### coffres 
 
-Dans les coffres, les survivants peuvent trouver des objets de manière aléatoire avec une rareté différentes.
+Les coffres sont générés aléatoirement sur la map, les survivants peuvent interagir/ouvrir le coffre et trouver des objets de manière aléatoire avec une rareté différentes.
 
 ### totems 
 
