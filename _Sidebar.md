@@ -22,5 +22,5 @@
 1. [Passe de la faille](https://github.com/Drayzzer/GDD-Dead-By-Daylight-Jorxis/wiki/Passe-de-la-faille)
 1. [Quêtes](https://github.com/Drayzzer/GDD-Dead-By-Daylight-Jorxis/wiki/Qu%C3%AAtes)
 1. [Chat](https://github.com/Drayzzer/GDD-Dead-By-Daylight-Jorxis/wiki/Chat)
-1. [Jeu mobile](https://github.com/Drayzzer/GDD-Dead-By-Daylight-Jorxis/wiki/Mobile)
 1. [Spin-Offs](https://github.com/Drayzzer/GDD-Dead-By-Daylight-Jorxis/wiki/Spin%E2%80%90Offs)
+1. [Jeu mobile](https://github.com/Drayzzer/GDD-Dead-By-Daylight-Jorxis/wiki/Mobile)
