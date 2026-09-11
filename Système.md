@@ -32,9 +32,14 @@ si un tueur met a terre un survivant mais qu'il ne le porte pas alors le joueur 
 
 ## Rayon de terreur 
 
-le rayon de terreur est une zone invisible autour du tueur qui prévient le survivant de sa proximité grâce une musique qui se lance et s'accentue s'il se rapproche. En moyenne le rayon est de 32 mètres ( peuvent varier selon le tueur). Il est aussi représenter par un battement de cœur visuelle au milieu de l'écran et sonore.
+le rayon de terreur est une zone invisible autour du tueur qui prévient le survivant de sa proximité grâce une musique qui se lance et s'accentue s'il se rapproche. En moyenne le rayon est de 32 mètres ( peuvent varier selon le tueur). Il est aussi représenter par un battement de cœur visuelle au milieu de l'écran qui grossis en fonction de la distance et sonore qui devient plus forte.
 
-la musique du rayon de terreur se divise en 4 phase les 3 premières représente la distance entre le tueur et le survivant et la 4ème phase s'enclenche des qu'il y a une poursuite.
+la musique du rayon de terreur se divise en 4 phases les 3 premières représente la distance entre le tueur et le survivant et la 4ème phase s'enclenche des qu'il y a une poursuite.
+
+le rayon de terreur peut être sous forme de berceuse qui n'affiche pas de portées que ce soit sonore ou visuelle.
+
+<img width="500" height="300" alt="image" src="https://github.com/user-attachments/assets/4641b2d4-5c39-4b35-ac96-aad62970eb2a" />
+
 
 # Survivants
 
