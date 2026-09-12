@@ -72,6 +72,9 @@ le skillchecks se compose de 3 zones :
 - La zone transparente qui signifie le bon timing et rien ne se passe hormis un feedback sonore pour dire au joueur qui a fait juste.
 - la petite zone blanche qui signifie un timing excellent et le survivant gagne 1% de progression sur l'action en cours
 
+<img width="400" height="300" alt="image" src="https://github.com/user-attachments/assets/bb42fea1-e460-4761-98cc-bef6efe58023" />
+
+
 peut etre alterer ou améliorer en fonction des compétences.
 
 ## Générateur 
@@ -116,6 +119,9 @@ Quand elle s'ouvre c'est au plus rapide pour la trouver car si c'est le tueur il
 Cependant si le survivant possède l'objet clés alors il pourra ré-ouvrir la trappe et s'enfuir donc gagner la partie.
 
 A l'inverse si c'est le survivant qui trouve la trappe en premier alors la partie se finis.
+
+<img width="500" height="300" alt="image" src="https://github.com/user-attachments/assets/f150bc0e-8711-4538-a167-ea7a15e0751b" />
+
 
 Si les deux trouvent la trappe en premier. Ca sera le premier qui interagis avec elle pour avoir la priorité.
 
@@ -171,7 +177,11 @@ Dans la map il y a des casiers et des coffres ou les survivants peuvent interagi
 
 ### coffres 
 
-Les coffres sont générés aléatoirement sur la map, les survivants peuvent interagir/ouvrir le coffre et trouver des objets de manière aléatoire avec une rareté différentes.
+Les coffres sont générés aléatoirement sur la map au nombres maximum de 3 par défaut, les survivants peuvent interagir/ouvrir le coffre et trouver des objets de manière aléatoire avec une rareté différentes.
+
+<img width="500" height="300" alt="image" src="https://github.com/user-attachments/assets/bc6b7a06-e7a6-4306-835d-8e9b8a5a0ccd" />
+
+un coffre met 10 secondes a s'ouvrir.
 
 ### totems 
 
@@ -185,6 +195,10 @@ Certaines compétences du tueur sont retranscris a travers les totems ensorcelé
 
 Il y a certaines compétences des survivants qui peuvent s'activer en bénissant un totem (en interagissant avec) ce qui active la compétence en question 
 
+<img width="500" height="250" alt="image" src="https://github.com/user-attachments/assets/6e6ea5b4-a972-4472-b6d2-c815231d4126" />
+
+il faut 14 secondes pour purifier/casser ou bénir un totem 
+
 ### casiers 
 
 Les survivants peuvent interagir/entrer dedans avec le casier afin de se cacher et être indétectable auprès du tueur.
@@ -193,20 +207,20 @@ Cependant si les survivants entre dans le casier en courant ça créera du bruit
 Le tueur peut interagir/ouvrir le casier et s'il y a un survivant dedans le tueur ignore l'état de santé du joueur et le porte directement.
 Cependant s'il y a personne dedans alors il se passe rien le tueur referme le casier 
 
+<img width="500" height="300" alt="image" src="https://github.com/user-attachments/assets/002063ea-f583-4fa5-a81f-2e973fdfd3ad" />
+
+
 ## Bruits 
 
 Les bruits dans Dead by daylight sont très important si un survivant rate un skillcheck ou traverse un obstacle trop rapidement cela va émettre une alerte dans la pov du tueur qui donne une information sur la position du ou des survivants. Le tueur reçoit aussi une alerte quand un générateur est finis et quand tout les générateurs sont finis
 
 <img width="500" height="300" alt="image" src="https://github.com/user-attachments/assets/c036e8b4-473b-48a7-8d31-2774c5da1204" />
 
-<img width="400" height="300" alt="image" src="https://github.com/user-attachments/assets/2f0f8c2d-a5e2-4d78-978f-4a69e044b112" />
-
-
 Les joueurs ne vois pas mais peuvent quand même le comprendre via un feedback sonore pour tout les joueurs proche;
 
 - Un joueur fais un générateur et rate son skillcheck alors le générateur explose.
 
-- Un joueur qui franchit un obstacle rapidement entend un bruit particulier et les joueurs aussi peuvent l'entendre.
+- Un joueur qui franchit un obstacle rapidement.
 
 - un joueur entre en courant dans le casier.
 
