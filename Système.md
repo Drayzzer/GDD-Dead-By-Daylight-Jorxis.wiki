@@ -59,6 +59,21 @@ Un joueur a 3 états de santé;
 
 peut bénéficier d'états spéciaux. 
 
+
+## Skillchecks
+
+C'est une roulette qui apparaît a l'écran de manière aléatoire pendant que les survivants effectue une action de survie (réparer, soigner) mais il n'y en a pas pour ouvrir les portes de sortie ou trappe. Les survivants doivent appuyer sur un bouton au bon moment sous risque de rater l'action 
+
+le skillchecks s'annonce un peu avant avec un bruit sonore très distinct qui permet au joueur de savoir et pouvoir se préparer a appuyer sur le bouton 
+
+le skillchecks se compose de 3 zones : 
+
+- La zone noir qui signifie l'échec du skillcheks ce qui retire de la progression et indique la position au tueur
+- La zone transparente qui signifie le bon timing et rien ne se passe hormis un feedback sonore pour dire au joueur qui a fait juste.
+- la petite zone blanche qui signifie un timing excellent et le survivant gagne 1% de progression sur l'action en cours
+
+peut etre alterer ou améliorer en fonction des compétences.
+
 ## Générateur 
 
 Un générateur se répare plus ou moins rapidement en fonction du nombre de joueurs sur le générateur;
