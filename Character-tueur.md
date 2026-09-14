@@ -28,7 +28,7 @@ Maintenir M2 permet de poser ou réarmer un piège désactivé. Poser un piège 
 
 Les Survivants pris dans un piège subissent des dégâts et sont immobilisés. Ils peuvent maintenir M1 pour se libérer.
 
-**DÉSARMER LES PIÈGES**
+### DÉSARMER LES PIÈGES
 
 Les Survivants peuvent maintenir la touche M1 pour désarmer les pièges à ours.
 
@@ -36,7 +36,7 @@ Les Survivants peuvent maintenir la touche M1 pour libérer d'autres Survivants 
 
 *** 
 
-### The Wraith
+## The Wraith
 
 <img width="400" height="500" alt="Capture d&#39;écran 2026-09-11 155240" src="https://github.com/user-attachments/assets/496a25e3-a28d-436c-a8a0-b11eed7ec8de" />
 
@@ -46,7 +46,8 @@ Vitesse de déplacement : 4.6m/s
 
 Taille : Grand
 
-Pouvoir : **INVISIBILITÉ**
+Pouvoir : 
+### INVISIBILITÉ
 
 The Wraith commence la partie en état d'Invisibilité.
 
@@ -59,7 +60,7 @@ Sous l'effet de l'Invisibilité :
 - Invisible pour les Survivants situés à plus de 20 m.
 - Translucide pour les Survivants situés à moins de 20 m.
 
-**DÉSACTIVER LE CAMOUFLAGE**
+### DÉSACTIVER LE CAMOUFLAGE
 
 Maintenir le bouton droit de la souris (M2) permet basculer entre les états camouflé et non camouflé.
 
@@ -67,7 +68,7 @@ Après avoir désactivé le camouflage, la vitesse de déplacement de The Wraith
 
 *** 
 
-### The Hillbilly
+## The Hillbilly
 
 <img width="400" height="500" alt="Capture d&#39;écran 2026-09-11 163007" src="https://github.com/user-attachments/assets/f6f54864-2247-4916-afbd-5d30d0831ca0" />
 
@@ -77,7 +78,8 @@ Vitesse de déplacement : 3.6m/s
 
 Taille : Grand
 
-Pouvoir : **COURSE À LA TRONÇONNEUSE**
+Pouvoir : 
+### COURSE À LA TRONÇONNEUSE
 
 Maintenir le bouton d'action secondaire (M2) permet à The Hillbilly charger la tronçonneuse. Une fois la charge complète, The HillBilly passe en mode course à la tronçonneuse. 
 
@@ -87,7 +89,7 @@ Pendant la course à la tronçonneuse :
 - Frapper un Survivant le met à terre.
 - Frapper une palette ou un mur destructible les brise instantanément.
 
-**SURRÉGIME**
+### SURRÉGIME
 
 Utiliser la tronçonneuse remplis la jauge de Surrégime.
 
@@ -100,7 +102,7 @@ En mode Surrégime :
 
 *** 
 
-### The Nurse
+## The Nurse
 
 <img width="400" height="500" alt="Capture d&#39;écran 2026-09-11 163225" src="https://github.com/user-attachments/assets/93d568ec-8fb2-4050-b2fe-127445583715" />
 
@@ -110,7 +112,8 @@ Vitesse de déplacement : 3.8m/s
 
 Taille : Moyenne
 
-Pouvoir : **TELEPORTATION**
+Pouvoir : 
+### TELEPORTATION
 
 The Nurse commence avec 2 charges de Téléportation.
 
@@ -120,7 +123,7 @@ Après une Téléportation, The Nurse dispose d'une fenêtre de 1,5 s pour attaq
 
 Chaque Téléportation consomme 1 charge et nécessite 3 s pour se recharger.
 
-**FATIGUE**
+### FATIGUE
 
 Mettre fin à une Téléportation provoque une Fatigue de 2 s qui réduit la vitesse de déplacement et la visibilité.
 
@@ -130,7 +133,7 @@ Attaquer ajoute 1 s de Fatigue.
 
 *** 
 
-### The Hag
+## The Hag
 
 <img width="400" height="500" alt="Capture d&#39;écran 2026-09-11 163705" src="https://github.com/user-attachments/assets/86a98144-b6ac-4360-a7ae-2cbcbade6d66" />
 
@@ -140,7 +143,8 @@ Vitesse de déplacement : 4.4 m/s
 
 Taille : Moyenne
 
-Pouvoir : **PIEGE A FANTASME**
+Pouvoir : 
+### PIEGE A FANTASME
 
 The Hag commence avec 10 Pièges à fantasme.
 
@@ -148,13 +152,13 @@ Maintenir M2 place un piège. Placer un piège supplémentaire au delà de 10 su
 
 Les Survivants qui marchent ou courent à moins de 2,5 m d'un piège le déclenchent.
 
-**TÉLÉPORTATION**
+### TÉLÉPORTATION
 
 Lorsqu'un Piège de fantasme est déclenché, un Fantasme de boue apparaît pendant 6 s. Les Fantasmes de boue ressemblent à The Hag et émettent un faux Rayon de terreur de 8 m.
 
 Appuyer sur Ctrl gauche à moins de 48 m d'un piège déclenché y téléporte The Hag.
 
-**EFFACER**
+### EFFACER
 
 Les Survivants peuvent s'accroupir pour éviter de déclencher les Pièges à fantasme.
 
@@ -162,7 +166,7 @@ Les Survivants peuvent maintenir la touche M1 pour retirer un piège.
 
 *** 
 
-### The Shape
+## The Shape
 
 <img width="400" height="500" alt="image" src="https://github.com/user-attachments/assets/77bb94b0-bae5-4483-b881-d5b94ea24cc3" />
 
@@ -172,7 +176,8 @@ Vitesse de déplacement : 4.6m/s
 
 Taille : Grand
 
-Pouvoir : **MODE TRAQUEUR / MODE POURSUIVANT**
+Pouvoir : 
+###MODE TRAQUEUR / MODE POURSUIVANT
 
 Appuyer sur Ctrl gauche fait basculer entre le mode Traqueur et le mode Poursuivant.
 
@@ -189,7 +194,7 @@ En mode Poursuivant :
 - Étourdissements par palette réduits de 20 %.
 - Rayon de terreur de 16 m.
 
-TRAQUE
+### TRAQUE
 
 En mode Traque, maintenir M2 fait ralentir The Shape et traque les Survivants. The Shape traque plus rapidement lorsqu'il est immobile.
 
@@ -198,7 +203,7 @@ Lorsque la jauge de traque est pleine :
 - Impossible d'activer le mode Traque.
 - Appuyez sur Ctrl gauche pour activer « Mal incarné » pendant 60 s.
 
-MAL INCARNÉ
+### MAL INCARNÉ
 
 Lorsque la jauge de Traque est pleine, appuyer sur Ctrl gauche pour activer Mal incarné pendant 60 s.
 
@@ -212,7 +217,7 @@ Sous l'effet de Mal incarné :
 
 En mode Mal incarné, appuyer sur le clic gauche (M1) à proximité d'un survivant pour le tuer s'il est à la deuxième étape de crochet.
 
-COUP MEURTRIER
+### COUP MEURTRIER
 
 En mode « Mal incarné », maintenir M2 charge le Coup meurtrier.
 
@@ -224,7 +229,7 @@ Toucher une palette ou un mur destructible le brise grâce à une attaque spéci
 
 *** 
 
-### The doctor
+## The doctor
 
 <img width="400" height="500" alt="Capture d&#39;écran 2026-09-11 164413" src="https://github.com/user-attachments/assets/0cc1e2c8-336a-4f6e-91e4-53ff96e3d5ec" />
 
@@ -234,16 +239,17 @@ Vitesse de déplacement : 4.6 m/s
 
 Taille : Grand
 
-Pouvoir : **ÉLECTROCHOC**
+Pouvoir : 
+### ÉLECTROCHOC
 
-Maintenir le bouton M2 envoye une décharge électrique à 12 m devant The Doctor ; elle explose après un délai de 0,8 s.
+Maintenir le bouton M2 envoie une décharge électrique à 12 m devant The Doctor ; elle explose après un délai de 0,8 s.
 
 Un Survivant touché par l'Électrochoc :
 - Pousse un cri.
 - Est incapable d'interagir avec des objets pendant 2,5 s.
 - Augmente le niveau de Folie de 0,5.
 
-**DÉCHARGE STATIQUE**
+### DÉCHARGE STATIQUE
 
 Maintenir la touche Ctrl gauche génère une décharge électrique couvrant une zone équivalente au rayon de terreur du Docteur.
 
@@ -253,7 +259,7 @@ Un Survivant touché par la Décharge statique :
 
 La Décharge statique a un temps de recharge de 45 secondes, réduit de 15 secondes si elle ne touche aucun Survivant.
 
-**FOLIE**
+### FOLIE
 
 La Folie comporte 3 niveaux, avec des effets de démence croissants.
 
@@ -273,7 +279,7 @@ Les Survivants au stade Folie III peuvent maintenir le clic gauche (M1) pour « 
 
 *** 
 
-### The Cannibal
+## The Cannibal
 
 <img width="400" height="500" alt="Capture d&#39;écran 2026-09-11 165522" src="https://github.com/user-attachments/assets/a435cf1c-1a1b-45e5-b1d2-eb8010618def" />
 
@@ -283,7 +289,8 @@ Vitesse de déplacement : 4.6m/s
 
 Taille : Grand
 
-Pouvoir : **BALAYAGE À LA TRONÇONNEUSE**
+Pouvoir : 
+### BALAYAGE À LA TRONÇONNEUSE
 
 The Cannibal commence avec 3 jetons de Balayage à la tronçonneuse.
 
@@ -294,7 +301,7 @@ Pendant un Balayage à la tronçonneuse :
 - Toucher un Survivant le met à terre.
 - Toucher une palette ou un mur destructible le détruit grâce à une action spéciale.
 
-**CHARGES DE TRONÇONNEUSE**
+### CHARGES DE TRONÇONNEUSE
 
 Appuyer sur M2 pendant un Balayage à la tronçonneuse réinitialise la durée du Balayage.
 
@@ -302,7 +309,7 @@ Chaque Balayage consomme 1 jeton.
 
 Les jetons de Balayage à la tronçonneuse mettent 4 secondes à se recharger.
 
-**CRISE DE RAGE**
+### CRISE DE RAGE
 
 Le Cannibale entre en crise de rage lorsqu'il :
 - Charge sa tronçonneuse pendant plus de 3 s.
@@ -317,7 +324,7 @@ La crise de rage dure 1 s de plus pour chaque jeton de balayage consommé.
 
 *** 
 
-### The Huntress
+## The Huntress
 
 <img width="400" height="500" alt="Capture d&#39;écran 2026-09-14 094305" src="https://github.com/user-attachments/assets/020fd2fd-2444-4646-b64f-b46f9cd62010" />
 
@@ -327,7 +334,8 @@ Vitesse de déplacement : 4.4m/s
 
 Taille : Grand
 
-Pouvoir : **HACHETTE**
+Pouvoir : 
+### HACHETTE
 
 The Huntress commence avec 7 hachettes.
 
@@ -341,7 +349,7 @@ The Huntress possède une Berceuse d'une portée de 45 m.
 
 *** 
 
-### The Nightmare
+## The Nightmare
 
 <img width="400" height="500" alt="Capture d&#39;écran 2026-09-14 094901" src="https://github.com/user-attachments/assets/7cc01c72-931e-45aa-92a7-2eda28b09d89" />
 
@@ -351,7 +359,8 @@ Vitesse de déplacement : 4.6m/s
 
 Taille : Moyen
 
-Pouvoir : **SOMMEIL**
+Pouvoir : 
+### SOMMEIL
 
 5 réveils apparaissent sur la carte.
 
@@ -368,7 +377,7 @@ Les survivants endormis peuvent se réveiller en :
 
 L'utilisation d'un réveil rend le survivant immunisé contre l'accumulation de progression de sommeil pendant 30 secondes.
 
-**PIÈGE ONIRIQUE**
+### PIÈGE ONIRIQUE
 
 Appuyer sur Ctrl gauche alterne entre les Pièges oniriques et les Palettes oniriques.
 
@@ -382,7 +391,7 @@ Le Piège onirique a un temps de recharge de 7 secondes.
 
 The Nightmare possède une Berceuse d'un rayon de 32 mètres.
 
-**PALETTE ONIRIQUE**
+### PALETTE ONIRIQUE
 
 Appuyer sur Ctrl gauche alterne entre les Pièges oniriques et les Palettes oniriques.
 
@@ -396,7 +405,7 @@ Les Survivants éveillés touchés par l'éclatement voient leur progression de 
 
 Les Survivants endormis touchés par l'éclatement subissent des dégâts.
 
-**PROJECTION ONIRIQUE**
+### PROJECTION ONIRIQUE
 
 Maintenir la touche Ctrl gauche permet de se téléporter vers un générateur ou un survivant endormi en train de se soigner ou d'être soigné.
 
@@ -406,7 +415,7 @@ La Projection onirique a un temps de recharge de 30 s, réduit de 15 % pour chaq
 
 *** 
 
-### The Pig
+## The Pig
 
 <img width="400" height="500" alt="Capture d&#39;écran 2026-09-14 095957" src="https://github.com/user-attachments/assets/f4e6e9f7-2eb2-4ae1-9fbb-220b326a7276" />
 
@@ -416,7 +425,8 @@ Vitesse de déplacement : 4.6m/s
 
 Taille : Moyenne
 
-Pouvoir : **EMBUSCADE**
+Pouvoir : 
+### EMBUSCADE
 
 Appuyer sur Ctrl gauche permet à The Pig de s'accroupir :
 - The Pig deviens indétectable.
@@ -427,7 +437,7 @@ En position accroupie, maintenir le clic gauche (M1) charge l'attaque en embusca
 
 Relâcher le clic gauche (M1) interromps l'attaque en embuscade prématurément.
 
-**PIÈGE À OURS INVERSÉ**
+### PIÈGE À OURS INVERSÉ
 
 The Pig commence avec 4 pièges à ours inversés.
 
@@ -439,7 +449,7 @@ Si le Survivant ne parvient pas à retirer le piège dans un délai de 150 secon
 
 Si le Survivant tente de s'échapper par une porte de sortie alors qu'il porte un piège actif, il meurt.
 
-**BOITE DE JIGSAW**
+### BOITE DE JIGSAW
 
 5 boîtes de Jigsaw apparaissent sur la carte.
 
@@ -449,7 +459,7 @@ Chaque boîte de Jigsaw a une chance de retirer le piège à ours inversé. La c
 
 *** 
 
-### The Clown
+## The Clown
 
 <img width="400" height="500" alt="Capture d&#39;écran 2026-09-14 100834" src="https://github.com/user-attachments/assets/faec8e1f-ffad-49a2-bdbc-58e8d1662ca4" />
 
@@ -459,7 +469,8 @@ Vitesse de déplacement : 4.6m/s
 
 Taille : Grand
 
-Pouvoir : **BOUTEILLES**
+Pouvoir : 
+### BOUTEILLES
 
 Commencez avec 6 bouteilles. Appuyez sur Ctrl gauche pour alterner entre le tonique et l'antidote.
 
@@ -469,17 +480,17 @@ Appuyer sur M1 annule le lancer.
 
 Maintenir Ctrl gauche recharge les bouteilles.
 
-**BOUTEILLE TONIQUE**
+### BOUTEILLE TONIQUE
 
 Le tonique explose dans un nuage de gaz violet à l'impact. Les survivants pris dans le nuage subissent l'effet Entravé pendant 1,6 seconde.
 
-**BOUTEILLE ANTIDOTE**
+### BOUTEILLE ANTIDOTE
 
 L'Antidote explose en un nuage de gaz blanc à l'impact. Au bout d'une seconde, le gaz vire au jaune. Tant qu'il est jaune, toute personne présente dans le nuage bénéficie d'un bonus de 12 % de Hâte, qui persiste pendant 6 secondes.
 
 *** 
 
-### The spirit
+## The spirit
 
 <img width="400" height="500" alt="Capture d&#39;écran 2026-09-14 101603" src="https://github.com/user-attachments/assets/715c33bf-5306-44e8-bdda-3db96523ad96" />
 
@@ -489,7 +500,8 @@ Vitesse de déplacement : 4.4m/s
 
 Taille : Moyenne
 
-Pouvoir : **DÉPLACEMENT EN PHASE**
+Pouvoir : 
+### DÉPLACEMENT EN PHASE
 
 Maintenir le bouton d'action secondaire (M2) lance le Déplacement spectral et laisse une enveloppe derrière The Spirit.
 
@@ -505,7 +517,7 @@ Le Déplacement spectral dure jusqu'à 5 secondes. Relâcher le bouton l'interro
 
 Le temps de recharge du Déplacement spectral dépend de sa durée, jusqu'à un maximum de 15 secondes.
 
-**PHASAGE PASSIF**
+### PHASE PASSIVE
 
 Pendant le Déplacement spectral, vous laissez derrière vous une Enveloppe qui émet un rayon de terreur et entre en collision avec les Survivants.
 
@@ -513,7 +525,7 @@ Lorsque vous n'utilisez pas le Déplacement spectral, vous apparaissez et dispar
 
 *** 
 
-### The Legion
+## The Legion
 
 <img width="400" height="500" alt="Capture d&#39;écran 2026-09-14 102306" src="https://github.com/user-attachments/assets/a3e67dc9-0805-4be0-aa52-84547578cde1" />
 
@@ -523,7 +535,8 @@ Vitesse de déplacement : 4.6m/s
 
 Taille : Moyenne
 
-Pouvoir : **FRÉNÉSIE SAUVAGE**
+Pouvoir : 
+### FRÉNÉSIE SAUVAGE
 
 Appuyer sur M2 active Frénésie sauvage.
 
@@ -539,7 +552,7 @@ Frénésie sauvage dure jusqu'à 11 s. Appuyer sur M2 met fin prématurément à
 
 Le temps de recharge de Frénésie sauvage dépend de la durée de l'effet, jusqu'à 15 s.
 
-**ENTAILLE SAUVAGE**
+### ENTAILLE SAUVAGE
 
 Pendant la Frénésie sauvage, appuyer sur M1 effectue une Entaille sauvage.
 
@@ -552,7 +565,7 @@ The Legion obtient un bonus de vitesse cumulable de 0,24 m/s par Survivant touch
 
 La cinquième Entaille sauvage consécutive mettra instantanément le Survivant à terre.
 
-**FATIGUE**
+### FATIGUE
 
 Mettre fin à la Frénésie sauvage provoque une Fatigue de 2,5 s qui réduit la vitesse de déplacement et la visibilité.
 
@@ -560,7 +573,7 @@ Toucher un Survivant affecté par Hémorragie profonde, appuyer sur M2 ou rater 
 
 *** 
 
-### The Plague
+## The Plague
 
 <img width="400" height="500" alt="Capture d&#39;écran 2026-09-14 103220" src="https://github.com/user-attachments/assets/fd917f85-e103-4e6a-934c-7f189fc9b57e" />
 
@@ -570,7 +583,8 @@ Vitesse de déplacement : 4.6m/s
 
 Taille : Grand
 
-Pouvoir : **PURGE VILE**
+Pouvoir : 
+### PURGE VILE
 
 Maintenir le bouton d'attaque secondaire (M2) charge Purge vile et le relâcher projette un jet de vomi qui infecte les Survivants et les objets.
 
@@ -581,7 +595,7 @@ une durée de 1,875 s.
 
 Les Survivants accumulent de la Maladie en fonction de la quantité de vomi qu'ils reçoivent.
 
-**MALADIE**
+### MALADIE
 
 Les Survivants accumulent de la Maladie en :
 
@@ -603,7 +617,7 @@ Vomissent occasionnellement.
 
 Infectent les Survivants et les objets avec lesquels ils interagissent.
 
-**BASSINS DE DÉVOTION**
+### BASSINS DE DÉVOTION
 
 6 bassins de dévotion apparaissent sur la carte. L'un d'eux est corrompu.
 
@@ -613,7 +627,7 @@ Maintenir la touche ESPACE aux bassins de dévotion corrompus absorbe la corrupt
 
 Lorsque les 6 bassins de dévotions sont corrompus, ils deviennent tous non corrompus et la Purge vile est immédiatement remplacée par la Purge corrompue pendant 60 secondes.
 
-**PURGE CORROMPUE**
+### PURGE CORROMPUE
 
 Maintenir le bouton M2 charge Purge corrompue et le relâcher pour projeter un jet de vomi rouge infligeant des dégâts aux Survivants.
 
@@ -623,7 +637,7 @@ Plus Purge corrompue est chargée longtemps, plus la quantité de vomi projetée
 
 *** 
 
-### The Ghost Face
+## The Ghost Face
 
 <img width="400" height="500" alt="Capture d&#39;écran 2026-09-14 104622" src="https://github.com/user-attachments/assets/c8e19708-4ea1-43a9-80aa-3e3b303f2f25" />
 
@@ -633,7 +647,8 @@ Vitesse de déplacement : 4.6m/s
 
 Taille : Moyenne
 
-Pouvoir : **LINCEUL NOCTURNE**
+Pouvoir : 
+### LINCEUL NOCTURNE
 
 Appuyer sur le bouton d'action secondaire (M2) active Linceul nocturne :
 - The Ghost Face deviens indétectable.
@@ -645,7 +660,7 @@ Linceul nocturne a un temps de recharge de 15 secondes.
 
 Appuyer sur Ctrl gauche permet de s'accroupir ; la vitesse de déplacement de The Ghost Face passe alors à 4 m/s.
 
-**TRAQUE**
+### TRAQUE
 
 Sous l'effet de Linceul nocturne, maintenir le bouton d'action secondaire (M2) permet de traquer les Survivants et faire progresser leur jauge de traque individuelle.
 
@@ -653,7 +668,7 @@ Lorsque vous êtes partiellement à couvert, The Ghost Face peut se pencher pour
 
 Frapper un Survivant réinitialise sa progression de traque.
 
-**MARQUÉ**
+### MARQUÉ
 
 Lorsqu'un Survivant a atteint le maximum de progression de Traque, il devient Marqué pendant 60 secondes.
 
@@ -665,7 +680,7 @@ Ghost Face bénéficie de l'Instinct du tueur à l'encontre du Survivant qui le 
 
 *** 
 
-### The Demogorgon
+## The Demogorgon
 
 <img width="400" height="500" alt="Capture d&#39;écran 2026-09-14 105457" src="https://github.com/user-attachments/assets/e8e202b0-673a-419c-8073-181deb6b77f3" />
 
@@ -675,7 +690,8 @@ Vitesse de déplacement : 4.6m/s
 
 Taille : Grand
 
-Pouvoir : **DÉCHIQUETAGE**
+Pouvoir : 
+### DÉCHIQUETAGE
 
 Maintenir le bouton M2 permet de charger une attaque de Déchiquetage pendant au moins 0,65 s, puis appuyer sur M1 permet à The Demogorgon de se propulser vers l'avant. Tout Survivant touché par cette attaque subit des dégâts.
 
@@ -683,7 +699,7 @@ Les palettes et les murs destructibles touchés par le Déchiquetage sont détru
 
 Pendant la charge du Déchiquetage, The Demogorgon bénéficie de l'Instinct du tueur concernant les Survivants situés à proximité de portails actifs.
 
-**PORTAILS**
+### PORTAILS
 
 Vous commencez avec 6 portails.
 
@@ -695,7 +711,7 @@ The Demogorgon bénéficie de l'effet Indétectable pendant 12 s après être so
 
 Les Survivants se trouvant à moins de 4 m d'un portail actif subissent l'effet Inconscient.
 
-**SCELLER DES PORTAILS**
+### SCELLER LES PORTAILS
 
 Les Survivants peuvent maintenir la touche M1 enfoncée sur un Portail actif pour le sceller définitivement. Les Survivants peuvent coopérer pour sceller un Portail plus rapidement.
 
@@ -703,7 +719,7 @@ Le scellement réussi d'un Portail avertira The Demogorgon.
 
 *** 
 
-### The Oni
+## The Oni
 
 <img width="400" height="500" alt="Capture d&#39;écran 2026-09-14 111959" src="https://github.com/user-attachments/assets/c3f39468-63ee-4e67-8acb-7c0369f0c52a" />
 
@@ -713,7 +729,8 @@ Vitesse de déplacement : 4.6m/s
 
 Taille : Grand
 
-Pouvoir : **ABSORPTION DE SANG**
+Pouvoir : 
+### ABSORPTION DE SANG
 
 Maintenir le bouton d'action secondaire (M2) absorbe les Orbes de sang à proximité et gagne 2,5 % de Fureur sanguine par Orbe.
 
@@ -728,7 +745,7 @@ Les Survivants blessés laissent tomber des Orbes de sang :
 - 1 Orbe en s'accroupissant.
 - 5 Orbes en étant accroché.
 
-**FUREUR SANGUINAIRE**
+### FUREUR SANGUINAIRE
 
 Une fois la jauge suffisamment remplie, maintenir la touche Ctrl gauche active la Fureur sanguinaire :
 - The Oni accède à la Ruée démoniaque.
@@ -738,7 +755,7 @@ La durée de la Fureur sanguinaire est réduite de 7 secondes lorsque vous mette
 
 La Fureur sanguinaire prend fin après 45 secondes ou lorsque vous ramassez un Survivant. Si la Fureur sanguinaire s'arrête parce que vous ramassez un Survivant, la progression restante est conservée.
 
-**RUÉE DÉMONIAQUE**
+### RUÉE DÉMONIAQUE
 
 Sous l'effet de Furie sanguinaire, maintenir le bouton M2 effectue une Ruée démoniaque.
 
@@ -748,7 +765,7 @@ Appuyer sur M1 met fin à la Ruée démoniaque et porte un Coup démoniaque, met
 
 Relâcher M2 annule la Ruée démoniaque.
 
-**FRAPPE DÉMONIAQUE**
+### FRAPPE DÉMONIAQUE
 
 En mode Furie sanguinaire, maintenir le bouton d'attaque (M1) effectue une Frappe démoniaque.
 
@@ -756,7 +773,7 @@ Frappe démoniaque lance une attaque qui met instantanément à terre les Surviv
 
 *** 
 
-### The Deathslinger
+## The Deathslinger
 
 <img width="400" height="500" alt="Capture d&#39;écran 2026-09-14 113402" src="https://github.com/user-attachments/assets/6ed5bc85-a87b-4ea2-943d-49c142af8f89" />
 
@@ -766,7 +783,8 @@ Vitesse de déplacement : 4.4 m/s
 
 Taille : Grand
 
-Pouvoir : **HARPONNEUSE**
+Pouvoir : 
+### HARPONNEUSE
 
 Maintenir M2 vise avec la harponneuse, puis appuyer sur M1 tire jusqu'à 18 m.
 
@@ -776,7 +794,7 @@ Appuyer sur M1 pour attaquer ; cela rompt la chaîne et blesse le Survivant s'il
 
 Appuyer sur Ctrl gauche pour recharge la harponneuse.
 
-**ROMPRE LA CHAÎNE**
+### ROMPRE LA CHAÎNE
 
 Un Survivant peut se déplacer légèrement lorsqu'il est touché par le harpon et tenter de se libérer en exerçant une tension sur la chaîne. La chaîne est mise sous tension lorsqu'elle entre en contact avec l'environnement.
 
@@ -786,7 +804,7 @@ The Deathslinger est étourdi pendant un court instant lorsque la chaîne rompt.
 
 *** 
 
-### The Executioner
+## The Executioner
 
 <img width="400" height="500" alt="Capture d&#39;écran 2026-09-14 114020" src="https://github.com/user-attachments/assets/abd3e5e0-7807-44d5-8dcc-eae7d1b106d2" />
 
@@ -796,7 +814,8 @@ Vitesse de déplacement : 4.6m/s
 
 Taille : Grand
 
-Pouvoir : **TRAÎNÉE DE TOURMENT**
+Pouvoir : 
+### TRAÎNÉE DE TOURMENT
 
 Maintenez M2 pour tracer des Traînées de tourment au sol pendant une durée maximale de 10 s.
 
@@ -808,7 +827,7 @@ Les survivants qui marchent ou courent sur les Traînées de tourment :
 
 Une Traînée de tourment peut être utilisée pendant sa recharge, récupérant 1 s d'utilisation toutes les 4 s.
 
-**CHÂTIMENT DES DAMNES**
+### CHÂTIMENT DES DAMNES
 
 Lors de la création d'une Traînée de tourment, appuyer sur M1 lance Châtiment des damnés, un projectile se déplaçant au sol.
 
@@ -818,7 +837,7 @@ Les Survivants touchés par Châtiment des damnés subissent des dégâts.
 
 Châtiment des damnés consomme 2 secondes de la durée de Traînée de tourment.
 
-**CAGE D'EXPIATION**
+### CAGE D'EXPIATION
 
 Les survivants qui marchent ou courent sur les Traînées de tourment subissent le Tourment.
 
@@ -832,7 +851,7 @@ Si le survivant qui devait être envoyé dans une Cage en était à la deuxième
 
 *** 
 
-### The Blight
+## The Blight
 
 <img width="400" height="500" alt="Capture d&#39;écran 2026-09-14 115010" src="https://github.com/user-attachments/assets/575da515-185d-4a95-8952-46436811f4a5" />
 
@@ -842,7 +861,8 @@ Vitesse de déplacement : 4.4m/s
 
 Taille : Moyenne
 
-Pouvoir : **RUÉE**
+Pouvoir : 
+### RUÉE
 
 The Blight commence avec 5 jetons de Ruée.
 
@@ -858,13 +878,13 @@ Chaque jeton de Ruée met 2 secondes à se recharger.
 
 Briser une palette consomme 2 jetons de Ruée.
 
-**FATIGUE**
+### FATIGUE
 
 Mettre fin à une Ruée sans attaquer provoque un état de Fatigue de 2,5 secondes, réduisant la vitesse de déplacement et la visibilité.
 
 *** 
 
-### The Twins
+## The Twins
 
 <img width="400" height="500" alt="Capture d&#39;écran 2026-09-14 115447" src="https://github.com/user-attachments/assets/c0373438-ee6e-413a-b996-63d6bf985c8c" />
 
@@ -874,7 +894,8 @@ Vitesse de déplacement : 4.6m/s
 
 Taille : Grand
 
-Pouvoir : **VICTOR**
+Pouvoir : 
+### VICTOR
 
 Appuyer sur M2 détache Victor de la poitrine de Charlotte.
 
@@ -892,7 +913,7 @@ En contrôlant Charlotte alors que Victor est détaché :
 - Les survivants situés à moins de 12 m de Victor qui ne sont pas accroupis sont révélés par Instinct du tueur.
 - Appuyez sur M2 pour rappeler Victor.
 
-**BOND**
+### BOND
 
 En contrôlant Victor, maintenir le bouton M2 charge un Bond, puis appuyer sur M1 fait bondir en avant. Victor s'agrippera à tout Survivant sain touché en lui infligeant des dégâts, et mettra à terre tout Survivant blessé.
 
@@ -907,7 +928,7 @@ Les Survivants peuvent maintenir la touche ESPACE pendant 10 s pour se débarras
 
 Le contrôle du joueur repasse à Charlotte.
 
-**ÉCRASER**
+### ÉCRASER
 
 Lorsque Victor est vulnérable, les Survivants peuvent maintenir la touche d'attaque (M1) pour l'écraser, le renvoyant ainsi vers Charlotte avec un temps de recharge de 20 secondes.
 
@@ -921,7 +942,7 @@ Si Victor s'agrippe à un Survivant, ce Survivant :
 
 *** 
 
-### The Trickster
+## The Trickster
 
 <img width="400" height="500" alt="Capture d&#39;écran 2026-09-14 120557" src="https://github.com/user-attachments/assets/ac788d0d-6a7f-4921-b6b5-3760a7c56a17" />
 
@@ -931,7 +952,8 @@ Vitesse de déplacement : 4.4m/s
 
 Taille : Moyenne
 
-Pouvoir : **LAMES DE LANCER**
+Pouvoir : 
+### LAMES DE LANCER
 
 The Trickster démarre avec 36 Lames.
 
@@ -951,7 +973,7 @@ Appuyer sur ESPACE devant un Casier recharge les Lames
 
 The Trickser a une Berceuse de 44 mètres.
 
-**RANGS DE STYLE**
+### RANGS DE STYLE
 
 The Trickster démarre au Rang de style E. Les Rangs de style sont E, D, C, B, A, et S.
 
@@ -974,7 +996,7 @@ The Trickster gagne des points de Rang de Style grâce aux actions suivantes :
 
 Plus le rang de style est élevé, plus vite The Trickster recharge et tire ses lames.
 
-**EVENEMENT PRINCIPAL**
+### EVENEMENT PRINCIPAL
 
 Quand The Trickster atteint le rang S, il gagne Instinct de Tueur sur tout les survivants à moins de 44 mètres pendant 4.4 secondes.
 
@@ -992,7 +1014,7 @@ Perdre le Rang de Style S ou y mettre fin prématurément réduit le Rang de Sty
 
 *** 
 
-### The Nemesis
+## The Nemesis
 
 <img width="400" height="500" alt="Capture d&#39;écran 2026-09-14 140550" src="https://github.com/user-attachments/assets/a96e5c9f-d79f-40b9-8c60-e0b2fcdd19f6" />
 
@@ -1002,7 +1024,8 @@ Vitesse de déplacement : 4.6 m/s
 
 Taille : Grand
 
-Pouvoir : **FRAPPE DE TENTACULE**
+Pouvoir : 
+### FRAPPE DE TENTACULE
 
 Maintenir le bouton secondaire (M2) charge la Frappe de tentacule, puis appuyer sur le bouton principal (M1) déclenche une attaque de 5 mètres.
 
@@ -1012,7 +1035,7 @@ Toucher un Survivant non contaminé :
 
 Toucher un Survivant contaminé lui inflige des dégâts.
 
-**NIVEAU DE MUTATION**
+### NIVEAU DE MUTATION
 
 The Nemesis commence au niveau de mutation 1. Le niveau de mutation 2 se débloque après 5 points, et le niveau de mutation 3 se débloque après 9 points supplémentaires.
 
@@ -1031,7 +1054,7 @@ murs destructibles.
 Au niveau de mutation 3, l'Attaque tentaculaire a une portée de 6,5 m et offre une
 mobilité améliorée pendant sa charge.
 
-**ZOMBIES**
+### ZOMBIES
 
 Deux zombies apparaissent aléatoirement près de crochets et parcourent la carte.
 
@@ -1045,7 +1068,7 @@ Les zombies peuvent être détruits par les survivants en les étourdissant. Ils
 
 Les zombies peuvent être étourdis pendant 15 secondes s'ils sont aveuglés.
 
-**VACCIN**
+### VACCIN
 
 Les survivants peuvent être contaminés par la Frappe de Tentacule du Némésis ou par les attaques de zombies.
 
@@ -1057,7 +1080,7 @@ Les survivants peuvent utiliser le vaccin pour se soigner ou soigner un autre su
 
 *** 
 
-### The Cenobite
+## The Cenobite
 
 <img width="400" height="500" alt="image" src="https://github.com/user-attachments/assets/16de1dda-4c45-4910-b837-443d6cf594de" />
 
@@ -1067,7 +1090,8 @@ Vitesse de déplacement : 4.6m/s
 
 Taille : Grand
 
-Pouvoir : **CHAÎNE POSSÉDÉE**
+Pouvoir : 
+### CHAÎNE POSSÉDÉE
 
 Maintenir M2 vise un Portail et relâcher M2 le place. Une fois le Portail ouvert, appuyer sur M1 en fait surgir une Chaîne possédée.
 
@@ -1086,7 +1110,7 @@ Lorsqu'il est entravé par des Chaînes, le Survivant :
 
 Les Survivants peuvent maintenir M1 pour se libérer des Chaînes ou se déplacer pour les briser contre des murs et des objets.
 
-**CONFIGURATION DES LAMENTATIONS**
+### CONFIGURATION DES LAMENTATIONS
 
 La Configuration des Lamentations apparaît aléatoirement sur la carte. Tant qu'elle n'est pas résolue, le minuteur de la Chasse aux chaînes progresse.
 
@@ -1102,11 +1126,11 @@ Le Cénobite peut appuyer sur ESPACE pour ramasser la Configuration des Lamentat
 - L'immobilisation des Survivants par 3 chaînes.
 - La réapparition de la Configuration des Lamentations après 10 s.
 
-**TÉLÉPORTATION**
+### TÉLÉPORTATION
 
 Lorsqu'un Survivant résout la Configuration des Lamentations, appuyez sur Ctrl gauche pour vous téléporter près de ce Survivant. Le minuteur de la Traque aux chaînes est réinitialisé et la Configuration des Lamentations réapparaît au bout de 45 s.
 
-**CHASSE AUX CHAINES**
+### CHASSE AUX CHAINES
 
 Si la Configuration des Lamentations reste irrésolue pendant 90 secondes, une Chasse aux chaînes débute.
 
@@ -1116,7 +1140,7 @@ Une Chasse aux chaînes ne se déclenche pas s'il ne reste qu'un seul Survivant 
 
 *** 
 
-### The Artist
+## The Artist
 
 <img width="400" height="500" alt="Capture d&#39;écran 2026-09-14 150120" src="https://github.com/user-attachments/assets/7bedff12-2104-4144-a261-72b6228d46f3" />
 
@@ -1126,7 +1150,8 @@ Vitesse de déplacement : 4.6m/s
 
 Taille : Moyenne
 
-Pouvoir : **CORBEAUX FÉROCES**
+Pouvoir : 
+### CORBEAUX FÉROCES
 
 The Artist commence avec 3 Corbeaux féroces.
 
@@ -1143,7 +1168,7 @@ Le temps de recharge des Corbeaux féroces dépend du nombre de corbeaux lancés
 - 2 corbeaux : 9 s.
 - 3 corbeaux : 12 s.
 
-**ESSAIM**
+### ESSAIM
 
 Lorsqu'un Survivant est touché par un Corbeau funeste sans subir de dégâts, il est
 affecté par l'Essaim.
@@ -1159,7 +1184,7 @@ Entrer dans un casier dissipe instantanément l'Essaim.
 
 *** 
 
-### The Onryō
+## The Onryō
 
 <img width="400" height="500" alt="Capture d&#39;écran 2026-09-14 150810" src="https://github.com/user-attachments/assets/ef077c7e-f803-441f-a45b-59e8978d4f87" />
 
@@ -1169,7 +1194,8 @@ Vitesse de déplacement : 4.6 m/s
 
 Taille : Petit
 
-Pouvoir : **DÉMATÉRIALISATION**
+Pouvoir : 
+### DÉMATÉRIALISATION
 
 Maintenir M2 pour vous matérialiser et vous dématérialiser à volonté.
 
@@ -1183,7 +1209,7 @@ En état de dématérialisation :
 
 The Onryō émet une Berceuse d'une portée de 24 m.
 
-**PROJECTION**
+### PROJECTION
 
 7 télévisions apparaissent sur la carte.
 
@@ -1197,7 +1223,7 @@ Les Survivants peuvent désactiver les télévisions pendant 70 s en :
 - Éteignant une télévision tout en portant une cassette.
 - Insérant leur cassette dans la télévision indiquée.
 
-**CONDAMNATION**
+### CONDAMNATION
 
 Les survivants se trouvant dans un rayon de 16 mètres d'une télévision active lorsque l'Onryō se téléporte gagnent un cumul de Condamnation.
 
@@ -1207,7 +1233,7 @@ Lorsqu'un survivant atteint 7 cumuls de Condamnation, sa position est révélée
 
 L'Onryō peut tuer les survivants ayant 7 cumuls de Condamnation.
 
-**CASSETTE VHS**
+### CASSETTE VHS
 
 Les Survivants peuvent récupérer une cassette sur n'importe quel téléviseur actif.
 
@@ -1217,7 +1243,7 @@ Les Survivants transportant une cassette peuvent éteindre manuellement d'autres
 
 *** 
 
-### The Dredge
+## The Dredge
 
 <img width="400" height="500" alt="image" src="https://github.com/user-attachments/assets/50df99c9-c33c-413c-8a50-5611d270c3d6" />
 
@@ -1227,7 +1253,8 @@ Vitesse de déplacement : 4.6m/s
 
 Taille : Grand
 
-Pouvoir : **Obscurité**
+Pouvoir : 
+### Obscurité
 
 Maintenir M2 fait entrer dans L'Obscurité, laissant derrière The Dregdge un Vestige et réduisant sa vitesse de déplacement à 4 m/s. Relâcher M2 fait quitter L'Obscurité.
 
@@ -1237,7 +1264,7 @@ Si un Survivant entre en collision avec le Vestige, celui-ci est détruit et Le 
 
 L'Obscurité a un temps de recharge de 10 secondes.
 
-**DÉPLACEMENT ENTRE LES CASIERS**
+### DÉPLACEMENT ENTRE LES CASIERS
 
 The Dredge commence la partie avec 3 jetons.
 
@@ -1249,7 +1276,7 @@ Appuyer sur ESPACE fait sortir manuellement d'un casier.
 
 À proximité d'un casier, appuyer sur Ctrl gauche pour y entrer manuellement.
 
-**NUIT TOMBANTE**
+### NUIT TOMBANTE
 
 La jauge de la Nuit tombante se remplit passivement au fil du temps ; ce processus est accéléré par la téléportation, le fait d'accrocher ou de blesser des Survivants, ou en se cachant dans un casier.
 
@@ -1261,7 +1288,7 @@ Pendant la Nuit tombante :
 - La vitesse de déplacement entre les casiers est portée à 38 m/s.
 - Les Survivants déclenchent l'Instinct du tueur lorsqu'ils se trouvent à moins de 16 mètres d'un casier contenant The Dredge.
 
-**VERROUILLAGE DES CASIERS**
+### VERROUILLAGE DES CASIERS
 
 Les casiers apparaissent avec un verrou. Les survivants peuvent appuyer sur la touche M2 devant un casier pour le verrouiller.
 
@@ -1273,7 +1300,7 @@ Si plusieurs casiers sont proches les uns des autres, The Dredge sortira toujour
 
 *** 
 
-### The Mastermind
+## The Mastermind
 
 <img width="400" height="500" alt="image" src="https://github.com/user-attachments/assets/2553134e-3c6c-4ff7-ae70-620f61926064" />
 
@@ -1283,7 +1310,8 @@ Vitesse de déplacement : 4.6m/s
 
 Taille : Moyen
 
-Pouvoir : **BOND VIRULENT**
+Pouvoir : 
+### BOND VIRULENT
 
 Vous commencez avec 2 jetons de Bond.
 
@@ -1296,7 +1324,7 @@ Bondir vers une palette renversée ou une fenêtre les franchis.
 
 Chaque Bond consomme 1 jeton. Les jetons de Bond mettent 5,5 s à se recharger ; ce délai est réduit de 0,5 s pour chaque Survivant infecté.
 
-**PROJECTION ET ÉCRASEMENT**
+### PROJECTION ET ÉCRASEMENT
 
 Lors d'un bond, entrer en collision avec un Survivant l'infecte et l'entraîne vers l'avant.
 
@@ -1304,7 +1332,7 @@ Lorsque The Mastermind entraîne un Survivant, s'il heurte un obstacle, il y pro
 
 Si le Survivant entre en collision avec un autre Survivant, ce dernier subit des dégâts ainsi que l'effet Blessure grave.
 
-**SPRAY DE PREMIERS SOINS**
+### SPRAY DE PREMIERS SOINS
 
 Les Survivants saisis par un Bond sont Infectés. L'Infection progresse passivement sur une durée de 100 secondes jusqu'à atteindre le stade d'Infection critique. En état d'Infection critique, les Survivants subissent un ralentissement de 4 %.
 
@@ -1316,7 +1344,7 @@ Les Survivants peuvent utiliser le spray de premiers soins pour soigner leur pro
 
 *** 
 
-### The Knight
+## The Knight
 
 <img width="400" height="500" alt="image" src="https://github.com/user-attachments/assets/b220329d-175f-424f-9115-be7ea7966ff1" />
 
@@ -1326,7 +1354,8 @@ Vitesse de déplacement : 4.6m/s
 
 Taille : Moyen
 
-Pouvoir : **INVOQUER UN GARDE**
+Pouvoir : 
+### INVOQUER UN GARDE
 
 Appuyer sur M2 trace un itinéraire de patrouille que le Garde suivra.
 
@@ -1336,7 +1365,7 @@ Tout en traçant l'itinéraire, appuyer sur M1 pour ordonner au Gardien de passe
 
 Lorsqu'il patrouille, le Gardien fait des allers-retours le long de l'itinéraire. S'il repère un Survivant à portée, il lance une Traque.
 
-**TYPES DE GARDES**
+### TYPES DE GARDES
 
 Appuyer sur Ctrl gauche permet de cycler parmi 3 Gardes différents.
 
@@ -1357,7 +1386,7 @@ Chaque Garde à des statistiques uniques :
   - Durée de traque : 12 s.
   - Temps de recharge : 30 s.
 
-**TRAQUE DU GARDE**
+### TRAQUE DU GARDE
 
 Si un Garde en patrouille aperçoit un Survivant, il lance une Traque.
 
@@ -1367,7 +1396,7 @@ Pendant la Traque, le Garde poursuit le Survivant en franchissant les Palettes e
 
 Lorsque le Chevalier se trouve à moins de 8 mètres d'un Garde en train de traquer, la durée de la Traque de ce Garde est réduite au tiers.
 
-**ÉTENDARD**
+### ÉTENDARD
 
 Les Gardes déploient un Étendard au début d'une Traque. Il s'active 5 secondes après sa création.
 
@@ -1379,7 +1408,7 @@ Les Gardes ne peuvent pas être étourdis ; ils traversent les palettes renvers�
 
 *** 
 
-### The Skull Merchant
+## The Skull Merchant
 
 <img width="400" height="500" alt="image" src="https://github.com/user-attachments/assets/6b46d78f-79c2-49d6-81df-cdc024d79f0f" />
 
@@ -1389,7 +1418,8 @@ Vitesse de déplacement : 4.6m/s
 
 Taille : Moyenne
 
-Pouvoir : **DRONES**
+Pouvoir : 
+### DRONES
 
 The Skull Merchant commence avec 6 drones.
 
@@ -1401,7 +1431,7 @@ Si un drone détecte un survivant dans les 5 secondes suivant son déploiement o
 
 Le déploiement d'un drone a un temps de recharge de 7 secondes.
 
-**RADAR**
+### RADAR
 
 Maintenir la touche Ctrl gauche pour utiliser le radar et repérer les Survivants récemment scannés ou ceux équipés d'un piège à griffes.
 
@@ -1409,7 +1439,7 @@ En consultant le radar, appuyer sur le bouton droit de la souris (M2) rappelle l
 
 Lors de l'utilisation du radar, appuyez sur le bouton gauche de la souris (M1) pour modifier la rotation de la ligne de balayage d'un drone.
 
-**PIÈGE A GRIFFES**
+### PIÈGE A GRIFFES
 
 Les Survivants peuvent s'accroupir ou rester immobiles pour éviter le faisceau de balayage d'un Drone. Les Survivants balayés cumulent une charge de Verrouillage.
 
@@ -1419,7 +1449,7 @@ Le Piège à griffes dure 45 s et révèle la position du Survivant sur le radar
 
 Un Survivant balayé alors qu'il porte un Piège à griffes est révélé par l'Instinct du tueur et subit un ralentissement de 10 % pendant 6 s.
 
-**PIRATAGE**
+### PIRATAGE
 
 Les Survivants peuvent s'approcher des drones et appuyer sur M1 pour les pirater.
 
@@ -1429,7 +1459,7 @@ En cas d'échec du piratage, le Survivant reçoit un cumul de Verrouillage.
 
 *** 
 
-### The Singularity
+## The Singularity
 
 <img width="473" height="487" alt="image" src="https://github.com/user-attachments/assets/423cb5bf-3f14-44ed-a2c4-bcb81304103a" />
 
@@ -1439,7 +1469,8 @@ Vitesse de déplacement : 4.6m/s
 
 Taille : Moyenne
 
-Pouvoir : **BIOPODE**
+Pouvoir : 
+### BIOPODE
 
 The Singularity commence avec 8 Biopode .
 
@@ -1458,7 +1489,7 @@ En observant à travers un Biopode :
 - Maintenir le bouton gauche de la souris (M1) pour détruire le Biopode actuel.
 - Appuyer sur Espace pour quitter le Biopode.
 
-**SURCADENCEMENT**
+### SURCADENCEMENT
 
 Maintenir le bouton secondaire (M2) pour viser un Survivant affecté par le Flux, puis appuyer sur le bouton principal (M1) pour s'y téléporter.
 En observant à travers un Biopode, fixer un Survivant affecté par le Flux pour se téléporter jusqu'à lui.
@@ -1473,7 +1504,7 @@ En mode Surcadencement :
 - Immunité aux étourdissements.
 - En cas d'étourdissement, vous subissez à la place une Surchauffe et un ralentissement de 50 % pendant 3 s.
 
-**FLUX PARASITE**
+### FLUX PARASITE
 
 Les survivants infectés au Flux parasite sont vulnérables à la téléportation. Ils peuvent aussi propager le Flux parasite aux survivants à proximité.
 
@@ -1481,9 +1512,9 @@ Quand un survivant reçoit le Flux parasite, il est révélé par Instinct de tu
 
 Les survivants peuvent utiliser les IEM pour se débarrasser eux et les autres du Flux parasite.
 
-IEM
+### IEM
 
-4 caisses de materiel apparaissent dans toute la carte. Elles impriment passivement des IEM. Les survivants peuvent maintenir M1 à une caisse de matériel pour accélérer l'impression.
+4 caisses de matériel apparaissent dans toute la carte. Elles impriment passivement des IEM. Les survivants peuvent maintenir M1 à une caisse de matériel pour accélérer l'impression.
 
 Quand l'impression est complète, le survivant peut prendre une IEM.
 
@@ -1491,7 +1522,7 @@ Les survivants peuvent maintenir M2 avec une IEM pour créer une zone d'effet de
 
 *** 
 
-### The Xenomorph
+## The Xenomorph
 
 <img width="400" height="500" alt="image" src="https://github.com/user-attachments/assets/20f65477-84ee-44de-9472-b589b5339b55" />
 
@@ -1501,7 +1532,8 @@ Vitesse de déplacement : 4.6m/s
 
 Taille : Moyenne
 
-Pouvoir : **MODE QUADRUPÈDE**
+Pouvoir : 
+### MODE QUADRUPÈDE
 
 Vous gagnez passivement des charges du Mode Quadrupède.
 
@@ -1514,7 +1546,7 @@ En étant en Mode Quadrupède :
 
 Appuyer sur M2 déclenche une Attaque caudale de courte portée qui frappe vers l'avant et blesse un survivant.
 
-**STATIONS DE CONTRÔLE**
+### STATIONS DE CONTRÔLE
 
 7 Stations de contrôle apparaissent dans toute la carte.
 
@@ -1524,7 +1556,7 @@ Les survivants peuvent appuyer sur M1 à une Station de contrôle pour préparer
 
 Les Stations de contrôle se rechargent en 30 secondes avant qu'une autre tourelle puisse être récupérée.
 
-**TUNNELS**
+### TUNNELS
 
 En étant dans les tunnels :
 · vous gagnez Indétectable.
@@ -1538,7 +1570,7 @@ En sortant d'un tunnel :
 16 mètres pendant 3 secondes.
 · vous désactivez toutes les tourelles pendant 2.5 secondes.
 
-**TOURELLE DE FLAMMES**
+### TOURELLE DE FLAMMES
 
 En transportant une tourelle, les survivants :
 · subissent Épuisement.
@@ -1555,7 +1587,7 @@ Le Xénomorphe peut détruire les tourelles en les attaquant.
 
 *** 
 
-### The Good Guy
+## The Good Guy
 
 <img width="400" height="500" alt="image" src="https://github.com/user-attachments/assets/9b134150-6367-4e86-afa4-38dc62657a2b" />
 
@@ -1565,7 +1597,8 @@ Vitesse de déplacement : 4.4m/s
 
 Taille : Petit
 
-Pouvoir : **MODE HIDEY-HO**
+Pouvoir : 
+### MODE HIDEY-HO
 
 Appuyer sur L CTRL pour entrer en Mode Hidey-Ho pendant 14 secondes au maximum.
 
@@ -1579,7 +1612,7 @@ Le Mode Hidey-Ho se recharge en 12 secondes.
 
 Les Bruits de pas de The Good Guy sont affichés autour des objets plus petits.
 
-**HACHER MENU**
+### HACHER MENU
 
 Pendant le Mode Hidey-Ho, maintenir M2 pour Hacher menu, se jeter en avant a 8 m/s et finir le Mode Hidey-Ho.
 
@@ -1589,7 +1622,7 @@ Pendant Hacher menu, entrer en contact avec une palette ou un point de saut perm
 
 *** 
 
-### The Unkwown
+## The Unkwown
 
 <img width="400" height="500" alt="image" src="https://github.com/user-attachments/assets/f80ecd9f-2eba-4950-ab0d-b2ab8abfee1c" />
 
@@ -1599,7 +1632,8 @@ Vitesse de déplacement : 4.6m/s
 
 Taille : Moyenne
 
-Pouvoir : **PROJECTILE VIX**
+Pouvoir : 
+### PROJECTILE VIX
 
 Maintenir M2 permet de viser avec le VIX, puis appuyer sur M1 tire. Le Projectile VIX rebondit sur le premier obstacle qu'il touche et explose au contact du second.
 
@@ -1609,7 +1643,7 @@ Si le Projectile traverse plusieurs survivants, ils subissent 6 % d'Entrave pend
 
 Le VIX se recharge en 6.25 secondes.
 
-**HALLUCINATIONS**
+### HALLUCINATIONS
 
 The Unknown charge des Hallucinations au bout de 45 secondes. Quand les survivants se retrouvent affaiblis, la charge augmente de 10 secondes. Les Hallucinations se chargent plus vite pour chaque survivant affaibli.
 
@@ -1619,7 +1653,7 @@ Appuyez sur L CTRL pour vous téléporter vers une Hallucination. La téléporta
 
 La téléportation se recharge en 25 secondes.
 
-**AFFAIBLISSEMENT**
+### AFFAIBLISSEMENT
 
 Les survivants sont affaiblis par le VIX de The Unknown. Ils doivent fixer l'Inconnu pendant 10 s pour supprimer leur état Affaibli.
 
@@ -1631,7 +1665,7 @@ Les survivants dont la Dissipation d'une hallucination est interrompue deviennen
 
 *** 
 
-### The Lich
+## The Lich
 
 <img width="400" height="500" alt="image" src="https://github.com/user-attachments/assets/d07fbf97-3f43-472c-b7ee-3b1646257b47" />
 
@@ -1641,7 +1675,8 @@ Vitesse de déplacement : 4.6m/s
 
 Taille : Moyenne
 
-Pouvoir : **VOL**
+Pouvoir : 
+### VOL
 
 Maintenir L CTRL permet de choisir 1 des 4 sortilèges.
 
@@ -1655,7 +1690,7 @@ Pendant que The Lich vole :
 
 Vol se recharge en 20 secondes.
 
-**VOLÉE DES DAMNÉS**
+### VOLÉE DES DAMNÉS
 
 Maintenez L CTRL pour choisir 1 des 4 sortilèges.
 
@@ -1666,7 +1701,7 @@ Les survivants peuvent s'accroupir pour esquiver les squelettes.
 
 Volée des Damnés se recharge en 30 secondes.
 
-**SPHÈRE DE DISSIPATION**
+### SPHÈRE DE DISSIPATION
 
 Maintenir L CTRL pour choisir 1 des 4 sortilèges.
 
@@ -1674,7 +1709,7 @@ Maintenir M2 pour charger Sphère de dissipation, puis appuyer sur M1 pour l'env
 
 La Sphère de dissipation se recharge en 30 secondes.
 
-**MAIN DE MAGE**
+### MAIN DE MAGE
 
 Maintenir L CTRL pour choisir 1 des 4 sortilèges.
 
@@ -1684,7 +1719,7 @@ Maintenez M2 pour charger Main de Mage, puis appuyez sur M1 pour au choix :
 
 Main de Mage se recharge en 35 secondes.
 
-**OBJETS MAGIQUES**
+### OBJETS MAGIQUES
 
 6 Coffres au trésor apparaissent dans toute la carte.
 
@@ -1697,7 +1732,7 @@ Les survivants chanceux peuvent trouver la Main ou l'Œil de Vecna, qui donnent 
 
 *** 
 
-### The Dark Lord
+## The Dark Lord
 
 <img width="400" height="500" alt="image" src="https://github.com/user-attachments/assets/95904def-ab2a-465a-aaa7-86db816f84fb" />
 
@@ -1707,7 +1742,8 @@ Vitesse de déplacement : 4.6ms
 
 Taille : Grand
 
-Pouvoir : **FORME DE VAMPIRE**
+Pouvoir : 
+### FORME DE VAMPIRE
 
 Maintenir L CTRL pour se métamorphoser, puis appuyer sur M1 pour prendre la Forme de loup ou M2 pour prendre la Forme de chauve-souris.
 
@@ -1719,8 +1755,7 @@ Les survivants frappés par une colonne de flammes sont blessés.
 
 Feu de l'enfer se recharge en 9.5 secondes.
 
-
-**FORME DE LOUP**
+### FORME DE LOUP
 
 Maintenir L CTRL pour se métamorphoser, puis appuyer sur M1 pour prendre la Forme de loup ou M2 pour prendre la Forme de chauve-souris.
 
@@ -1738,7 +1773,7 @@ Maintenir M2 pour effectuer un Bond, en projetant The Dark Lord deux fois rapide
 
 Le Bond a un temps de recharge de 20 s.
 
-**FORME DE CHAUVE-SOURIS**
+### FORME DE CHAUVE-SOURIS
 
 Maintenir L CTRL pour se métamorphoser, puis appuyer sur M1 pour prendre la Forme de loup ou M2 pour prendre la Forme de chauve-souris.
 
@@ -1757,7 +1792,7 @@ La téléportation a un temps de recharge de 15 secondes.
 
 *** 
 
-### The Houndmaster
+## The Houndmaster
 
 <img width="400" height="500" alt="image" src="https://github.com/user-attachments/assets/2fb3e26b-a331-41f4-8f43-0b3b2266a8b1" />
 
@@ -1767,7 +1802,7 @@ Vitesse de déplacement : 4.6m/s
 
 Taille : Moyenne
 
-Pouvoir : **ORDRE CHASSE**
+Pouvoir : ### ORDRE CHASSE
 
 Maintenir M2 pour charger Chasse, puis appuyer sur M1 ordonne au chien de se jeter en avant sur une distance de 15 mètres. Le chien saisit tout survivant qu'il frappe.
 
@@ -1775,7 +1810,7 @@ Appuyer sur M2 en cours de chasse ou peu après permet de rediriger le chien dan
 
 L'ordre Chasse se recharge en 3 secondes.
 
-**PRISE DU CHIEN**
+### PRISE DU CHIEN
 
 Quand le chien tient un survivant, celui-ci :
 - Subit 10 % d'Entrave.
@@ -1789,7 +1824,7 @@ Au bout de 8 secondes, le chien relâche le survivant.
 
 Les survivants peuvent libérer un autre survivant qui est saisi par le chien.
 
-**ORDRE CHERCHE**
+### ORDRE CHERCHE
 
 Maintenir M2 charge Cherche et permet de sélectionner un point à 40 mètres de distance au maximum, puis appuyer sur M1 ordonne au chien de courir vers ce point. Les objets comme les générateurs peuvent être sélectionnés comme cible de Cherche.
 
@@ -1802,7 +1837,7 @@ Les survivants avec Flair de molosse souffrent de Blessure profonde quand ils so
 
 *** 
 
-### The Ghoul
+## The Ghoul
 
 <img width="400" height="500" alt="Capture d&#39;écran 2026-09-14 192059" src="https://github.com/user-attachments/assets/2a9cc138-6433-42ea-b017-1c5ed0025e17" />
 
@@ -1812,7 +1847,8 @@ Vitesse de déplacement : 4.6m/s
 
 Taille : Moyen
 
-Pouvoir : **SAUT DE KAGUNE**
+Pouvoir : 
+### SAUT DE KAGUNE
 
 Vous commencez avec 2 jetons de Bond.
 
@@ -1826,7 +1862,7 @@ Chaque Bond consomme 1 jeton. Chaque jeton de Bond se recharge en 4 s.
 
 Le Saut de Kagune fait perdre un jeton à The Ghoul si il détruit une palette.
 
-**ATTAQUE-ATTRAPE**
+### ATTAQUE-ATTRAPE
 
 Utiliser le second Saut sur un survivant effectue une Attaque-attrape.
 
@@ -1839,7 +1875,7 @@ The Ghoul entre en Mode Enragé après avoir effectué une Attaque-attrape.
 
 En effectuant une Attaque-attrape, appuyer sur M1 au bon moment augmente la durée du Mode Enragé de 10 secondes (QTE).
 
-**MODE ENRAGÉ**
+### MODE ENRAGÉ
 
 The Ghoul entre en Mode Enrage après avoir effectue une Attaque-attrape.
 
@@ -1854,7 +1890,7 @@ En Mode Enragé :
 
 *** 
 
-### The Animatronic
+## The Animatronic
 
 <img width="400" height="500" alt="image" src="https://github.com/user-attachments/assets/656418fc-0c6b-4790-a663-31cac936ef9c" />
 
@@ -1864,7 +1900,8 @@ Vitesse de déplacement : 4.4m/s
 
 Taille : Moyenne
 
-Pouvoir : **HACHE D'INCENDIE**
+Pouvoir : 
+### HACHE D'INCENDIE
 
 Maintenir M2 pour viser la Hache d'incendie, puis appuyer sur M1 pour la lancer.
 
@@ -1881,7 +1918,7 @@ Lorsque la Hache d'incendie se plante dans l'environnement :
 - Vitesse de mouvement augmentée à 4.6 m/s.
 - La Hache d'incendie a un temps de recharge de 6 s avant de pouvoir être rappelée.
 
-**PORTES DE SÉCURITÉ**
+### PORTES DE SÉCURITÉ
 
 7 Portes de sécurité apparaissent dans toute la carte.
 
@@ -1891,7 +1928,7 @@ Si un survivant utilise une Porte de sécurité ou qu'il se téléporte pendant 
 
 Lorsque The Animatronic sort d'une Porte de sécurité, il gagne Indétectable pendant 20 secondes.
 
-**CAMÉRA**
+### CAMÉRA
 
 Les survivants peuvent interagir avec le panneau d'une Porte de sécurité pour accéder au système de caméras et regarder par l'une des caméras disseminées dans toute la carte.
 
@@ -1903,7 +1940,7 @@ Planter la Hache d'incendie dans une Porte de securité la désactive. Lorsque l
 
 *** 
 
-### The Krasue
+## The Krasue
 
 <img width="400" height="500" alt="image" src="https://github.com/user-attachments/assets/2cda3529-9aad-4d02-a810-aa4f61623521" />
 
@@ -1913,7 +1950,8 @@ Vitesse de déplacement : 4.6m/s
 
 Taille : Moyenne
 
-Pouvoir : **LE CORPS**
+Pouvoir : 
+### LE CORPS
 
 Appuyer sur L CTRL pour permuter entre la Tête et le Corps. 
 
@@ -1923,7 +1961,7 @@ Maintenir M2 pour viser Régurgiter, puis appuyer sur M1 pour tirer une Glande-s
 
 Régurgiter se recharge en 2.5 secondes.
 
-**LA TÊTE**
+### LA TÊTE
 
 Appuyer sur L CTRL pour permuter entre la Tête et le Corps. Passer à la Tête génère un Champignon lumineux.
 
@@ -1941,8 +1979,7 @@ Appuyer sur M1 pour utiliser Fouet intestinal pour attaquer en avant et blesser 
 
 Sinon, sa Jauge de Saignée se remplit partiellement.
 
-
-**SAIGNÉE**
+### SAIGNÉE
 
 Saignée comporte 2 niveaux avec des effets qui augmentent :
 - Saignée I :
@@ -1958,7 +1995,7 @@ Se faire frapper par Régurgiter ou Fouet intestinal annule l'effet du champigno
 
 *** 
 
-### The First
+## The First
 
 <img width="400" height="500" alt="image" src="https://github.com/user-attachments/assets/f7e62834-271d-4a5b-9d00-fbf5251ee1ac" />
 
@@ -1968,7 +2005,8 @@ Vitesse de déplacement : 4.4m/s
 
 Taille : Moyenne
 
-Pouvoir : **ATTAQUE DES PLANTES GRIMPANTES**
+Pouvoir : 
+### ATTAQUE DES PLANTES GRIMPANTES
 
 Maintenir M2 pour viser une petite zone d'effet au sol, puis appuyer sur M1 pour la faire entrer en éruption.
 
@@ -1976,7 +2014,7 @@ Les survivants frappés par une Attaque des plantes grimpantes reçoivent 1 char
 
 L'Attaque des plantes grimpantes se recharge en 3 secondes.
 
-**ATTAQUE DE L'UNDERGATE**
+### ATTAQUE DE L'UNDERGATE
 
 Appuyer sur L CTRL pour entrer dans le Monde à l'envers et traverser
 rapidement la carte.
@@ -1991,7 +2029,7 @@ Appuyez sur M1 pour sortir du Monde à l'envers et utiliser l'Attaque de l'Under
 
 L'entree dans le Monde a l'envers se recharge pendant 35 secondes.
 
-**RAVAGEUR DU MONDE**
+### RAVAGEUR DU MONDE
 
 4 Horloges de parquet apparaissent dans toute la carte.
 
@@ -2011,7 +2049,7 @@ Les survivants avec 4 charges de Ravageur du monde :
 
 *** 
 
-### The Slasher
+## The Slasher
 
 <img width="400" height="500" alt="image" src="https://github.com/user-attachments/assets/6544237e-b5ce-4836-945c-650c16ec054d" />
 
@@ -2021,7 +2059,8 @@ Vitesse de déplacement : 4.4m/s
 
 Taille : Moyenne
 
-Pouvoir : **EMPALEMENT PAR LANCER**
+Pouvoir : 
+### EMPALEMENT PAR LANCER
 
 Maintenir M2 pour orienter la Pique, puis appuyez sur M1 pour la lancer. Les survivants frappés par une Pique sont blessés et repoussés par la pique.
 
@@ -2035,7 +2074,7 @@ Appuyez sur SPACE devant un crochet pour prendre une Pique de crochet.
 
 Vous prenez automatiquement une Pique de crochet quand vous accrochez un survivant.
 
-**MAL OMNIPRÉSENT**
+### MAL OMNIPRÉSENT
 
 Appuyer sur L CTRL pour entrer en Mal omniprésent, ce qui recharge tous les crochets et tous les Tas de rebut.
 
@@ -2050,7 +2089,7 @@ En étant en Mal omniprésent :
 
 Mal omniprésent se recharge en 12 secondes.
 
-**SURSAUT DE PEUR**
+### SURSAUT DE PEUR
 
 En Mal omniprésent et en regardant un point de saut, une palette ou un mur destructible, appuyer sur L CTRL pour effectuer un Sursaut de peur et sortir de Mal omniprésent.
 
@@ -2060,7 +2099,7 @@ Tout survivant qui n'est pas accroupi dans un rayon de 16 mètres d'un Sursaut d
 
 Après avoir effectué un Sursaut de peur, The Slasher gagne 4.54 % de Rapidité pendant 25 secondes.
 
-**EMPALEMENT**
+### EMPALEMENT
 
 Les survivants frappés par une Pique de crochet sont empalés.
 
@@ -2080,7 +2119,7 @@ En étant cloué, un survivant :
 
 *** 
 
-### The Judgment
+## The Judgment
 
 <img width="400" height="500" alt="image" src="https://github.com/user-attachments/assets/4123496f-813f-4cde-8ac1-cd4d95701f91" />
 
@@ -2090,7 +2129,8 @@ Vitesse de déplacement : 4.4m/s
 
 Taille : Grand
 
-Pouvoir : **LUMIÈRE DIVINE**
+Pouvoir : 
+### LUMIÈRE DIVINE
 
 Maintenir M2 pour appeler et contrôler une colonne de Lumière divine pendant 3 secondes au maximum, et pour la guider vers les survivants. Elle ne blesse pas les survivants pendant ce temps.
 
@@ -2102,7 +2142,7 @@ Plus la Lumière divine est contrôlée longtemps :
 
 Le temps de recharge de Lumière divine est de 6 secondes.
 
-**ZÈLE**
+### ZÈLE
 
 Appuyer sur L CTRL pour envoyer en Exil un Hérétique terrassé, et lui donner un état de crochet. Si ce survivant en était à son second état de crochet, il est tué instantanément.
 
@@ -2117,7 +2157,7 @@ Pendant Zèle :
 - La recharge de Lumière divine est réduite de 20 %.
 - The Judgment maintiens le contrôle de Lumière divine pendant 0.8 secondes après l'avoir lancée.
 
-**EXIL**
+### EXIL
 
 L'Exil fonctionne comme un crochet. En se retrouvant en Exil, les survivants reçoivent un Pendentif du chercheur (objet).
 
@@ -2134,7 +2174,7 @@ Les Âmes exilées n'accordent plus de protections supplémentaires quand tous l
 
 Les survivants qui ne sont pas en Exil peuvent maintenir M1 à un Autel du Jugement actif pour sauver un survivant de l'Exil.
 
-**HÉRÉSIE / AUTELS DU JUGEMENT**
+### HÉRÉSIE / AUTELS DU JUGEMENT
 
 7 Autels du Jugement apparaissent dans toute la carte.
 
