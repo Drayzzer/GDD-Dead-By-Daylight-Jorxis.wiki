@@ -1,1 +1,126 @@
-états spéciaux
+le jeu comptabilise 22 statues spéciaux 
+
+# il existe 7 statues bonus
+
+## célérité
+
+augmente la vitesse de déplacement.
+
+<img width="100" height="110" alt="image" src="https://github.com/user-attachments/assets/b60b6e45-4f4a-4d0b-ae25-87125a0cedb0" />
+
+## Endurance
+
+permet de résister à un coup mortel qui mettrait normalement a terre
+
+<img width="100" height="100" alt="image" src="https://github.com/user-attachments/assets/7ff9df83-a57b-456f-afb0-bbefb5bb9c36" />
+
+## Indétectable 
+
+pour le tueur -> masque le rayon de terreur, sa lueur rouge et son aura. 
+
+<img width="90" height="100" alt="image" src="https://github.com/user-attachments/assets/bf86f5a5-3c92-41f4-abbb-3e45a240353a" />
+
+## Béni
+
+Indique qu'un survivant bénéficie des effets d'un totem de bénédiction.
+
+<img width="100" height="100" alt="image" src="https://github.com/user-attachments/assets/9e854a67-3371-4c1c-b20c-b4d1f6fd1412" />
+
+## Insaisissable
+
+supprime les marques d'éraflures, les gémissement de douleur et masque l'aura.
+
+<img width="100" height="100" alt="image" src="https://github.com/user-attachments/assets/9ef1be2c-5390-446b-ab31-0ea82496605f" />
+
+## Soif de sang
+
+pour le tueur -> augmente sa vitesse lors d'une course poursuite prolongée.
+
+<img width="100" height="100" alt="image" src="https://github.com/user-attachments/assets/1b07ea74-cf9d-435d-a235-1fbb53f1d82c" />
+
+## Vision
+
+améliore ou modifie la capacité à lire les auras.
+
+<img width="100" height="100" alt="image" src="https://github.com/user-attachments/assets/6c1ba174-6a73-4e7d-af60-065451215ef9" />
+ 
+# il existe 15 statues malus
+
+## épuisement
+
+empêche le survivant d'utiliser des compétences de sprint
+
+<img width="100" height="100" alt="image" src="https://github.com/user-attachments/assets/e1858f4c-fce5-43f6-a7fc-9813b18e2189" />
+
+### A découvert  
+
+permet au tueur de mettre a terre en un seul coup classique, même si le survivant est en plein santé 
+
+<img width="80" height="90" alt="image" src="https://github.com/user-attachments/assets/579a5472-5610-4fc8-98e6-1e3d3a1aee0f" />
+
+## brisé
+
+empêche le survivant d'être soigné au-delà de l'état blessé.
+
+<img width="90" height="90" alt="image" src="https://github.com/user-attachments/assets/31d15dd0-3481-4362-bd52-18fbe8a1ac67" />
+
+## Inconscient
+
+le survivant n'entend plus le battement de coeur du tueur ni son rayon de terreur
+
+<img width="100" height="100" alt="image" src="https://github.com/user-attachments/assets/a3fb5577-a039-47fa-92df-9f73949f96d0" />
+
+
+## blessure profonde 
+
+ajoute une barre de temps orange, le survivant doit se panser avant la fin du compte a rebours sous peine de tomber directement.
+
+<img width="110" height="110" alt="image" src="https://github.com/user-attachments/assets/f5d0e671-33cc-4a7f-89ac-508219bb5d41" />
+
+## Estropié
+
+ralentit considérablement la vitesse à laquelle le survivant peut être soigné.
+
+<img width="100" height="100" alt="image" src="https://github.com/user-attachments/assets/3fbacfb0-e202-4e0b-add3-5b22be912795" />
+
+## Hémorragie
+
+fait perdre la progression des soins si le survivant s'arrête de se soigner et fait apparaître plus de flaques de sang.
+
+<img width="90" height="100" alt="image" src="https://github.com/user-attachments/assets/cc623511-8194-4aff-aec3-4c03e1acf6b3" />
+
+## Aveuglement 
+
+empêche de voir toutes les auras ( générateur, obstacles, alliés au sol.)
+
+<img width="100" height="90" alt="image" src="https://github.com/user-attachments/assets/08898b11-70a8-4af3-8a89-320dad7e7cce" />
+
+## Entrave
+
+réduit la vitesse de déplacement du personnage
+
+<img width="90" height="80" alt="image" src="https://github.com/user-attachments/assets/4660d730-af74-486b-85c4-a7f0040b45b2" />
+
+## Immobilisé
+
+empêche d'interagir avec les générateurs, les coffres, totems ou de soigner les alliés
+
+<img width="100" height="100" alt="image" src="https://github.com/user-attachments/assets/a6c4ef26-58da-4109-af5a-469a1e951a5a" />
+
+## Maudit 
+
+indique que vous subissez les effets négatifs d'un totem ensorcelé actif du tueur.
+
+<img width="100" height="100" alt="image" src="https://github.com/user-attachments/assets/ae3cbf1a-0b93-4998-be87-dd976ce827cf" />
+
+## Folie
+
+spécialement pour le docteur -> provoque des hallucinations visuelles et des test d'habiletés difficiles.
+
+<img width="100" height="100" alt="image" src="https://github.com/user-attachments/assets/ce85d72d-f491-4cfc-9254-102170f3ced0" />
+
+## Révélé
+
+rend l'aura d'un survivant visible en permanence( exclusif à certains modes comme le 2vs8)
+
+<img width="100" height="100" alt="image" src="https://github.com/user-attachments/assets/3a7109c1-4c5d-4966-9af4-957c0cf569b0" />
