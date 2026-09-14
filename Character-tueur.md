@@ -1733,7 +1733,7 @@ survivants.
 
 Les Orbes odorants peuvent être récupérés pour obtenir Rapidité 4.35 % pendant 2.5 s et réduire de 20 % le temps de recharge de Bond.
 
-Maintenir M2 pour effectuer un Bond, en projetant The Dark Lord deux fois rapidement vers l'avant sur une distance de 6 m et en infligeant des dégâts aux survivants. Si le tueur percutez une palette ou un mur destructible avec un Bond, celui-ci est automatiquement détruit.
+Maintenir M2 pour effectuer un Bond, en projetant The Dark Lord deux fois rapidement vers l'avant sur une distance de 6 m et en infligeant des dégâts aux survivants. Si le tueur percute une palette ou un mur destructible avec un Bond, celui-ci est automatiquement détruit.
 
 Le Bond a un temps de recharge de 20 s.
 
@@ -1742,13 +1742,13 @@ Le Bond a un temps de recharge de 20 s.
 Maintenir L CTRL pour se métamorphoser, puis appuyer sur M1 pour prendre la Forme de loup ou M2 pour prendre la Forme de chauve-souris.
 
 En Forme de chauve-souris :
-· votre vitesse de mouvement augmente à 6.5 m/s.
-· Vous obtenez Indétectable.
-· Vous ne pouvez pas voir les flaques de sang.
-· Vous ne pouvez pas voir les survivants.
-· Vous ne pouvez pas infliger de dégâts aux survivants.
-. Berceuse d'un rayon de 48 mètres.
-· Vous avez accès à la téléportation.
+- La vitesse de mouvement de The Dark Lord augmente à 6.5 m/s.
+- The Dark Lord obtiens Indétectable.
+- The Dark Lord ne peux pas voir les flaques de sang.
+- The Dark Lord ne peux pas voir les survivants.
+- The Dark Lord ne peux pas infliger de dégâts aux survivants.
+- Berceuse d'un rayon de 48 mètres.
+- The Dark Lord a accès à la téléportation.
 
 Maintenir M2 pour charger la téléportation, puis appuyer sur M1 pour traverser rapidement les obstacles à une vitesse de 12 m/s et se téléporter jusqu'à n'importe quelle palette renversée ou fenêtre située dans un rayon de 32 m.
 
@@ -1758,92 +1758,392 @@ La téléportation a un temps de recharge de 15 secondes.
 
 ### The Houndmaster
 
+<img width="400" height="500" alt="image" src="https://github.com/user-attachments/assets/2fb3e26b-a331-41f4-8f43-0b3b2266a8b1" />
 
+Rayon de terreur : 32 mètres
 
-Rayon de terreur : 
+Vitesse de déplacement : 4.6m/s
 
-Vitesse de déplacement : 
+Taille : Moyenne
 
-Taille : 
+Pouvoir : **ORDRE CHASSE**
 
-Pouvoir : 
+Maintenir M2 pour charger Chasse, puis appuyer sur M1 ordonne au chien de se jeter en avant sur une distance de 15 mètres. Le chien saisit tout survivant qu'il frappe.
 
-Image
+Appuyer sur M2 en cours de chasse ou peu après permet de rediriger le chien dans une nouvelle direction, puis appuyer sur M1 ordonne au chien de foncer a nouveau sur 15 mètres.
+
+L'ordre Chasse se recharge en 3 secondes.
+
+**PRISE DU CHIEN**
+
+Quand le chien tient un survivant, celui-ci :
+- Subit 10 % d'Entrave.
+- Subit Incapacité.
+- Ne peut pas entrer dans les casiers.
+- Ne peut pas s'échapper par la porte de sortie.
+- Ne fait entraîner vers la Maîtresse des molosses.
+- Peut renverser une palette pour étourdir le chien et se libérer.
+
+Au bout de 8 secondes, le chien relâche le survivant.
+
+Les survivants peuvent libérer un autre survivant qui est saisi par le chien.
+
+**ORDRE CHERCHE**
+
+Maintenir M2 charge Cherche et permet de sélectionner un point à 40 mètres de distance au maximum, puis appuyer sur M1 ordonne au chien de courir vers ce point. Les objets comme les générateurs peuvent être sélectionnés comme cible de Cherche.
+
+Pendant Cherche :
+- Instinct de tueur révèle tous les survivants près du chien.
+- Flair de molosse est appliqué aux survivants près du chien.
+- La vitesse de mouvement augmente de 6 m/s tout en suivant le chien.
+
+Les survivants avec Flair de molosse souffrent de Blessure profonde quand ils sont blessés, et leurs Gémissements de douleur et leurs Flaques de sang augmentent quand ils sont terrassés.
 
 *** 
 
 ### The Ghoul
-Rayon de terreur : 
 
-Vitesse de déplacement : 
+<img width="400" height="500" alt="Capture d&#39;écran 2026-09-14 192059" src="https://github.com/user-attachments/assets/2a9cc138-6433-42ea-b017-1c5ed0025e17" />
 
-Taille : 
+Rayon de terreur : 40 mètres
 
-Pouvoir : 
+Vitesse de déplacement : 4.6m/s
 
-Image
+Taille : Moyen
+
+Pouvoir : **SAUT DE KAGUNE**
+
+Vous commencez avec 2 jetons de Bond.
+
+Maintenir M2 permet de viser les Kagune, puis appuyer sur M1 les projettent. Lorsqu'ils sont projetés sur une surface verticale ou un survivant, les Kagune tirent The Ghoul vers l'avant et lui permettent d'effectuer un Bond sur une distance maximale de 14 m. Après un Bond, The Ghoul dispose de 5 s pour appuyer sur M1 et enchaîner avec un autre Bond.
+
+Effectuer un deuxième Bond sur un survivant déclenche une Attaque-attrape.
+
+Effectuer un Bond vers une palette renversée ou une fenêtre la fait franchir à The Ghoul.
+
+Chaque Bond consomme 1 jeton. Chaque jeton de Bond se recharge en 4 s.
+
+Le Saut de Kagune fait perdre un jeton à The Ghoul si il détruit une palette.
+
+**ATTAQUE-ATTRAPE**
+
+Utiliser le second Saut sur un survivant effectue une Attaque-attrape.
+
+Les survivants frappés par une Attaque-attrape :
+- Sont blessés.
+- Subissent Blessure profonde.
+- Reçoivent la Marque du Kagune.
+
+The Ghoul entre en Mode Enragé après avoir effectué une Attaque-attrape.
+
+En effectuant une Attaque-attrape, appuyer sur M1 au bon moment augmente la durée du Mode Enragé de 10 secondes (QTE).
+
+**MODE ENRAGÉ**
+
+The Ghoul entre en Mode Enrage après avoir effectue une Attaque-attrape.
+
+Le Mode Enragé prend fin lorsque le survivant perd sa Marque du Kagune, puis dure encore 40 s.
+
+Les survivants perdent leur Marque du Kagune lorsqu'ils se suturent ou sont mis à terre.
+
+En Mode Enragé :
+- The Ghoul obtiens 1 jeton de Bond supplémentaire.
+- Chaque jeton de Bond se recharge en 2.5 s.
+- Le Saut de Kagune permet de franchir les fenêtres et les palettes plus rapidement.
 
 *** 
 
 ### The Animatronic
-Rayon de terreur : 
 
-Vitesse de déplacement : 
+<img width="400" height="500" alt="image" src="https://github.com/user-attachments/assets/656418fc-0c6b-4790-a663-31cac936ef9c" />
 
-Taille : 
+Rayon de terreur : 24 mètres
 
-Pouvoir : 
+Vitesse de déplacement : 4.4m/s
 
-Image
+Taille : Moyenne
+
+Pouvoir : **HACHE D'INCENDIE**
+
+Maintenir M2 pour viser la Hache d'incendie, puis appuyer sur M1 pour la lancer.
+
+Lorsque la Hache d'incendie se plante dans un survivant :
+- A moins de 3 m du survivant, appuyer sur M2 l'agrippe.
+- Le survivant subit Inconscient.
+- Le survivant subit Brisé.
+- Vitesse de mouvement augmentée à 4.6 m/s.
+- Le survivant peut maintenir M1 pour retirer la Hache d'incendie.
+- La Hache d'incendie a un temps de recharge de 8 s avant de pouvoir être rappelée.
+
+Lorsque la Hache d'incendie se plante dans l'environnement :
+- Les survivants se trouvant dans un rayon de 2 m sont révélés par Instinct de tueur.
+- Vitesse de mouvement augmentée à 4.6 m/s.
+- La Hache d'incendie a un temps de recharge de 6 s avant de pouvoir être rappelée.
+
+**PORTES DE SÉCURITÉ**
+
+7 Portes de sécurité apparaissent dans toute la carte.
+
+N'importe quel joueur peut interagir avec une Porte de sécurité pour y entrer, ce qui lui permet de se téléporter vers une autre Porte de sécurité.
+
+Si un survivant utilise une Porte de sécurité ou qu'il se téléporte pendant que l'Animatronique se téléporte, il se fera capturer.
+
+Lorsque The Animatronic sort d'une Porte de sécurité, il gagne Indétectable pendant 20 secondes.
+
+**CAMÉRA**
+
+Les survivants peuvent interagir avec le panneau d'une Porte de sécurité pour accéder au système de caméras et regarder par l'une des caméras disseminées dans toute la carte.
+
+Si un survivant regarde l'Animatronique par une caméra pendant 4 secondes, celui-ci sera révélé à tous les survivants pendant 10 secondes.
+
+La batterie des caméras est limitée, et elle éteindra le système si elle est employée trop souvent. Quand le système s'éteint, il lui faut 45 secondes pour se relancer. Pendant ce temps, les survivants ne peuvent pas utiliser les Portes de sécurité.
+
+Planter la Hache d'incendie dans une Porte de securité la désactive. Lorsque la Hache d'incendie est rappelée, la Porte de sécurité reste désactivée pendant 10 secondes de plus.
 
 *** 
 
 ### The Krasue
-Rayon de terreur : 
 
-Vitesse de déplacement : 
+<img width="400" height="500" alt="image" src="https://github.com/user-attachments/assets/2cda3529-9aad-4d02-a810-aa4f61623521" />
 
-Taille : 
+Rayon de terreur : 32 mètres
 
-Pouvoir : 
+Vitesse de déplacement : 4.6m/s
 
-Image
+Taille : Moyenne
+
+Pouvoir : **LE CORPS**
+
+Appuyer sur L CTRL pour permuter entre la Tête et le Corps. 
+
+Avec le Corps, The Krasue accède à Régurgiter.
+
+Maintenir M2 pour viser Régurgiter, puis appuyer sur M1 pour tirer une Glande-sangsue. Elle explose en 4 Glandes-sangsues plus petites à l'impact. Si l'une d'elles touche un survivant, il se retrouve a Saignee I.
+
+Régurgiter se recharge en 2.5 secondes.
+
+**LA TÊTE**
+
+Appuyer sur L CTRL pour permuter entre la Tête et le Corps. Passer à la Tête génère un Champignon lumineux.
+
+Avec la Tête :
+- Vitesse de mouvement augmente à 4.8 m/s.
+- The Krasue accède à Vol tête la première.
+- The Krasue accède à Fouet intestinal.
+- La caméra passe à la troisième personne.
+
+Maintenir M2 pour utiliser Vol tête la première et se déplacer à une vitesse accrue de 7 m/s pendant 12 secondes au maximum.
+
+Vol tête la première peut être utilisé en se rechargeant et il gagne 1 seconde d'usage toutes les 2.5 secondes.
+
+Appuyer sur M1 pour utiliser Fouet intestinal pour attaquer en avant et blesser tout survivant au Niveau de Saignée I ou supérieur.
+
+Sinon, sa Jauge de Saignée se remplit partiellement.
+
+
+**SAIGNÉE**
+
+Saignée comporte 2 niveaux avec des effets qui augmentent :
+- Saignée I :
+  - Progresse vers Saignée II en 60 secondes.
+  - Fouet intestinal blesse les survivants.
+- Saignée II :
+  - Le survivant se retrouve blessé.
+  - Le survivant gagne Brisé.
+
+Les survivants peuvent trouver des champignons lumineux dans toute la carte et les consommer pour réduire leur Jauge de Saignée avec le temps.
+
+Se faire frapper par Régurgiter ou Fouet intestinal annule l'effet du champignon.
 
 *** 
 
 ### The First
-Rayon de terreur : 
 
-Vitesse de déplacement : 
+<img width="400" height="500" alt="image" src="https://github.com/user-attachments/assets/f7e62834-271d-4a5b-9d00-fbf5251ee1ac" />
 
-Taille : 
+Rayon de terreur : 32 mètres
 
-Pouvoir : 
+Vitesse de déplacement : 4.4m/s
 
-Image
+Taille : Moyenne
+
+Pouvoir : **ATTAQUE DES PLANTES GRIMPANTES**
+
+Maintenir M2 pour viser une petite zone d'effet au sol, puis appuyer sur M1 pour la faire entrer en éruption.
+
+Les survivants frappés par une Attaque des plantes grimpantes reçoivent 1 charge de Ravageur du monde. Si Ravageur du monde est actif, les survivants frappés par une Attaque des plantes grimpantes sont blessés à la place.
+
+L'Attaque des plantes grimpantes se recharge en 3 secondes.
+
+**ATTAQUE DE L'UNDERGATE**
+
+Appuyer sur L CTRL pour entrer dans le Monde à l'envers et traverser
+rapidement la carte.
+
+En étant dans le monde à l'envers :
+- The First se déplace sous les palettes renversées, les points de saut et les murs destructibles.
+- Vitesse de déplacement augmente à 8 m/s.
+- The First gagne Indétectable.
+- The First accède à l'Attaque de l'Undergate.
+
+Appuyez sur M1 pour sortir du Monde à l'envers et utiliser l'Attaque de l'Undergate, ce qui va créer une vaste zone d'effet et infliger à tout survivant frappé 2 charges de Ravageur du monde. Si Ravageur du monde est activé, les survivants frappés sont blessés à la place.
+
+L'entree dans le Monde a l'envers se recharge pendant 35 secondes.
+
+**RAVAGEUR DU MONDE**
+
+4 Horloges de parquet apparaissent dans toute la carte.
+
+Ravageur du monde se déclenche toutes les 2 charges de Ravageur du monde que gagnent les survivants.
+
+Ravageur du monde a 2 phases :
+- La Phase 1 dure 45 secondes par survivant restant.
+- La Phase 2 dure 50 secondes.
+
+En étant dans l'une ou l'autre des phases de Ravageur du monde, les capacités de The First blessent les survivants.
+
+Les survivants peuvent maintenir M1 à une horloge de parquet pour accélérer le minuteur de la Phase 1.
+
+Les survivants avec 4 charges de Ravageur du monde :
+- Font démarrer Ravageur du monde dès qu'ils sont frappés par n'importe quelle capacité.
+- Peuvent être tués lorsqu'ils sont pris dans une Attaque des plantes grimpantes ou une Attaque de l'Undergate pendant Ravageur du monde.
 
 *** 
 
 ### The Slasher
-Rayon de terreur : 
 
-Vitesse de déplacement : 
+<img width="400" height="500" alt="image" src="https://github.com/user-attachments/assets/6544237e-b5ce-4836-945c-650c16ec054d" />
 
-Taille : 
+Rayon de terreur : 32 mètres
 
-Pouvoir : 
+Vitesse de déplacement : 4.4m/s
 
-Image
+Taille : Moyenne
+
+Pouvoir : **EMPALEMENT PAR LANCER**
+
+Maintenir M2 pour orienter la Pique, puis appuyez sur M1 pour la lancer. Les survivants frappés par une Pique sont blessés et repoussés par la pique.
+
+Les survivants frappés par une Pique de crochet sont Empalés.
+
+10 Tas de rebut apparaissent dans toute la carte.
+
+Appuyez sur SPACE devant un Tas de rebut pour prendre une Pique.
+
+Appuyez sur SPACE devant un crochet pour prendre une Pique de crochet.
+
+Vous prenez automatiquement une Pique de crochet quand vous accrochez un survivant.
+
+**MAL OMNIPRÉSENT**
+
+Appuyer sur L CTRL pour entrer en Mal omniprésent, ce qui recharge tous les crochets et tous les Tas de rebut.
+
+En étant en Mal omniprésent :
+- The Slasher gagne Indétectable.
+- Vitesse de mouvement augmente à 7 m/s.
+- The Slasher est invisible aux yeux des survivants.
+- The Slasher ne peut pas voir les survivants.
+- The Slasher vois la position des survivants qui ne sont pas accroupis.
+- The Slasher ne peut pas blesser les survivants.
+- The Slasher accède à Sursaut de peur.
+
+Mal omniprésent se recharge en 12 secondes.
+
+**SURSAUT DE PEUR**
+
+En Mal omniprésent et en regardant un point de saut, une palette ou un mur destructible, appuyer sur L CTRL pour effectuer un Sursaut de peur et sortir de Mal omniprésent.
+
+Si une palette renversée ou un mur destructible est intact, vous détruisez cet élément (action spéciale). Autrement, The Slasher bloque la palette ou le point de saut pendant 4 secondes.
+
+Tout survivant qui n'est pas accroupi dans un rayon de 16 mètres d'un Sursaut de peur hurle et Instinct de tueur le révèle pendant 4 secondes.
+
+Après avoir effectué un Sursaut de peur, The Slasher gagne 4.54 % de Rapidité pendant 25 secondes.
+
+**EMPALEMENT**
+
+Les survivants frappés par une Pique de crochet sont empalés.
+
+En étant empalé, un survivant :
+- Se retrouve Brisé.
+- Dévoile l'aura de la Pique au Slasher.
+- Peut être tué s'il est à son second état de crochet.
+- Peut maintenir M1 pour retirer la Pique.
+
+Les survivants frappés par une Pique dans un mur ou une paroi sont
+cloués.
+
+En étant cloué, un survivant :
+- Est empalé.
+- Ne peut pas bouger.
+- Peut être sauvé par un autre survivant.
 
 *** 
 
 ### The Judgment
-Rayon de terreur : 
 
-Vitesse de déplacement : 
+<img width="400" height="500" alt="image" src="https://github.com/user-attachments/assets/4123496f-813f-4cde-8ac1-cd4d95701f91" />
 
-Taille : 
+Rayon de terreur : 32 mètres
 
-Pouvoir : 
+Vitesse de déplacement : 4.4m/s
 
-Image
+Taille : Grand
+
+Pouvoir : **LUMIÈRE DIVINE**
+
+Maintenir M2 pour appeler et contrôler une colonne de Lumière divine pendant 3 secondes au maximum, et pour la guider vers les survivants. Elle ne blesse pas les survivants pendant ce temps.
+
+Pendant que The Judgment guide Lumière divine, appuyer sur M1 pour la lancer en avant, ce qui après un bref délai blessera tout survivant frappé et lui infligera Hérésie.
+
+Plus la Lumière divine est contrôlée longtemps :
+- Plus le délai non létal est court.
+- Plus la durée de lancer est courte.
+
+Le temps de recharge de Lumière divine est de 6 secondes.
+
+**ZÈLE**
+
+Appuyer sur L CTRL pour envoyer en Exil un Hérétique terrassé, et lui donner un état de crochet. Si ce survivant en était à son second état de crochet, il est tué instantanément.
+
+Lorsque The Judgment envoie un Hérétique en Exil :
+- The Judgment gagne Zèle pendant 60 secondes.
+- The Judgment gagne Instinct de tueur pendant 3 secondes sur tous les survivants Hérétiques dont l'Hérésie n'est pas en train de se dissiper.
+- Les deux autels les plus proches du Jugement s'activent.
+
+Pendant Zèle :
+- La taille de Lumière divine augmente de 10 %.
+- La durée de lancer de Lumière divine augmente de 50 %.
+- La recharge de Lumière divine est réduite de 20 %.
+- The Judgment maintiens le contrôle de Lumière divine pendant 0.8 secondes après l'avoir lancée.
+
+**EXIL**
+
+L'Exil fonctionne comme un crochet. En se retrouvant en Exil, les survivants reçoivent un Pendentif du chercheur (objet).
+
+L'Exil est rempli de dangereuses Graines du châtiment (pililers de lumières qui tombent aléatoirement dans la zone d'exil) qui réduisent le compteur de sacrifice d'un survivant de 1 seconde quand il est touché.
+
+L'Exil est aussi rempli d'Âmes exilées utiles. Les survivants peuvent maintenir M2 pour braquer leur Pendentif du chercheur sur les Âmes exilées afin de les recueillir.
+
+Pour chaque Âme exilée recueillie après avoir quitté l'Exil, les survivants gagnent :
+- 0.5 seconde supplémentaire de 10 % de Rapidité.
+- 0.5 seconde supplémentaire d'Endurance.
+- 0.5 seconde supplémentaire d'Insaisissable.
+
+Les Âmes exilées n'accordent plus de protections supplémentaires quand tous les generateurs sont achevés.
+
+Les survivants qui ne sont pas en Exil peuvent maintenir M1 à un Autel du Jugement actif pour sauver un survivant de l'Exil.
+
+**HÉRÉSIE / AUTELS DU JUGEMENT**
+
+7 Autels du Jugement apparaissent dans toute la carte.
+
+Les survivants subissent Hérésie lorsqu'ils sont frappés par la Lumière divine ou lorsqu'ils narguent le Jugement. Les survivants narguent le Jugement lorsqu'ils :
+- S'accroupissent 3 fois ou plus dans un rayon de 10 mètres.
+- Font des gestes 3 fois ou plus dans un rayon de 10 mètres.
+- Se tiennent dans le seuil de la sortie pendant 45 secondes.
+
+Les survivants qui subissent Hérésie quand le Jugement se trouve dans un rayon de 32 mètres de la porte de sortie ne peuvent pas quitter l'épreuve pendant 8 secondes.
+
+Les Hérétiques peuvent maintenir M1 à n'importe quel autel pendant 5 secondes pour commencer à réduire leur Hérésie sur une durée de 30 secondes.
+
+Les survivants qui ne sont pas en Exil peuvent maintenir M1 à un Autel du Jugement actif pour sauver un survivant de l'Exil.
