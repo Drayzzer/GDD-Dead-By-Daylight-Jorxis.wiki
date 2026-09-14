@@ -38,6 +38,12 @@ Le survivant a la vue a la troisieme personne cela a était pensé a la concepti
 
 ## le sous-sol
 
-le sous-sol est un lieu emblématique de la license car elle apparait sur chaque map et dedans il y a un coffres obligatoirement et 4 crochets.
+le sous-sol est un lieu emblématique de la license car elle apparait sur chaque map.
 
-le sous-sol est une zone risqué pour le survivant car elle est conçu pour etre un piège structurel avec un seul point d'accès.
+le sous-sol est une zone risqué pour le survivant car elle est conçu pour etre un piège structurel avec un seul point d'accès, il n'y a aucune fenetre, ni palette.
+
+dans le sous-sol les crochets sont indestructibles.
+
+Si le tueur arrive a accrocher un survivant dans le sous-sol alors les autres survivants devront s'y aventurer pour le secourir et le tueur peut s'en servir pour piéger et tuer ce qui arrive.
+ 
+dans le sous-sol il y a 6 casiers et 1 coffres obligatoirement ce qui offre une récompense au survivant qui ose s'y aventurer.
