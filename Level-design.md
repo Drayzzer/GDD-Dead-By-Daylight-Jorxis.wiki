@@ -32,3 +32,12 @@ autrement appeler loop en anglais.
 
 une loop est une combinaison de plusieurs asset tels que des murets, obstacles, fenêtres qui permet au survivants d'utiliser pour faire perdre du temps au tueur en tournant autour 
 
+## lignes de vue brisé 
+
+Le survivant a la vue a la troisieme personne cela a était pensé a la conception car niveau level design il y a des recoins, murs et autre asset avec des trous dedans exprès pour que le joueur puisse voir a travers sans se faire repérer.
+
+## le sous-sol
+
+le sous-sol est un lieu emblématique de la license car elle apparait sur chaque map et dedans il y a un coffres obligatoirement et 4 crochets.
+
+le sous-sol est une zone risqué pour le survivant car elle est conçu pour etre un piège structurel avec un seul point d'accès.
