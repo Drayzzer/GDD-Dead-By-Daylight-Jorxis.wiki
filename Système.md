@@ -1,6 +1,6 @@
 # Tueurs
 
-Le tueur doit regarder autour lui afin de repérer des traces rouges au sol puis s'il vois un survivant courir, il le chase/poursuit puis le tueur doit toucher 2 fois pour mettre a terre Un survivant quand le tueur porte un coup, il a une recovery qui le ralentis qui permet au survivant de reprendre un peu d'avance. Au bout de 2 coups le survivant est a terre et Le tueur dois le porter afin de l'accrocher a un crochet et doit répéter ça jusqu'à tuer tout le monde.
+Le tueur doit regarder autour lui afin de repérer des traces rouges au sol puis s'il vois un survivant courir, il le chase/poursuit puis le tueur doit toucher 2 fois pour mettre a terre Un survivant. A chaque coup porté le tueur a une recovery sous forme d'animation ou il essuie son arme qui le ralentis et qui permet au survivant de reprendre un peu d'avance. Au bout de 2 coups le survivant est a terre et Le tueur dois le porter afin de l'accrocher a un crochet et doit répéter ça jusqu'à tuer tout le monde.
 
 <img width="500" height="300" alt="image" src="https://github.com/user-attachments/assets/98c20e72-b16d-4bc0-a7c1-53139f763ae4" />
 
