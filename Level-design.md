@@ -38,11 +38,15 @@ durant les premieres années du jeu le tri-gen était problématique car il pouv
 
 autrement appeler loop en anglais.
 
+<img width="500" height="300" alt="image" src="https://github.com/user-attachments/assets/2fd20d10-7019-428d-bc68-b928f2ef7758" />
+
 une loop est une combinaison de plusieurs asset tels que des murets, obstacles, fenêtres qui permet au survivants d'utiliser pour faire perdre du temps au tueur en tournant autour 
 
 ## lignes de vue brisé 
 
 Le survivant a la vue a la troisieme personne cela a était pensé a la conception car niveau level design il y a des recoins, murs et autre asset avec des trous dedans exprès pour que le joueur puisse voir a travers sans se faire repérer.
+
+<img width="500" height="300" alt="image" src="https://github.com/user-attachments/assets/05c8b5b5-e49a-483e-9166-ff8e44f0bad6" />
 
 ## le sous-sol
 
