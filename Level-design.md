@@ -2,10 +2,16 @@ Le level design repose sur une génération procédurale
 
 chaque cartes bénéficie d'une structure générale obligatoire tels que;
 
-- Un batiment principale
-- La cabane du tueur 
+- Un batiment principale : est une structure unique et fixe pour chaque carte qui sert de point de repère central
 
-qui servent de repère sur la carte pour les joueurs.
+<img width="500" height="300" alt="image" src="https://github.com/user-attachments/assets/8266bf6d-582a-4169-ac1f-0993e280be41" />
+<img width="500" height="300" alt="image" src="https://github.com/user-attachments/assets/8ea25a03-f692-4c77-b5a3-b0b5ef7e8f25" />
+
+
+- La cabane du tueur : est le bâtiment universel le plus emblématique du level design du jeu, présent sur presque toutes les cartes extérieures.
+
+<img width="500" height="300" alt="image" src="https://github.com/user-attachments/assets/2f1453c4-aaa5-4e06-a03c-e575415bc82b" />
+
 
 dans une map il y a 7 générateurs ( 2 de plus que l'objectif des survivants pour éviter le joueur a avoir des zones trop faciles ou imprenables) et parmis c'est 7 générateurs placé, il y a un tri-gen.
 
@@ -14,6 +20,8 @@ dans une map il y a 7 générateurs ( 2 de plus que l'objectif des survivants po
 ## le tri-gen
 
 le tri-gen est un ensemble de 3 générateurs proche l'un de l'autre
+
+<img width="500" height="300" alt="image" src="https://github.com/user-attachments/assets/ab034df3-4de0-4275-a3df-6b2f3d384945" />
 
 si le tueur arrive a protéger le tri gen jusqu'à la fin de partie cela peut créer de la tension et inverser les rôles car le tueur sera en position de force. Il pourra exercer une pression maximale.
 
@@ -38,9 +46,12 @@ Le survivant a la vue a la troisieme personne cela a était pensé a la concepti
 
 ## le sous-sol
 
-le sous-sol est un lieu emblématique de la license car elle apparait sur chaque map.
+le sous-sol est un lieu emblématique de la license car elle apparait sur chaque map soit sous le bâtiment principale soit sous la cabane du tueur.
 
-le sous-sol est une zone risqué pour le survivant car elle est conçu pour etre un piège structurel avec un seul point d'accès, il n'y a aucune fenetre, ni palette.
+<img width="500" height="300" alt="image" src="https://github.com/user-attachments/assets/462dcc2f-f7d1-4219-a54c-8bc9ce53a659" />
+
+
+le sous-sol est une zone risqué pour le survivant car elle est conçu pour etre un piège structurel avec un seul point d'accès, il n'y a aucune fenêtre, ni palette.
 
 dans le sous-sol les crochets sont indestructibles.
 
