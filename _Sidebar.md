@@ -8,6 +8,7 @@
 
 1. [3C](https://github.com/Drayzzer/GDD-Dead-By-Daylight-Jorxis/wiki/3C)
    1.[Camera Tueur](https://github.com/Drayzzer/GDD-Dead-By-Daylight-Jorxis/wiki/3C#tueur)
+   1.[Camera Survivant](https://github.com/Drayzzer/GDD-Dead-By-Daylight-Jorxis/wiki/3C#survivants)
 
 1. [But et Objectif tueur](https://github.com/Drayzzer/GDD-Dead-By-Daylight-Jorxis/wiki/But-et-objectif)
 
