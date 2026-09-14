@@ -15,6 +15,8 @@ Quand un tueur met a terre un survivant il dois le transporter jusqu'à un croch
 
 Quand un survivant meurt sur un crochet, il se brise et est inutilisable pendant 60 secondes puis redeviens accessible.
 
+Un joueur possédant une boite a outil ou une compétences précise peut effectuer l'action saboter ce qui permet de briser le crochet et de le rendre inutilisable pendant 60 secondes.
+
 <img width="500" height="300" alt="image" src="https://github.com/user-attachments/assets/cc4a2cce-6323-4fee-9e7f-9c20fab7d657" />
 
 Quand un joueur est accroché il a 2 phase : 
