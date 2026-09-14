@@ -86,6 +86,20 @@ Un générateur se répare plus ou moins rapidement en fonction du nombre de jou
 - 3 joueurs : 43 secondes
 - 4 joueurs : 41 secondes 
 
+Quand le joueur subit un malus la barre de progression devient rouge.
+
+<img width="500" height="300" alt="image" src="https://github.com/user-attachments/assets/3bf492d4-cd9a-4c0a-b747-930a764cf143" />
+
+Quand le joueur subit un bonus la barre de progression devient jaune.
+
+<img width="500" height="300" alt="image" src="https://github.com/user-attachments/assets/d2627d7e-4d20-4a78-a7e3-d7fe3a06993b" />
+
+
+Quand le joueur subit aucun bonus/malus alors la barre est bleue.
+
+<img width="500" height="300" alt="image" src="https://github.com/user-attachments/assets/a868d4b0-1057-48b2-8291-2022c169dd13" />
+
+
 <img width="500" height="300" alt="image" src="https://github.com/user-attachments/assets/96ff9fc0-0a24-4a3b-8bb4-1393942d0128" />
 
 peut être améliorer via des compétences ou objets.
