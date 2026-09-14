@@ -2147,3 +2147,7 @@ Les survivants qui subissent Hérésie quand le Jugement se trouve dans un rayon
 Les Hérétiques peuvent maintenir M1 à n'importe quel autel pendant 5 secondes pour commencer à réduire leur Hérésie sur une durée de 30 secondes.
 
 Les survivants qui ne sont pas en Exil peuvent maintenir M1 à un Autel du Jugement actif pour sauver un survivant de l'Exil.
+
+*** 
+
+[Haut de la page](https://github.com/Drayzzer/GDD-Dead-By-Daylight-Jorxis/wiki/Character-tueur)
