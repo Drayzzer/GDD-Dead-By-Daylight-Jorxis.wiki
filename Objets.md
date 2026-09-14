@@ -13,20 +13,48 @@ Les items ont un système de rareté ;
 
 ## Listing d'objets
 
+(Pour ces exemples le niveau de rareté la plus basse a était choisi)
+
+plus la rareté est meilleur plus les caractéristique sont meilleurs 
+
 ### boite a outils 
 
-possède 16 charges
-Augmente la vitesse de réparation de 50%
-Réduit la taille des skillcheks de 10%
+Augmente la vitesse de réparation
+Réduit la taille des skillcheks
+permet l'action saboter
 
-<img width="500" height="300" alt="image" src="https://github.com/user-attachments/assets/19fcca45-6f80-4631-b265-bbf1f8437a19" />
-
+<img width="400" height="300" alt="image" src="https://github.com/user-attachments/assets/19fcca45-6f80-4631-b265-bbf1f8437a19" />
 
 ### lampe torche 
 
+Permet d'aveugler le tueur en le visant le visage. quand le tueur porte un survivant si le survivant arrive a aveugler le tueur alors il lachera le survivant porté et pourra s'enfuir.
+
+<img width="400" height="300" alt="image" src="https://github.com/user-attachments/assets/eaf70bb4-670d-494c-8e8f-85ecb86af7f3" />
+
+Pov du survivant 
+
+<img width="500" height="300" alt="image" src="https://github.com/user-attachments/assets/dfba2866-21ab-4364-9e6a-fcf4cb2770a5" />
+
+Pov du tueur
+
+<img width="500" height="300" alt="image" src="https://github.com/user-attachments/assets/23582ac2-c699-4702-8a92-0a79645d934c" />
+
+Se débloque seulement a partir de la rareté insolite.
+
 ### ampoule de brouillard
 
+libère du brouillard qui dure 8 secondes et s'étend sur 8 mètres, a l'intérieur du brouillard les survivants ne font aucun gémissement de douleur et ne laisse aucune traces de sang et les auras sont annulés.
+
+l'ampoule contient 4 charges et se recharge en 70 secondes.
+
+<img width="400" height="300" alt="image" src="https://github.com/user-attachments/assets/558fb9a3-d353-490e-b55b-983bbf73a12f" />
+
 ### carte 
+
+Permet de voir les auras des palettes et fenêtres autour du joueur en utilisant la touche utiliser l'objet.
+en appuyant sur le bouton d'interaction secondaire la carte génère un faisceau lumineux que seule les survivants peuvent voir et révèle les gé
+
+permet de savoir les 
 
 ### clé
 
