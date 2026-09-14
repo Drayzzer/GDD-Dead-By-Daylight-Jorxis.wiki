@@ -1,6 +1,6 @@
 ### Les tueurs
 
-Les tueurs sont (actuellement) au nombre de **43** dans le jeu. Chaque tueur possède son **propre pouvoir**, une vitesse de déplacement, une taille, et un **rayon de terreur** qui avertis les survivants de sa présence. 
+Les tueurs sont (actuellement) au nombre de **44** dans le jeu. Chaque tueur possède son **propre pouvoir**, une vitesse de déplacement, une taille, et un **rayon de terreur** qui avertis les survivants de sa présence. 
 Les tueurs sont aussi (presque) tous en caméra à la première personne.
 
 ***
@@ -178,6 +178,67 @@ Les Survivants peuvent maintenir la touche M1 pour retirer un piège.
 
 <img width="400" height="500" alt="Capture d&#39;écran 2026-09-11 163705" src="https://github.com/user-attachments/assets/86a98144-b6ac-4360-a7ae-2cbcbade6d66" />
 
+
+*** 
+
+### The Shape
+Rayon de terreur : 0 mètres
+
+Vitesse de déplacement : 4.6m/s
+
+Taille : Grand
+
+Pouvoir : MODE TRAQUEUR / MODE POURSUIVANT
+
+Appuyer sur Ctrl gauche fait basculer entre le mode Traqueur et le mode Poursuivant.
+
+En mode Traqueur :
+- Vitesse de déplacement réduite à 4,2 m/s.
+- Obtention de l'effet Indétectable.
+- Accès à la capacité Traquer.
+
+En mode Poursuivant :
+- Attaque longue 20 % plus longue.
+- Franchissement de fenêtre 20 % plus rapide.
+- Destruction de palettes et de murs destructibles 20 % plus rapide.
+- Endommagement de générateurs 20 % plus rapide.
+- Étourdissements par palette réduits de 20 %.
+- Rayon de terreur de 16 m.
+
+TRAQUE
+
+En mode Traque, maintenir M2 fait ralentir The Shape et traque les Survivants. The Shape traque plus rapidement lorsqu'il est immobile.
+
+Lorsque la jauge de traque est pleine :
+- Passage automatique en mode Poursuivant.
+- Impossible d'activer le mode Traque.
+- Appuyez sur Ctrl gauche pour activer « Mal incarné » pendant 60 s.
+
+MAL INCARNÉ
+
+Lorsque la jauge de Traque est pleine, appuyer sur Ctrl gauche pour activer Mal incarné pendant 60 s.
+
+Sous l'effet de Mal incarné :
+- Franchissement simple des fenêtres 20 % plus rapide.
+- Destruction simple des palettes et des murs destructibles 20 % plus rapide.
+- Endommagement des générateurs 20 % plus rapide.
+- Étourdissements par palette réduits de 20 %.
+- Accès à l'attaque « Coup de boucherie ».
+- Possibilité de tuer les Survivants.
+
+En mode Mal incarné, appuyer sur le clic gauche (M1) à proximité d'un survivant pour le tuer s'il est à la deuxième étape de crochet.
+
+COUP MEURTRIER
+
+En mode « Mal incarné », maintenir M2 charge le Coup meurtrier.
+
+Pendant la charge, appuyer sur M1 permet d'attaquer tout en avançant à 7,5 m/s pendant une durée allant jusqu'à 1,5 s, selon la durée de la charge du Coup meurtrier.
+
+Toucher un Survivant le met à terre.
+
+Toucher une palette ou un mur destructible le brise grâce à une attaque spéciale.
+
+<img width="400" height="500" alt="image" src="https://github.com/user-attachments/assets/77bb94b0-bae5-4483-b881-d5b94ea24cc3" />
 
 *** 
 
@@ -992,184 +1053,722 @@ Perdre le Rang de Style S ou y mettre fin prématurément réduit le Rang de Sty
 *** 
 
 ### The Nemesis
-Rayon de terreur : 
+Rayon de terreur : 32 mètres
 
-Vitesse de déplacement : 
+Vitesse de déplacement : 4.6 m/s
 
-Taille : 
+Taille : Grand
 
-Pouvoir : 
+Pouvoir : FRAPPE DE TENTACULE
 
-Image
+Maintenir le bouton secondaire (M2) charge la Frappe de tentacule, puis appuyer sur le bouton principal (M1) déclenche une attaque de 5 mètres.
+
+Toucher un Survivant non contaminé :
+- Provoque la Contamination.
+- Lui inflige un ralentissement de 20 % pendant 2 secondes.
+
+Toucher un Survivant contaminé lui inflige des dégâts.
+
+NIVEAU DE MUTATION
+
+The Nemesis commence au niveau de mutation 1. Le niveau de mutation 2 se débloque après 5 points, et le niveau de mutation 3 se débloque après 9 points supplémentaires.
+
+Touchant des cibles avec l'Attaque tentaculaire fait gagner des points de niveau de mutation :
+
+1 point :
+- Survivant contaminé.
+- Zombie.
+
+3 points :
+- Survivant non contaminé.
+
+Au niveau de mutation 2, l'Attaque tentaculaire peut détruire les palettes et les
+murs destructibles.
+
+Au niveau de mutation 3, l'Attaque tentaculaire a une portée de 6,5 m et offre une
+mobilité améliorée pendant sa charge.
+
+ZOMBIES
+
+Deux zombies apparaissent aléatoirement près de crochets et parcourent la carte.
+
+Les zombies entendent les notifications de bruit fort à proximité et vont enquêter.
+
+Les zombies qui repèrent des survivants les poursuivent et les attaquent s'ils s'approchent trop. Une attaque d'un zombie contamine un survivant non contaminé ou blesse un survivant déjà contaminé.
+
+Les zombies peuvent être détruits par le Némésis. Ils réapparaissent près d'un crochet aléatoire après 12 secondes.
+
+Les zombies peuvent être détruits par les survivants en les étourdissant. Ils réapparaissent près d'un crochet aléatoire après 45 secondes.
+
+Les zombies peuvent être étourdis pendant 15 secondes s'ils sont aveuglés.
+
+VACCIN
+
+Les survivants peuvent être contaminés par la Frappe de Tentacule du Némésis ou par les attaques de zombies.
+
+Les survivants contaminés risquent de subir des dégâts supplémentaires face à l'attaque au tentacule du Némésis ou aux attaques de zombies.
+
+4 caisses de ravitaillement contenant des vaccins apparaissent sur la carte.
+
+Les survivants peuvent utiliser le vaccin pour se soigner ou soigner un autre survivant de la contamination, ce qui révèle leur position via l'Instinct du tueur pendant 4 secondes.
+
+<img width="400" height="500" alt="Capture d&#39;écran 2026-09-14 140550" src="https://github.com/user-attachments/assets/a96e5c9f-d79f-40b9-8c60-e0b2fcdd19f6" />
 
 *** 
 
 ### The Cenobite
-Rayon de terreur : 
+Rayon de terreur : 32 mètres
 
-Vitesse de déplacement : 
+Vitesse de déplacement : 4.6m/s
 
-Taille : 
+Taille : Grand
 
-Pouvoir : 
+Pouvoir : CHAÎNE POSSÉDÉE
 
-Image
+Maintenir M2 vise un Portail et relâcher M2 le place. Une fois le Portail ouvert, appuyer sur M1 en fait surgir une Chaîne possédée.
+
+Appuyer sur M1 tout en visant le Portail annule l'action.
+
+Si la Chaîne possédée entre en contact avec un Survivant, celui-ci est entravé par 3 Chaînes. 
+
+Lorsqu'il est entravé par des Chaînes, le Survivant :
+- Voit sa vitesse de déplacement réduite à :
+  - 2,26 m/s pour 1 Chaîne.
+  - 1,695 m/s pour 2 Chaînes.
+  - 1,13 m/s pour 3 Chaînes.
+- Ne peut pas courir.
+- Subit l'effet Incapacité.
+- Ne peut pas s'échapper par la Porte de sortie.
+
+Les Survivants peuvent maintenir M1 pour se libérer des Chaînes ou se déplacer pour les briser contre des murs et des objets.
+
+CONFIGURATION DES LAMENTATIONS
+
+La Configuration des Lamentations apparaît aléatoirement sur la carte. Tant qu'elle n'est pas résolue, le minuteur de la Chasse aux chaînes progresse.
+
+Lorsqu'il détient la Configuration des Lamentations, le Survivant subit l'effet Inconscient ainsi qu'une Chasse aux chaînes personnelle.
+
+Le Survivant peut maintenir la touche M2 pour résoudre la Configuration des Lamentations. Cela mettra fin à la Chasse aux chaînes et réinitialisera son minuteur. The Cenobite peut se téléporter vers un Survivant pendant que celui-ci résout la Configuration des Lamentations.
+
+Une fois résolue, la Configuration des Lamentations réapparaît après 45 s.
+
+Le Cénobite peut appuyer sur ESPACE pour ramasser la Configuration des Lamentations, ce qui entraîne : 
+- Le déclenchement d'une Chasse aux chaînes.
+- Le fait que les Survivants crient et révèlent leur position.
+- L'immobilisation des Survivants par 3 chaînes.
+- La réapparition de la Configuration des Lamentations après 10 s.
+
+TÉLÉPORTATION
+
+Lorsqu'un Survivant résout la Configuration des Lamentations, appuyez sur Ctrl gauche pour vous téléporter près de ce Survivant. Le minuteur de la Traque aux chaînes est réinitialisé et la Configuration des Lamentations réapparaît au bout de 45 s.
+
+CHASSE AUX CHAINES
+
+Si la Configuration des Lamentations reste irrésolue pendant 90 secondes, une Chasse aux chaînes débute.
+
+Durant une Chasse aux chaînes, les Survivants sont continuellement pris pour cible par des chaînes. Ce phénomène se poursuit jusqu'à ce que la Configuration des Lamentations soit ramassée.
+
+Une Chasse aux chaînes ne se déclenche pas s'il ne reste qu'un seul Survivant en vie.
+
+<img width="400" height="500" alt="image" src="https://github.com/user-attachments/assets/16de1dda-4c45-4910-b837-443d6cf594de" />
 
 *** 
 
 ### The Artist
-Rayon de terreur : 
+Rayon de terreur : 32 mètres
 
-Vitesse de déplacement : 
+Vitesse de déplacement : 4.6m/s
 
-Taille : 
+Taille : Moyenne
 
-Pouvoir : 
+Pouvoir : CORBEAUX FÉROCES
 
-Image
+The Artist commence avec 3 Corbeaux féroces.
+
+Maintenir le bouton droit de la souris (M2) permet de viser avec un corbeau, puis appuyer sur le bouton gauche (M1) invoque un Corbeau féroce inactif dans la direction vers laquelle The Artist faites face.
+
+Les corbeaux inactifs restent en place pendant 10 secondes avant de se dissiper. Ce compte à rebours est réinitialisé lorsqu'un nouveau Corbeau féroce inactif est invoqué.
+
+Appuyer sur la touche Ctrl gauche (L CTRL) lance tous les corbeaux inactifs dans la direction où ils ont été invoqués. Les survivants touchés dans les premiers 7,5 mètres de la trajectoire dégagée d'un corbeau subissent des dégâts. Sinon, ils sont affectés par un Essaim s'ils sont touchés.
+
+Un survivant affecté par un Essaim subit des dégâts s'il est touché par un autre corbeau.
+
+Le temps de recharge des Corbeaux féroces dépend du nombre de corbeaux lancés :
+- 1 corbeau : 5 s.
+- 2 corbeaux : 9 s.
+- 3 corbeaux : 12 s.
+
+ESSAIM
+
+Lorsqu'un Survivant est touché par un Corbeau funeste sans subir de dégâts, il est
+affecté par l'Essaim.
+
+Lorsqu'un Survivant affecté par l'Essaim est touché par un Corbeau funeste, il subit des dégâts.
+
+Le Survivant peut entrer en contact avec un Corbeau funeste inactif pour le dissiper et devenir
+affecté par l'Essaim.
+
+Le Survivant peut maintenir la touche M1 enfoncée pendant 8 secondes pour repousser l'Essaim et s'en débarrasser.
+
+Entrer dans un casier dissipe instantanément l'Essaim.
+
+<img width="400" height="500" alt="Capture d&#39;écran 2026-09-14 150120" src="https://github.com/user-attachments/assets/7bedff12-2104-4144-a261-72b6228d46f3" />
 
 *** 
 
 ### The Onryō
-Rayon de terreur : 
+Rayon de terreur : 24 mètres
 
-Vitesse de déplacement : 
+Vitesse de déplacement : 4.6 m/s
 
-Taille : 
+Taille : Petit
 
-Pouvoir : 
+Pouvoir : DÉMATÉRIALISATION
 
-Image
+Maintenir M2 pour vous matérialiser et vous dématérialiser à volonté.
+
+En état de dématérialisation :
+- Obtient l'effet Indétectable.
+- Ne peut pas blesser les Survivants.
+- Ne peut pas être étourdie.
+- Invisible pour les Survivants situés à plus de 24 m.
+- Visible par intermittence pour les Survivants situés à moins de 24 m.
+- Accède à la capacité Projection.
+
+The Onryō émet une Berceuse d'une portée de 24 m.
+
+PROJECTION
+
+7 télévisions apparaissent sur la carte.
+
+En état de Dématérialisation, appuyer sur Ctrl gauche permet de se téléporter vers une télévision active. La téléportation éteint la télévision pendant 45 s. En sortant de la télévision, The Onryo se matérialise et bénéficie d'une vitesse accrue de 6,9 ​​m/s pendant 2 s.
+
+Lorsque l'Onryō se téléporte, les Survivants situés dans un rayon de 16 m autour d'une télévision active gagnent un
+cumul de Condamnation.
+
+Les Survivants peuvent désactiver les télévisions pendant 70 s en :
+- Récupérant une cassette VHS.
+- Éteignant une télévision tout en portant une cassette.
+- Insérant leur cassette dans la télévision indiquée.
+
+CONDAMNATION
+
+Les survivants se trouvant dans un rayon de 16 mètres d'une télévision active lorsque l'Onryō se téléporte gagnent un cumul de Condamnation.
+
+Si un survivant possède des cumuls de Condamnation lorsqu'il est accroché, jusqu'à 3 cumuls sont verrouillés et ne peuvent plus être retirés.
+
+Lorsqu'un survivant atteint 7 cumuls de Condamnation, sa position est révélée par l'Instinct du tueur pendant 6 secondes. 
+
+L'Onryō peut tuer les survivants ayant 7 cumuls de Condamnation.
+
+CASSETTE VHS
+
+Les Survivants peuvent récupérer une cassette sur n'importe quel téléviseur actif.
+
+Les Survivants transportant une cassette voient un téléviseur marqué. Ils peuvent y rapporter la cassette pour retirer 3 cumuls de Condamnation.
+
+Les Survivants transportant une cassette peuvent éteindre manuellement d'autres téléviseurs, gagnant ainsi 1 cumul de Condamnation.
+
+<img width="400" height="500" alt="Capture d&#39;écran 2026-09-14 150810" src="https://github.com/user-attachments/assets/ef077c7e-f803-441f-a45b-59e8978d4f87" />
 
 *** 
 
 ### The Dredge
-Rayon de terreur : 
+Rayon de terreur : 32 mètres
 
-Vitesse de déplacement : 
+Vitesse de déplacement : 4.6m/s
 
-Taille : 
+Taille : Grand
 
-Pouvoir : 
+Pouvoir : L'Obscurité
 
-Image
+Maintenir M2 fait entrer dans L'Obscurité, laissant derrière The Dregdge un Vestige et réduisant sa vitesse de déplacement à 4 m/s. Relâcher M2 fait quitter L'Obscurité.
+
+Dans dans L'Obscurité, appuyer sur M1 fait revenir à l'emplacement du Vestige.
+
+Si un Survivant entre en collision avec le Vestige, celui-ci est détruit et Le Dredge quitte L'Obscurité.
+
+L'Obscurité a un temps de recharge de 10 secondes.
+
+DÉPLACEMENT ENTRE LES CASIERS
+
+The Dredge commence la partie avec 3 jetons.
+
+Dans l'Obscurité, appuyer sur Ctrl gauche dépense 1 jeton pour vous déplacer à 19 m/s
+jusqu'à l'intérieur d'un casier. Une fois à l'intérieur du casier, appuyer sur Ctrl gauche pour utiliser
+un jeton supplémentaire afin de se déplacer à nouveau vers un autre casier.
+
+Si un Survivant interagit avec un casier au moment où The Dredge s'y téléporte, ce Survivant est saisi.
+
+Appuyer sur Espace fait sortir manuellement d'un casier.
+
+À proximité d'un casier, appuyer sur Ctrl gauche pour y entrer manuellement.
+
+NUIT TOMBANTE
+
+La jauge de la Nuit tombante se remplit passivement au fil du temps ; ce processus est accéléré par la téléportation, le fait d'accrocher ou de blesser des Survivants, ou en se cachant dans un casier.
+
+La Nuit tombante s'active une fois la jauge pleine, plongeant la carte dans l'obscurité.
+
+Pendant la Nuit tombante :
+- The Dredge obtenez le statut Indétectable.
+- La capacité Obscurité a un temps de recharge de 4 secondes.
+- La vitesse de déplacement entre les casiers est portée à 38 m/s.
+- Les Survivants déclenchent l'Instinct du tueur lorsqu'ils se trouvent à moins de 16 mètres d'un casier contenant The Dredge.
+
+VERROUILLAGE DES CASIERS
+
+Les casiers apparaissent avec un verrou. Les survivants peuvent appuyer sur la touche M2 devant un casier pour le verrouiller.
+
+Les casiers verrouillés ralentissent The Dredge lorsqu'il tente d'en sortir.
+
+Sortir d'un casier ou attaquer le verrou détruit ce dernier de façon permanente.
+
+Si plusieurs casiers sont proches les uns des autres, The Dredge sortira toujours par celui qui est verrouillé.
+
+<img width="400" height="500" alt="image" src="https://github.com/user-attachments/assets/50df99c9-c33c-413c-8a50-5611d270c3d6" />
 
 *** 
 
 ### The Mastermind
-Rayon de terreur : 
+Rayon de terreur : 40 mètres
 
-Vitesse de déplacement : 
+Vitesse de déplacement : 4.6m/s
 
-Taille : 
+Taille : Moyen
 
-Pouvoir : 
+Pouvoir : BOND VIRULENT
 
-Image
+Vous commencez avec 2 jetons de Bond.
+
+Maintenir M2 charge le Bond virulent, puis appuyer sur M1 Fait bondir vers l'avant sur une distance allant jusqu'à 7 m.
+Après un Bond, The Mastermind dispose d'une fenêtre de 2 s pour appuyer sur M1 et enchaîner un Bond supplémentaire, parcourant jusqu'à 14 m.
+
+Lors d'un Bond, entrer en collision avec un Survivant l'infecte et l'entraîne vers l'avant.
+
+Bondir vers une palette renversée ou une fenêtre les franchis.
+
+Chaque Bond consomme 1 jeton. Les jetons de Bond mettent 5,5 s à se recharger ; ce délai est réduit de 0,5 s pour chaque Survivant infecté.
+
+PROJECTION ET ECRASEMENT
+
+Lors d'un bond, entrer en collision avec un Survivant l'infecte et l'entraîne vers l'avant.
+
+Lorsque The Mastermind entraîne un Survivant, s'il heurte un obstacle, il y projette violemment le Survivant, lui infligeant des dégâts. Sinon, il projette le Survivant à 8 mètres devant lui ; si ce dernier heurte alors un obstacle, il subit des dégâts.
+
+Si le Survivant entre en collision avec un autre Survivant, ce dernier subit des dégâts ainsi que l'effet Blessure grave.
+
+SPRAY DE PREMIERS SOINS
+
+Les Survivants saisis par un Bond sont Infectés. L'Infection progresse passivement sur une durée de 100 secondes jusqu'à atteindre le stade d'Infection critique. En état d'Infection critique, les Survivants subissent un ralentissement de 4 %.
+
+Les Survivants projetés par un Bond virulent alors qu'ils sont en état d'Infection critique passent instantanément à l'état « transporté ».
+
+6 caisses de ravitaillement apparaissent sur la carte. Chaque caisse contient un spray de premiers soins utilisable à deux reprises.
+
+Les Survivants peuvent utiliser le spray de premiers soins pour soigner leur propre Infection ou celle d'un autre Survivant, ce qui révèle leur position via l'Instinct du tueur pendant 4 secondes.
+
+<img width="400" height="500" alt="image" src="https://github.com/user-attachments/assets/2553134e-3c6c-4ff7-ae70-620f61926064" />
 
 *** 
 
 ### The Knight
-Rayon de terreur : 
+Rayon de terreur : 32 mètres
 
-Vitesse de déplacement : 
+Vitesse de déplacement : 4.6m/s
 
-Taille : 
+Taille : Moyen
 
-Pouvoir : 
+Pouvoir : INVOQUER UN GARDE
 
-Image
+Appuyer sur M2 trace un itinéraire de patrouille que le Garde suivra.
+
+Tout en traçant l'itinéraire, appuyer sur M2 pour invoque le Gardien.
+
+Tout en traçant l'itinéraire, appuyer sur M1 pour ordonner au Gardien de passer 5 secondes à détruire un mur destructible ou une palette, ou à endommager un générateur.
+
+Lorsqu'il patrouille, le Gardien fait des allers-retours le long de l'itinéraire. S'il repère un Survivant à portée, il lance une Traque.
+
+TYPES DE GARDES
+
+Appuyer sur Ctrl gauche permet de cycler parmi 3 Gardes différents.
+
+Chaque Garde à des statistiques uniques : 
+- Le Carnifex :
+  - Exécute les ordres de garde en 1,8 s.
+  - Durée de traque : 12 s.
+  - Temps de recharge : 20 s.
+- Le Geôlier :
+  - Patrouille plus rapidement.
+  - Repère les Survivants de plus loin.
+  - Délai standard plus long.
+  - Durée de traque : 24 s.
+  - Temps de recharge : 24 s.
+-L'Assassin :
+  - Traque plus rapidement.
+  - Applique l'effet Blessure profonde.
+  - Durée de traque : 12 s.
+  - Temps de recharge : 30 s.
+
+TRAQUE DU GARDE
+
+Si un Garde en patrouille aperçoit un Survivant, il lance une Traque.
+
+Lorsqu'un Garde lance une Traque, il laisse derrière lui un Étendard et se déplace rapidement à travers les obstacles pour atteindre le Survivant.
+
+Pendant la Traque, le Garde poursuit le Survivant en franchissant les Palettes et les Fenêtres. S'il atteint un Survivant au cours de la Traque, il lui inflige des dégâts et disparaît. Si le Survivant traqué tente de décrocher un allié, la Traque prend fin.
+
+Lorsque le Chevalier se trouve à moins de 8 mètres d'un Garde en train de traquer, la durée de la Traque de ce Garde est réduite au tiers.
+
+ÉTENDARD
+
+Les Gardes déploient un Étendard au début d'une Traque. Il s'active 5 secondes après sa création.
+
+Un Survivant traqué peut toucher l'Étendard actif du Garde pour mettre fin à la Traque, bénéficiant alors de 50 % de célérité et de l'effet Endurance pendant 3 secondes.
+
+Lorsqu'il est traqué, le Survivant peut s'approcher de palettes renversées ou de fenêtres à proximité pour distraire le Garde, le forçant à inspecter d'abord la palette ou la fenêtre avant de reprendre la Traque.
+
+Les Gardes ne peuvent pas être étourdis ; ils traversent les palettes renversées sur eux.
+
+<img width="400" height="500" alt="image" src="https://github.com/user-attachments/assets/b220329d-175f-424f-9115-be7ea7966ff1" />
 
 *** 
 
 ### The Skull Merchant
-Rayon de terreur : 
+Rayon de terreur : 24 mètres
 
-Vitesse de déplacement : 
+Vitesse de déplacement : 4.6m/s
 
-Taille : 
+Taille : Moyenne
 
-Pouvoir : 
+Pouvoir : DRONES
 
-Image
+The Skull Merchant commence avec 6 drones.
+
+Appuyer sur M2 pour déploye un drone.
+
+Les drones effectuent un balayage autour d'eux à l'aide d'un faisceau de détection. Les survivants détectés reçoivent un effet de Verrouillage et apparaissent brièvement sur le radar.
+
+Si un drone détecte un survivant dans les 5 secondes suivant son déploiement ou une modification de sa rotation, The Skull Merchant gagne 5 % de Hâte pendant 8 secondes.
+
+Le déploiement d'un drone a un temps de recharge de 7 secondes.
+
+RADAR
+
+Maintenir la touche Ctrl gauche pour utiliser le radar et repérer les Survivants récemment scannés ou ceux équipés d'un piège à griffes.
+
+En consultant le radar, appuyer sur le bouton droit de la souris (M2) rappele les drones. Après avoir rappelé un drone, vous bénéficiez de l'effet Indétectable pendant 8 secondes.
+
+Lors de l'utilisation du radar, appuyez sur le bouton gauche de la souris (M1) pour modifier la rotation de la ligne de balayage d'un drone.
+
+PIEGE A GRIFFES
+
+Les Survivants peuvent s'accroupir ou rester immobiles pour éviter le faisceau de balayage d'un Drone. Les Survivants balayés cumulent une charge de Verrouillage.
+
+À trois charges, le Survivant reçoit un Piège à griffes et subit les états Blessé et Brisé. Cet effet ne peut pas mettre à terre un Survivant déjà blessé ; il lui inflige à la place l'effet Hémorragie profonde.
+
+Le Piège à griffes dure 45 s et révèle la position du Survivant sur le radar.
+
+Un Survivant balayé alors qu'il porte un Piège à griffes est révélé par l'Instinct du tueur et subit un ralentissement de 10 % pendant 6 s.
+
+PIRATAGE
+
+Les Survivants peuvent s'approcher des drones et appuyer sur M1 pour les pirater.
+
+Les Survivants doivent saisir la bonne séquence de directions pour réussir à pirater le drone, le désactivant ainsi pendant 45 secondes.
+
+En cas d'échec du piratage, le Survivant reçoit un cumul de Verrouillage.
+
+
+<img width="400" height="500" alt="image" src="https://github.com/user-attachments/assets/6b46d78f-79c2-49d6-81df-cdc024d79f0f" />
 
 *** 
 
 ### The Singularity
-Rayon de terreur : 
+Rayon de terreur : 32 mètres
 
-Vitesse de déplacement : 
+Vitesse de déplacement : 4.6m/s
 
-Taille : 
+Taille : Moyenne
 
-Pouvoir : 
+Pouvoir : BIOPOD
 
-Image
+The Singularity commence avec 8 Biopods.
+
+Maintenir le bouton droit de la souris (M2) permet de viser et appuyer sur le bouton gauche (M1) tire un Biopod.
+
+En regardant un Biopod :
+- Appuyer sur Ctrl gauche pour y entrer et observer les environs.
+- Maintenir le bouton droit de la souris (M2) pour viser et appuyer sur le bouton gauche (M1) pour le détruire.
+
+En observant à travers un Biopod :
+- The Singularity deviens indétectable.
+- Regarder un Survivant pour le marquer du Flux.
+- Regarder un Survivant marqué du Flux pour vous téléporter vers lui.
+- Appuyer sur Ctrl gauche en visant un autre Biopod pour basculer vers celui-ci.
+- Appuyer sur le bouton droit de la souris (M2) pour revenir au Biopod précédent.
+- Maintenir le bouton gauche de la souris (M1) pour détruire le Biopod actuel.
+- Appuyer sur Espace pour quitter le Biopod.
+
+SURCADENCEMENT
+
+Maintenir le bouton secondaire (M2) pour viser un Survivant affecté par le Flux, puis appuyer sur le bouton principal (M1) pour s'y téléporter.
+En observant à travers un Biopode, fixer un Survivant affecté par le Flux pour se téléporter jusqu'à lui.
+
+Se téléporter vers un Survivant active le mode Surcadencement pendant 5,7 s.
+
+En mode Surcadencement :
+- Vitesse de déplacement augmentée à 4,73 m/s.
+- Franchissement des fenêtres 75 % plus rapide.
+- Destruction des palettes et des murs destructibles 75 % plus rapide.
+- Endommagement des générateurs 75 % plus rapide.
+- Immunité aux étourdissements.
+- En cas d'étourdissement, vous subissez à la place une Surchauffe et un ralentissement de 50 % pendant 3 s.
+
+FLUX PARASITE
+
+Les survivants infectés au Flux parasite sont vulnérables à la téléportation. Ils peuvent aussi propager le Flux parasite aux survivants à proximité.
+
+Quand un survivant reçoit le Flux parasite, il est révélé par Instinct de tueur pendant 3 secondes.
+
+Les survivants peuvent utiliser les IEM pour se débarrasser eux et les autres du Flux parasite.
+
+IEM
+
+4 caisses de materiel apparaissent dans toute la carte. Elles impriment passivement des IEM. Les survivants peuvent maintenir M1 à une caisse de matériel pour accélérer l'impression.
+
+Quand l'impression est complète, le survivant peut prendre une IEM.
+
+Les survivants peuvent maintenir M2 avec une IEM pour créer une zone d'effet de 10 metres. Relacher M2 va consumer l'IEM, désactiver tout les Biopods pendant 45 secondes et retirer toutes les présences de Flux parasite à portée.
+
+<img width="473" height="487" alt="image" src="https://github.com/user-attachments/assets/423cb5bf-3f14-44ed-a2c4-bcb81304103a" />
 
 *** 
 
 ### The Xenomorph
-Rayon de terreur : 
+Rayon de terreur : 32 mètres
 
-Vitesse de déplacement : 
+Vitesse de déplacement : 4.6m/s
 
-Taille : 
+Taille : Moyenne
 
-Pouvoir : 
+Pouvoir : MODE QUADRUPÈDE
 
-Image
+Vous gagnez passivement des charges du Mode Quadrupède.
+
+Vous entrez automatiquement en Mode Quadrupède une fois qu'il est
+chargé.
+
+En étant en Mode Quadrupède :
+- Le rayon de terreur est de 24 mètres.
+- The Xenomorph peut utiliser l'Attaque caudale.
+
+Appuyer sur M2 déclenche une Attaque caudale de courte portée qui frappe vers l'avant et blesse un survivant.
+
+STATIONS DE CONTROLE
+
+7 Stations de contrôle apparaissent dans toute la carte.
+
+Maintenez SPACE à une Station de contrôle pour entrer dans le réseau de tunnels. Le réseau de tunnels relie toutes les Stations de contrôle.
+
+Les survivants peuvent appuyer sur M1 à une Station de contrôle pour préparer une Tourelle de flammes portable, puis maintenir M1 pour la récupérer. Les survivants peuvent placer 4 tourelles.
+
+Les Stations de contrôle se rechargent en 30 secondes avant qu'une autre tourelle puisse être récupérée.
+
+TUNNELS
+
+En étant dans les tunnels :
+· vous gagnez Indétectable.
+· votre vitesse de mouvement augmente à 18 m/s.
+· vous voyez les empreinte de pas des survivants qui marchent ou
+courent au-dessus.
+· la vitesse de charge du Mode Quadrupède augmente.
+
+En sortant d'un tunnel :
+. vous gagnez Instinct de tueur sur les survivants dans un rayon de
+16 mètres pendant 3 secondes.
+· vous désactivez toutes les tourelles pendant 2.5 secondes.
+
+TOURELLE DE FLAMMES
+
+En transportant une tourelle, les survivants :
+· subissent Épuisement.
+· subissent Incapacité.
+· subissent 35 % d'Entrave.
+· ne révèlent plus leurs empreintes de pas.
+· peuvent maintenir M1 pour déployer une tourelle.
+
+Quand le Xénomorphe se trouve dans un rayon de 10 mètres d'une tourelle, il se fait bruler. Si The Xenomorph est touché suffisamment longtemps, il sort du Mode Quadrupède.
+
+Les tourelles font du bruit pour indiquer la proximité du Xénomorphe.
+
+Le Xénomorphe peut détruire les tourelles en les attaquant.
+
+<img width="400" height="500" alt="image" src="https://github.com/user-attachments/assets/20f65477-84ee-44de-9472-b589b5339b55" />
 
 *** 
 
 ### The Good Guy
-Rayon de terreur : 
+Rayon de terreur : 32 mètres
 
-Vitesse de déplacement : 
+Vitesse de déplacement : 4.4m/s
 
-Taille : 
+Taille : Petit
 
-Pouvoir : 
+Pouvoir : MODE HIDEY-HO
 
-Image
+Appuyer sur L CTRL pour entrer en Mode Hidey-Ho pendant 14 secondes au maximum.
+
+En étant en Mode Hidey-Ho :
+- The Good Guy gagne Indétectable.
+- Des Bruits de pas illusoires sont créés autour des survivants.
+- The Good Guy accéde à Hacher menu.
+- Les attaques de base retirent 50 % de sa durée.
+
+Le Mode Hidey-Ho se recharge en 12 secondes.
+
+Les Bruits de pas de The Good Guy sont affichés autour des objets plus petits.
+
+HACHER MENU
+
+Pendant le Mode Hidey-Ho, maintenir M2 pour Hacher menu, se jeter en avant a 8 m/s et finir le Mode Hidey-Ho.
+
+Relâcher M2 attaque et arrête Hacher menu prématurément, ou attendre la fin du mouvement déclenche l'attaque.
+
+Pendant Hacher menu, entrer en contact avec une palette ou un point de saut permet de se Précipiter, franchir ce point et réinitialiser la durée de Hacher menu.
+
+<img width="400" height="500" alt="image" src="https://github.com/user-attachments/assets/9b134150-6367-4e86-afa4-38dc62657a2b" />
 
 *** 
 
 ### The Unkwown
-Rayon de terreur : 
+Rayon de terreur : 32 mètres
 
-Vitesse de déplacement : 
+Vitesse de déplacement : 4.6m/s
 
-Taille : 
+Taille : Moyenne
 
-Pouvoir : 
+Pouvoir : PROJECTILE VIX
 
-Image
+Maintenir M2 permet de viser avec le VIX, puis appuyer sur M1 tire. Le Projectile VIX rebondit sur le premier obstacle qu'il touche et explose au contact du second.
+
+Quand le Projectile explose, les survivants dans le rayon d'impact subissent Affaiblissement. Un survivant déjà affaibli est blessé et son Affaiblissement augmente de 8 secondes.
+
+Si le Projectile traverse plusieurs survivants, ils subissent 6 % d'Entrave pendant 3 secondes.
+
+Le VIX se recharge en 6.25 secondes.
+
+HALLUCINATIONS
+
+The Unknown charge des Hallucinations au bout de 45 secondes. Quand les survivants se retrouvent affaiblis, la charge augmente de 10 secondes. Les Hallucinations se chargent plus vite pour chaque survivant affaibli.
+
+Quand la charge est pleine, vous laissez une Hallucination. Vous pouvez créer un maximum de 4 Hallucinations. Si une Hallucination supplémentaire est créée, la plus vieille est détruite.
+
+Appuyez sur L CTRL pour vous téléporter vers une Hallucination. La téléportation laisse un leurre temporaire.
+
+La téléportation se recharge en 25 secondes.
+
+AFFAIBLISSEMENT
+
+Les survivants sont affaiblis par le VIX de The Unknown. Ils doivent fixer l'Inconnu pendant 10 s pour supprimer leur état Affaibli.
+
+Les survivants peuvent maintenir M1 devant une hallucination pour la dissiper.
+
+Les survivants affaiblis dissipent les hallucinations 25 % plus lentement.
+
+Les survivants dont la Dissipation d'une hallucination est interrompue deviennent affaiblis et sont révélés par Instinct de tueur pendant 5 s.
+
+<img width="400" height="500" alt="image" src="https://github.com/user-attachments/assets/f80ecd9f-2eba-4950-ab0d-b2ab8abfee1c" />
 
 *** 
 
 ### The Lich
-Rayon de terreur : 
+Rayon de terreur : 32 mètres
 
-Vitesse de déplacement : 
+Vitesse de déplacement : 4.6m/s
 
-Taille : 
+Taille : Moyenne
 
-Pouvoir : 
+Pouvoir : VOL
 
-Image
+Maintenir L CTRL permet de choisir 1 des 4 sortilèges.
+
+Maintenir M2 charge le Vol, puis appuyer sur M1 permet de voler dans les airs pendant 5 secondes.
+
+Pendant que The Lich vole :
+- Vitesse de déplacement augmente à 8 m/s.
+- The Lich ignore les palettes renversées et les points de saut.
+- Franchir une palette renversée ou un point de saut mettra un terme prématuré à Vol.
+- Appuyer sur M1 met un terme prématuré à Vol.
+
+Vol se recharge en 20 secondes.
+
+VOLÉE DES DAMNÉS
+
+Maintenez L CTRL pour choisir 1 des 4 sortilèges.
+
+Maintenir M2 charge Volée des Damnés, puis appuyer sur M1 la déclenche. 5 squelettes volent sur 22 mètres, traversent les obstacles
+et blessent tout survivant touche.
+
+Les survivants peuvent s'accroupir pour esquiver les squelettes.
+
+Volée des Damnés se recharge en 30 secondes.
+
+SPHÈRE DE DISSIPATION
+
+Maintenir L CTRL pour choisir 1 des 4 sortilèges.
+
+Maintenir M2 pour charger Sphère de dissipation, puis appuyer sur M1 pour l'envoyer. Une énorme sphère invisible pour les survivants vole en avant, révélant tout survivant avec qui elle entre en contact avec Instinct de tueur pendant 5 secondes et désactivant leurs Objets magiques pendant 45 secondes.
+
+La Sphère de dissipation se recharge en 30 secondes.
+
+MAIN DE MAGE
+
+Maintenir L CTRL pour choisir 1 des 4 sortilèges.
+
+Maintenez M2 pour charger Main de Mage, puis appuyez sur M1 pour au choix :
+- Soulever une palette renversée, ce qui empêchera les survivants de la franchir.
+- Bloquer une palette debout pendant 4 secondes, empêchant les survivants de la renverser.
+
+Main de Mage se recharge en 35 secondes.
+
+OBJETS MAGIQUES
+
+6 Coffres au trésor apparaissent dans toute la carte.
+
+Les survivants peuvent fouiller ces coffres pour y trouver des Objets magiques. Un survivant peut porter 2 Objets magiques : une paire de
+bottes et une paire de gants.
+
+Chaque Objet magique donne un petit avantage contre l'un des sortilèges de la Liche, dont il révèle l'aura quand celui-ci se sert de ce sortilège.
+
+Les survivants chanceux peuvent trouver la Main ou l'Œil de Vecna, qui donnent des pouvoirs très utiles.
+
+<img width="400" height="500" alt="image" src="https://github.com/user-attachments/assets/d07fbf97-3f43-472c-b7ee-3b1646257b47" />
 
 *** 
 
 ### The Dark Lord
-Rayon de terreur : 
+Rayon de terreur : 32 mètres
 
-Vitesse de déplacement : 
+Vitesse de déplacement : 4.6ms
 
-Taille : 
+Taille : Grand
 
-Pouvoir : 
+Pouvoir : FORME DE VAMPIRE
 
-Image
+Maintenir L CTRL pour se métamorphoser, puis appuyer sur M1 pour prendre la Forme de loup ou M2 pour prendre la Forme de chauve-souris.
+
+La Forme de vampire est la forme par défaut, et elle donne accès à Feu de l'enfer.
+
+Maintenir M2 charge Feu de l'enfer, puis appuyer sur M1 déchaîne en ligne droite 8 colonnes de flammes. Les colonnes de flammes traversent les obstacles peu élevés, mais elles sont stoppées par les obstacles élevés et les murs.
+
+Les survivants frappés par une colonne de flammes sont blessés.
+
+Feu de l'enfer se recharge en 9.5 secondes.
+
+Faire les deux formes avant la suite
+
+<img width="400" height="500" alt="image" src="https://github.com/user-attachments/assets/95904def-ab2a-465a-aaa7-86db816f84fb" />
 
 *** 
 
