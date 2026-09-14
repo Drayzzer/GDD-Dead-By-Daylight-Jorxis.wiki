@@ -18,21 +18,21 @@ Taille : Grand
 Pouvoir : 
 ### PIÈGES À OURS
  
-Le Piégeur commence avec 2 pièges à ours. 8 pièges supplémentaires apparaissent sur la carte.
+Le Piégeur commence avec **2** pièges à ours. **8** pièges supplémentaires **apparaissent** sur la carte.
 
-Appuyer sur ESPACE permet de ramasser un piège. Le Piégeur peut en transporter jusqu'à 2.
+Appuyer sur ESPACE permet de **ramasser** un piège. Le Piégeur peut en transporter jusqu'à **2**.
 
-Marcher dans son piège l'étourdit brièvement.
+Marcher dans son piège l'**étourdit** brièvement.
 
-Maintenir M2 permet de poser ou réarmer un piège désactivé. Poser un piège confère 7,5 % de Hâte pendant 5 secondes.
+Maintenir M2 permet de **poser** ou **réarmer** un piège désactivé. Poser un piège confère **7,5** % de **Hâte** pendant **5** secondes.
 
-Les Survivants pris dans un piège subissent des dégâts et sont immobilisés. Ils peuvent maintenir M1 pour se libérer.
+Les Survivants pris dans un **piège** subissent des **dégâts** et sont **immobilisés**. Ils peuvent maintenir M1 pour se **libérer**.
 
 ### DÉSARMER LES PIÈGES
 
-Les Survivants peuvent maintenir la touche M1 pour désarmer les pièges à ours.
+Les Survivants peuvent maintenir la touche M1 pour **désarmer** les pièges à ours.
 
-Les Survivants peuvent maintenir la touche M1 pour libérer d'autres Survivants pris dans un piège.
+Les Survivants peuvent maintenir la touche M1 pour **libérer** d'autres Survivants pris dans un piège.
 
 *** 
 
