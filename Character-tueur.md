@@ -15,7 +15,7 @@ Vitesse de déplacement : 4.6m/s
 
 Taille : Grand
 
-Pouvoir : ## **PIÈGES À OURS**
+Pouvoir : ## PIÈGES À OURS
  
 The Trapper commence avec 2 pièges à ours. 8 pièges supplémentaires apparaissent sur la carte.
 
