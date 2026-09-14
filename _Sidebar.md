@@ -11,9 +11,7 @@
    1. [Character](https://github.com/Drayzzer/GDD-Dead-By-Daylight-Jorxis/wiki/3C#character)
    1. [Controller](https://github.com/Drayzzer/GDD-Dead-By-Daylight-Jorxis/wiki/3C#controller)
 
-1. [But et Objectif tueur](https://github.com/Drayzzer/GDD-Dead-By-Daylight-Jorxis/wiki/But-et-objectif)
-
-1. [But et objectif survivant](https://github.com/Drayzzer/GDD-Dead-By-Daylight-Jorxis/wiki/But-et-objectif-Survivant)
+1. [But et Objectif](https://github.com/Drayzzer/GDD-Dead-By-Daylight-Jorxis/wiki/But-et-objectif)
 
 1. [U.I.](https://github.com/Drayzzer/GDD-Dead-By-Daylight-Jorxis/wiki/U.I.)
 
