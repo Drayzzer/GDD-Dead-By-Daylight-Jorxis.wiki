@@ -13,6 +13,8 @@ Pour ralentir la progression des joueurs, le tueur peut casser des générateurs
 
 Quand un tueur met a terre un survivant il dois le transporter jusqu'à un crochet.
 
+Quand un survivant meurt sur un crochet, il se brise et est inutilisable pendant 60 secondes puis redeviens accessible.
+
 <img width="500" height="300" alt="image" src="https://github.com/user-attachments/assets/cc4a2cce-6323-4fee-9e7f-9c20fab7d657" />
 
 Quand un joueur est accroché il a 2 phase : 
