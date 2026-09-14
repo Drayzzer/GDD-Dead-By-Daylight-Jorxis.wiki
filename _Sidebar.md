@@ -12,8 +12,6 @@
 
 1. [But et objectif survivant](https://github.com/Drayzzer/GDD-Dead-By-Daylight-Jorxis/wiki/But-et-objectif-Survivant)
 
-1. [Système de jeu](https://github.com/Drayzzer/GDD-Dead-By-Daylight-Jorxis/wiki/Syst%C3%A8me)
-
 1. [U.I.](https://github.com/Drayzzer/GDD-Dead-By-Daylight-Jorxis/wiki/U.I.)
 
 1. [Ressources](https://github.com/Drayzzer/GDD-Dead-By-Daylight-Jorxis/wiki/Ressources)
