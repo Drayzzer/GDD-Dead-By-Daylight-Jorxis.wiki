@@ -179,6 +179,8 @@ le tueur met 2.3 secondes a casser la palette.
 
 le tueur aussi peut traverser une fenêtre, il mettra 1.7 secondes.
 
+si le survivant franchis 3 fois de suite la fenêtre, elle sera bloqué pendant 30 secondes.
+
 ### Mur Destructibles
 
 Le mur destructible ne peut être détruit que par le tueur et met 2.3 secondes a exécuter l'action. le survivant ne peut pas interagir d'une quelconque manière. 
