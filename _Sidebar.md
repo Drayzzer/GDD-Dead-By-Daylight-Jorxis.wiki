@@ -9,6 +9,7 @@
 1. [3C](https://github.com/Drayzzer/GDD-Dead-By-Daylight-Jorxis/wiki/3C)
    1. [Caméra](https://github.com/Drayzzer/GDD-Dead-By-Daylight-Jorxis/wiki/3C#cam%C3%A9ra)
    1. [Character](https://github.com/Drayzzer/GDD-Dead-By-Daylight-Jorxis/wiki/3C#character)
+   1. [Controller](https://github.com/Drayzzer/GDD-Dead-By-Daylight-Jorxis/wiki/3C#controller)
 
 1. [But et Objectif tueur](https://github.com/Drayzzer/GDD-Dead-By-Daylight-Jorxis/wiki/But-et-objectif)
 
