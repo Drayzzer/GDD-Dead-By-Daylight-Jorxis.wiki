@@ -1766,7 +1766,41 @@ Les survivants frappés par une colonne de flammes sont blessés.
 
 Feu de l'enfer se recharge en 9.5 secondes.
 
-Faire les deux formes avant la suite
+
+FORME DE LOUP
+
+Maintenir L CTRL pour se métamorphoser, puis appuyer sur M1 pour prendre la Forme de loup ou M2 pour prendre la Forme de chauve-souris.
+
+En Forme de loup :
+- The Dark Lord peut voir et récupérer les Orbes odorants laissés par les
+survivants.
+- La vitesse de mouvement est réduite en marchant reculons.
+- The Dark Lord obtiens Instinct de tueur pendant 2 s sur les survivants qui franchissent une fenêtre à vitesse normale ou rapide.
+- Les flaques de sang sont très visibles.
+- Vous avez accès au Bond.
+
+Les Orbes odorants peuvent être récupérés pour obtenir Rapidité 4.35 % pendant 2.5 s et réduire de 20 % le temps de recharge de Bond.
+
+Maintenir M2 pour effectuer un Bond, en projetant The Dark Lord deux fois rapidement vers l'avant sur une distance de 6 m et en infligeant des dégâts aux survivants. Si le tueur percutez une palette ou un mur destructible avec un Bond, celui-ci est automatiquement détruit.
+
+Le Bond a un temps de recharge de 20 s.
+
+FORME DE CHAUVE-SOURIS
+
+Maintenir L CTRL pour se métamorphoser, puis appuyer sur M1 pour prendre la Forme de loup ou M2 pour prendre la Forme de chauve-souris.
+
+En Forme de chauve-souris :
+· votre vitesse de mouvement augmente à 6.5 m/s.
+· Vous obtenez Indétectable.
+· Vous ne pouvez pas voir les flaques de sang.
+· Vous ne pouvez pas voir les survivants.
+· Vous ne pouvez pas infliger de dégâts aux survivants.
+. 48 m Berceuse.
+· Vous avez accès à la téléportation.
+
+Maintenir M2 pour charger la téléportation, puis appuyer sur M1 pour traverser rapidement les obstacles à une vitesse de 12 m/s et se téléporter jusqu'à n'importe quelle palette renversée ou fenêtre située dans un rayon de 32 m.
+
+La téléportation a un temps de recharge de 15 secondes.
 
 <img width="400" height="500" alt="image" src="https://github.com/user-attachments/assets/95904def-ab2a-465a-aaa7-86db816f84fb" />
 
