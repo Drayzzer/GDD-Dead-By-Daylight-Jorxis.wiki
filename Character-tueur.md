@@ -1,11 +1,11 @@
-### Les tueurs
+# Les tueurs
 
 Les tueurs sont (actuellement) au nombre de **44** dans le jeu. Chaque tueur possède son **propre pouvoir**, une vitesse de déplacement, une taille, et un **rayon de terreur** qui avertis les survivants de sa présence. 
 Les tueurs sont aussi (presque) tous en caméra à la première personne.
 
 ***
 
-### The Trapper
+## The Trapper
 
 <img width="400" height="500" alt="Capture d&#39;écran 2026-09-11 153540" src="https://github.com/user-attachments/assets/8131efa9-c979-499b-8e8c-a143c6989ed9" />
 
@@ -15,7 +15,8 @@ Vitesse de déplacement : 4.6m/s
 
 Taille : Grand
 
-Pouvoir : **PIÈGES À OURS**
+Pouvoir : 
+### PIÈGES À OURS
  
 The Trapper commence avec 2 pièges à ours. 8 pièges supplémentaires apparaissent sur la carte.
 
