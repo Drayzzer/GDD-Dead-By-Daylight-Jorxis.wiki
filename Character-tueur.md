@@ -1226,7 +1226,7 @@ Les Survivants **transportant une cassette** peuvent **éteindre** manuellement 
 
 *** 
 
-## The Dredge
+## Le Dragage
 
 <img width="400" height="500" alt="image" src="https://github.com/user-attachments/assets/50df99c9-c33c-413c-8a50-5611d270c3d6" />
 
@@ -1239,47 +1239,47 @@ Taille : Grand
 Pouvoir : 
 ### Obscurité
 
-Maintenir M2 fait entrer dans L'Obscurité, laissant derrière The Dregdge un Vestige et réduisant sa vitesse de déplacement à 4 m/s. Relâcher M2 fait quitter L'Obscurité.
+Maintenir M2 fait entrer dans l'**Obscurité**, laissant derrière le Dragage un **Vestige** et réduisant sa vitesse de déplacement à **4** m/s. Relâcher M2 fait **quitter** L'Obscurité.
 
-Dans dans l'Obscurité, appuyer sur M1 fait revenir à l'emplacement du Vestige.
+Dans dans l'Obscurité, appuyer sur M1 fait **revenir** à l'emplacement du **Vestige**.
 
-Si un Survivant entre en collision avec le Vestige, celui-ci est détruit et Le Dredge quitte L'Obscurité.
+Si un Survivant entre en collision avec le Vestige, celui-ci est **détruit** et Le Dragage **quitte l'Obscurité**.
 
-L'Obscurité a un temps de recharge de 10 secondes.
+L'Obscurité a un temps de recharge de **10** secondes.
 
 ### DÉPLACEMENT ENTRE LES CASIERS
 
-The Dredge commence la partie avec 3 jetons.
+Le Dragage commence la partie avec **3** jetons.
 
-Dans l'Obscurité, appuyer sur Ctrl gauche dépense 1 jeton pour vous déplacer à 19 m/s jusqu'à l'intérieur d'un casier. Une fois à l'intérieur du casier, appuyer sur Ctrl gauche pour utiliser un jeton supplémentaire afin de se déplacer à nouveau vers un autre casier.
+Dans l'Obscurité, appuyer sur Ctrl gauche dépense 1 jeton pour vous **déplacer** à **19** m/s jusqu'à l'intérieur d'un **casier**. Une fois à l'intérieur du casier, appuyer sur Ctrl gauche pour utiliser un **jeton supplémentaire** afin de se déplacer à nouveau vers un **autre casier**.
 
-Si un Survivant interagit avec un casier au moment où The Dredge s'y téléporte, ce Survivant est saisi.
+Si un Survivant **interagit** avec un casier au moment où Le Dragage s'y téléporte, ce Survivant est **saisi**.
 
-Appuyer sur ESPACE fait sortir manuellement d'un casier.
+Appuyer sur ESPACE fait **sortir** manuellement d'un casier.
 
-À proximité d'un casier, appuyer sur Ctrl gauche pour y entrer manuellement.
+À proximité d'un casier, appuyer sur Ctrl gauche pour y **entrer manuellement**.
 
 ### NUIT TOMBANTE
 
-La jauge de la Nuit tombante se remplit passivement au fil du temps ; ce processus est accéléré par la téléportation, le fait d'accrocher ou de blesser des Survivants, ou en se cachant dans un casier.
+La jauge de la **Nuit tombante** se remplit passivement au fil du temps ; ce processus est accéléré par la **téléportation**, le fait d'**accrocher** ou de **blesser** des Survivants, ou en se **cachant** dans un casier.
 
-La Nuit tombante s'active une fois la jauge pleine, plongeant la carte dans l'obscurité.
+La Nuit tombante s'active une fois la jauge pleine, plongeant la **carte** dans l'**obscurité**.
 
-Pendant la Nuit tombante :
-- The Dredge obtenez le statut Indétectable.
-- La capacité Obscurité a un temps de recharge de 4 secondes.
-- La vitesse de déplacement entre les casiers est portée à 38 m/s.
-- Les Survivants déclenchent l'Instinct du tueur lorsqu'ils se trouvent à moins de 16 mètres d'un casier contenant The Dredge.
+Pendant la **Nuit tombante** :
+- Le Dragage obtenez le statut **Indétectable**.
+- La capacité **Obscurité** a un temps de recharge de **4** secondes.
+- La **vitesse** de déplacement entre les **casiers** est portée à **38 m/s**.
+- Les Survivants déclenchent l'**Instinct du tueur** lorsqu'ils se trouvent à moins de 16 mètres d'un casier contenant Le Dragage.
 
 ### VERROUILLAGE DES CASIERS
 
-Les casiers apparaissent avec un verrou. Les survivants peuvent appuyer sur la touche M2 devant un casier pour le verrouiller.
+Les casiers apparaissent avec un **verrou**. Les survivants peuvent appuyer sur la touche M2 devant un casier pour le **verrouiller**.
 
-Les casiers verrouillés ralentissent The Dredge lorsqu'il tente d'en sortir.
+Les casiers verrouillés **ralentissent** Le Dragage lorsqu'il tente d'en **sortir**.
 
-Sortir d'un casier ou attaquer le verrou détruit ce dernier de façon permanente.
+Sortir d'un casier ou attaquer le verrou **détruit** ce dernier de façon **permanente**.
 
-Si plusieurs casiers sont proches les uns des autres, The Dredge sortira toujours par celui qui est verrouillé.
+Si plusieurs casiers sont proches les uns des autres, Le Dragage sortira **toujours** par celui qui est **verrouillé**.
 
 *** 
 
