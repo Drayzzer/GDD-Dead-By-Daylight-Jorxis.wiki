@@ -23,15 +23,8 @@
    1. [Niveaux de la toile](https://github.com/Drayzzer/GDD-Dead-By-Daylight-Jorxis/wiki/La-toile#niveaux-de-la-toile)
    1. [Niveaux de prestige](https://github.com/Drayzzer/GDD-Dead-By-Daylight-Jorxis/wiki/La-toile#niveaux-de-prestige)
 
-1. [Camera tueur](https://github.com/Drayzzer/GDD-Dead-By-Daylight-Jorxis/wiki/Camera-tueur)
-
-1. [Controller tueur](https://github.com/Drayzzer/GDD-Dead-By-Daylight-Jorxis/wiki/Controller-tueur)
 
 1. [Character tueur](https://github.com/Drayzzer/GDD-Dead-By-Daylight-Jorxis/wiki/Character-tueur)
-
-1. [Camera survivant](https://github.com/Drayzzer/GDD-Dead-By-Daylight-Jorxis/wiki/Camera-survivant)
-
-1. [Controller survivant](https://github.com/Drayzzer/GDD-Dead-By-Daylight-Jorxis/wiki/Controller-survivant)
 
 1. [Character survivant](https://github.com/Drayzzer/GDD-Dead-By-Daylight-Jorxis/wiki/Character-survivant)
 
