@@ -1,6 +1,6 @@
 # Les tueurs
 
-Les tueurs sont (actuellement) au nombre de **44** dans le jeu. Chaque tueur possède son **propre pouvoir**, une vitesse de déplacement, une taille, un **rayon de terreur** qui avertis les survivants de sa présence, et un set de **3** compétences personelles. 
+Les tueurs sont (actuellement) au nombre de **44** dans le jeu. Chaque tueur possède son **propre pouvoir**, une vitesse de déplacement, une taille, un **rayon de terreur** qui avertis les survivants de sa présence, et un set de **3** compétences personnelles. 
 Les tueurs sont aussi tous en caméra à la première personne, à l'exception du Brave Gars.
 
 ***
