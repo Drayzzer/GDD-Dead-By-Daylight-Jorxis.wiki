@@ -33,26 +33,26 @@ Quand un joueur est accroché il a 2 phase :
 
 - Si personne vient décroché le joueur alors il mourra et si on vient le sauver alors il pourra continuer la partie jusqu'à qu'il se fasse accroché une troisième fois.
 
-si un tueur met a terre un survivant mais qu'il ne le porte pas alors le joueur aura une jauge qui descendra et les survivants pourront venir le sauver. Si personne vient relever le survivant a terre jusqu'à que la barre se vide totalement, alors il meurt et le tueur ne gagnera pas de point a la fin de la partie.
+Si un tueur met a terre un survivant mais qu'il ne le porte pas alors le joueur aura une jauge qui descendra et les survivants pourront venir le sauver. Si personne vient relever le survivant a terre jusqu'à que la barre se vide totalement, alors il meurt et le tueur ne gagnera pas de point a la fin de la partie.
 
 ## Rayon de terreur 
 
-le rayon de terreur est une zone invisible autour du tueur qui prévient le survivant de sa proximité grâce une musique qui se lance et s'accentue s'il se rapproche. En moyenne le rayon est de 32 mètres ( peuvent varier selon le tueur). Il est aussi représenter par un battement de cœur visuelle au milieu de l'écran qui grossis en fonction de la distance et sonore qui devient plus forte.
+Le rayon de terreur est une zone invisible autour du tueur qui prévient le survivant de sa proximité grâce une musique qui se lance et s'accentue s'il se rapproche. En moyenne le rayon est de 32 mètres ( peuvent varier selon le tueur). Il est aussi représenter par un battement de cœur visuelle au milieu de l'écran qui grossis en fonction de la distance et sonore qui devient plus forte.
 
 <img width="300" height="350" alt="image" src="https://github.com/user-attachments/assets/3c2b5a47-a53e-4fa1-b024-7b77d54a1414" />
 
-le rayon de terreur peut être sous forme de berceuse qui n'affiche pas de portées que ce soit sonore ou visuelle.
+Le rayon de terreur peut être sous forme de berceuse qui n'affiche pas de portées que ce soit sonore ou visuelle.
 
 <img width="300" height="500" alt="image" src="https://github.com/user-attachments/assets/4641b2d4-5c39-4b35-ac96-aad62970eb2a" />
 
-la musique du rayon de terreur se divise en 4 phases les 3 premières représente la distance entre le tueur et le survivant et la 4ème phase s'enclenche des qu'il y a une poursuite. 
+La musique du rayon de terreur se divise en 4 phases les 3 premières représente la distance entre le tueur et le survivant et la 4ème phase s'enclenche des qu'il y a une poursuite. 
 
 # Survivants
 
 En tant que survivant, les joueurs doivent réparer 5 générateurs quand c'est fait 2 portes de sortie sont alimenté et peuvent s'ouvrir.
 Les joueurs doivent coopérer en (réparant les générateurs a plusieurs, soignant ses alliés, décrochant ses alliés du crochet).
 
-les joueurs peuvent savoir quand le tueur est proche grâce a la rayon de terreur représenter par un cœur au centre de l'écran, la berceuse ou la lumière rouge du tueur qui se situe devant le tueur ce qui sert d'indicateur de la où il regarde.
+Les joueurs peuvent savoir quand le tueur est proche grâce a la rayon de terreur représenter par un cœur au centre de l'écran, la berceuse ou la lumière rouge du tueur qui se situe devant le tueur ce qui sert d'indicateur de la où il regarde.
 
 Un joueur a 3 états de santé; 
 
@@ -62,36 +62,35 @@ Un joueur a 3 états de santé;
 
 <img width="500" height="300" alt="image" src="https://github.com/user-attachments/assets/fcd6c128-526f-4a6c-89f6-0a4b043d4e6b" />
 
-peut bénéficier d'états spéciaux. 
-
+Peut bénéficier d'effet de statuts. 
 
 ## Skillchecks
 
 C'est une roulette qui apparaît a l'écran de manière aléatoire pendant que les survivants effectue une action de survie (réparer, soigner) mais il n'y en a pas pour ouvrir les portes de sortie ou trappe. Les survivants doivent appuyer sur un bouton au bon moment sous risque de rater l'action 
 
-le skillchecks s'annonce un peu avant avec un bruit sonore très distinct qui permet au joueur de savoir et pouvoir se préparer a appuyer sur le bouton 
+Le skillchecks s'annonce un peu avant avec un bruit sonore très distinct qui permet au joueur de savoir et pouvoir se préparer a appuyer sur le bouton.
 
-le skillchecks se compose de 3 zones : 
+Le skillchecks se compose de 3 zones : 
 
 - La zone noir qui signifie l'échec du skillcheks ce qui retire de la progression et indique la position au tueur
 - La zone transparente qui signifie le bon timing et rien ne se passe hormis un feedback sonore pour dire au joueur qui a fait juste.
-- la petite zone blanche qui signifie un timing excellent et le survivant gagne 1% de progression sur l'action en cours
+- La petite zone blanche qui signifie un timing excellent et le survivant gagne 1% de progression sur l'action en cours
 
 <img width="400" height="300" alt="image" src="https://github.com/user-attachments/assets/bb42fea1-e460-4761-98cc-bef6efe58023" />
 
-peut etre alterer ou améliorer en fonction des compétences.
+Peut être altérer ou améliorer en fonction des compétences.
 
 
 ## Soigner des alliés
 
-soigner des alliés peut se faire plus ou moins rapidement en fonction du nombre de joueurs soignant la personne mais contrairement au générateur il ne peut pas avoir plus de 2 personnes qui soignent la même personne ;
+Soigner des alliés peut se faire plus ou moins rapidement en fonction du nombre de joueurs soignant la personne mais contrairement au générateur il ne peut pas avoir plus de 2 personnes qui soignent la même personne ;
 
 1 joueur : 16 secondes 
 2 joueurs : 8 secondes 
 
 <img width="500" height="300" alt="image" src="https://github.com/user-attachments/assets/1321a387-5de9-43ee-834f-ac8affb3f0e2" />
 
-peut être améliorer via des compétences ou objets.
+Peut être améliorer via des compétences ou objets.
 
 ## Générateur 
 
@@ -116,7 +115,7 @@ Quand le joueur subit aucun bonus/malus alors la barre est bleue.
 
 <img width="500" height="300" alt="image" src="https://github.com/user-attachments/assets/96ff9fc0-0a24-4a3b-8bb4-1393942d0128" />
 
-peut être améliorer via des compétences ou objets.
+Peut être améliorer via des compétences ou objets.
 
 ## Porte de sortie 
 
@@ -124,9 +123,9 @@ La porte de sortie met 20 secondes a s'ouvrir.
 
 <img width="500" height="300" alt="image" src="https://github.com/user-attachments/assets/9cb01b70-cae6-41c3-8251-1efb26a9bc64" />
 
-dès que la porte est ouvertes un minuteur de 3 min se lance, les survivants doivent s'échapper avant la fin du compte a rebours.
+Dès que la porte est ouvertes un minuteur de 3 min se lance, les survivants doivent s'échapper avant la fin du compte a rebours.
 
-le minuteur ralentis si un survivant entre en état critique ou est accroché à un crochet 
+Le minuteur ralentis si un survivant entre en état critique ou est accroché à un crochet 
 
 Peut être améliorer via des compétences.
 
@@ -134,10 +133,10 @@ Peut être améliorer via des compétences.
 
 La trappe se découvre a partir du moment où il reste 1 survivant.
 
-La trappe spawn quelque part sur la map de manière aléatoire et émet un bruit sourd ou il faut pencher l'oreille pour l'entendre et un vfx de fumée noir se degage du trou de manière discrète.
+La trappe spawn quelque part sur la map de manière aléatoire et émet un bruit sourd ou il faut pencher l'oreille pour l'entendre et un vfx de fumée noir se dégage du trou de manière discrète.
 
 Quand elle s'ouvre c'est au plus rapide pour la trouver car si c'est le tueur il pourra fermer la trappe ce qui forcera le survivant a ouvrir les portes de sorties ( même si tout les générateurs n'ont pas était finis ).
-Cependant si le survivant possède l'objet clés alors il pourra ré-ouvrir la trappe et s'enfuir donc gagner la partie.
+Cependant si le survivant possède l'objet clés alors il pourra réouvrir la trappe et s'enfuir donc gagner la partie.
 
 A l'inverse si c'est le survivant qui trouve la trappe en premier alors la partie se finis.
 
@@ -147,7 +146,7 @@ Si les deux trouvent la trappe en premier. Ca sera le premier qui interagis avec
 
 ## Aura 
 
-certains effets débloquent le potentiel de repérage d'aura. les auras sont visible au travers des obstacles et sur de longues distance. La capacité à  voir les auras est très pratique pour localiser, les ennemis et les objets.
+Certains effets débloquent le potentiel de repérage d'aura. Les auras sont visible au travers des obstacles et sur de longues distance. La capacité à  voir les auras est très pratique pour localiser, les ennemis et les objets.
 
 <img width="500" height="300" alt="image" src="https://github.com/user-attachments/assets/d043718e-cee9-456d-b6fe-20f7460f22c5" />
 
@@ -186,9 +185,6 @@ le tueur met 2.3 secondes a casser la palette.
 
 <img width="500" height="300" alt="image" src="https://github.com/user-attachments/assets/038ce6f9-b75d-41f7-96f5-861e09173324" />
 
-
- ***
-
 ### Fenêtres
 
 - Le joueur peut traverser une fenêtre de 3 manières différentes;
@@ -202,9 +198,9 @@ le tueur met 2.3 secondes a casser la palette.
 
 <img width="500" height="300" alt="image" src="https://github.com/user-attachments/assets/2054b066-72b9-43c4-932b-9357f108f187" />
 
-le tueur aussi peut traverser une fenêtre, il mettra 1.7 secondes.
+Le tueur aussi peut traverser une fenêtre, il mettra 1.7 secondes.
 
-si le survivant franchis 3 fois de suite la fenêtre, elle sera bloqué pendant 30 secondes.
+Si le survivant franchis 3 fois de suite la fenêtre, elle sera bloqué pendant 30 secondes.
 
 ### Mur Destructibles
 
@@ -212,11 +208,11 @@ Le mur destructible ne peut être détruit que par le tueur et met 2.3 secondes 
 
 <img width="500" height="300" alt="image" src="https://github.com/user-attachments/assets/1401ba18-9c87-4926-9f6c-e67e66ed116f" />
 
-## éléments interactif 
+## Eléments interactif 
 
 Dans la map il y a des casiers et des coffres ou les survivants peuvent interagir avec et le tueur peut interagir seulement avec les casiers.
 
-### coffres 
+### Coffres 
 
 Les coffres sont générés aléatoirement sur la map au nombres maximum de 3 par défaut, les survivants peuvent interagir/ouvrir le coffre et trouver des objets de manière aléatoire avec une rareté différentes.
 
@@ -224,23 +220,23 @@ Les coffres sont générés aléatoirement sur la map au nombres maximum de 3 pa
 
 un coffre met 10 secondes a s'ouvrir.
 
-### totems 
+### Totems 
 
 Dans la map il y a des totems qui sont générés aléatoirement sur la map qui sont passif et les survivants peuvent le détruire ce qui permet de juste gagne des points de sang.
 
-### totems ensorcelé 
+### Totems ensorcelé 
 
 Certaines compétences du tueur sont retranscris a travers les totems ensorcelé et peuvent s'activer soit depuis le début de partie soit suite à une action nécessaire a l'invocation du totem ensorcelé et le joueur peut le casser ce qui rapport plus de point et annule la compétence du tueur.
 
-### totems de bénédictions 
+### Totems de bénédictions 
 
 Il y a certaines compétences des survivants qui peuvent s'activer en bénissant un totem (en interagissant avec) ce qui active la compétence en question 
 
 <img width="500" height="250" alt="image" src="https://github.com/user-attachments/assets/6e6ea5b4-a972-4472-b6d2-c815231d4126" />
 
-il faut 14 secondes pour purifier/casser ou bénir un totem 
+Il faut 14 secondes pour purifier/casser ou bénir un totem 
 
-### casiers 
+### Casiers 
 
 Les survivants peuvent interagir/entrer dedans avec le casier afin de se cacher et être indétectable auprès du tueur.
 Cependant si les survivants entre dans le casier en courant ça créera du bruit.
@@ -249,7 +245,6 @@ Le tueur peut interagir/ouvrir le casier et s'il y a un survivant dedans le tueu
 Cependant s'il y a personne dedans alors il se passe rien le tueur referme le casier 
 
 <img width="500" height="300" alt="image" src="https://github.com/user-attachments/assets/002063ea-f583-4fa5-a81f-2e973fdfd3ad" />
-
 
 ## Bruits 
 
@@ -263,7 +258,7 @@ Les joueurs ne vois pas mais peuvent quand même le comprendre via un feedback s
 
 - Un joueur qui franchit un obstacle rapidement.
 
-- un joueur entre en courant dans le casier.
+- Un joueur entre en courant dans le casier.
 
 <img width="500" height="300" alt="image" src="https://github.com/user-attachments/assets/29403576-7021-4d29-9b40-0733e45e7c16" />
 
