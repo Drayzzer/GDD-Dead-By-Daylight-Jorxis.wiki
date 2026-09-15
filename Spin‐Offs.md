@@ -1,1 +1,1 @@
-spin off
+Dead by Daylight est devenu une franchise
