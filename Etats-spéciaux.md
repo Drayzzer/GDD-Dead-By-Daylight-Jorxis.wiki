@@ -46,7 +46,7 @@ Améliore ou modifie la capacité à lire les auras.
  
 Il existe 15 statues malus
 
-## épuisement
+## Epuisement
 
 Empêche le survivant d'utiliser des compétences de sprint
 
@@ -58,7 +58,7 @@ Permet au tueur de mettre a terre en un seul coup classique, même si le surviva
 
 <img width="80" height="90" alt="image" src="https://github.com/user-attachments/assets/579a5472-5610-4fc8-98e6-1e3d3a1aee0f" />
 
-## brisé
+## Brisé
 
 Empêche le survivant d'être soigné au-delà de l'état blessé.
 
