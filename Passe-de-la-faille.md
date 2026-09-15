@@ -1,4 +1,4 @@
-Le passe de faille est un système de **récompense** saisonnier d'une durée de **70** jours. 
+Le **passe de faill**e est un système de **récompense** saisonnier d'une durée de **70** jours. 
 
 <img width="500" height="300" alt="DBD_TACOS_RIFT_Keyart_1920x1080_VF_800a40e4c4" src="https://github.com/user-attachments/assets/31cd2cf9-5aaf-40a8-9b02-c892404f68bd" />
 
