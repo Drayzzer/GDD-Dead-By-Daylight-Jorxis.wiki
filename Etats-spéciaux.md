@@ -1,22 +1,22 @@
-le jeu comptabilise 22 statues spéciaux 
+Le jeu comptabilise **22 statues spéciaux**. 
 
-# il existe 7 statues bonus
+Il existe 7 statues bonus
 
 ## célérité
 
-augmente la vitesse de déplacement.
+Augmente la vitesse de déplacement.
 
 <img width="100" height="110" alt="image" src="https://github.com/user-attachments/assets/b60b6e45-4f4a-4d0b-ae25-87125a0cedb0" />
 
 ## Endurance
 
-permet de résister à un coup mortel qui mettrait normalement a terre
+Permet de résister à un coup mortel qui mettrait normalement a terre.
 
 <img width="100" height="100" alt="image" src="https://github.com/user-attachments/assets/7ff9df83-a57b-456f-afb0-bbefb5bb9c36" />
 
 ## Indétectable 
 
-pour le tueur -> masque le rayon de terreur, sa lueur rouge et son aura. 
+Pour le tueur -> masque le rayon de terreur, sa lueur rouge et son aura. 
 
 <img width="90" height="100" alt="image" src="https://github.com/user-attachments/assets/bf86f5a5-3c92-41f4-abbb-3e45a240353a" />
 
