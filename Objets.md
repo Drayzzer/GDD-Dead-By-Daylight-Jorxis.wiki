@@ -5,27 +5,27 @@ Chaque items possède un nombre de charge limité qui diminue a raison d'une cha
 ## Rareté
 
 Les items ont un système de rareté ;
-- brun : commun, les objets de base.
-- vert : insolite, ce sont les objet de base, légèrement meilleur que les communs.
-- bleu : rares, elles apportent un bonus notable.
-- violet : très rare, des objets haut de gamme qui possède une grande durabilité et des effets puissant.
-- rouge : viscéral,  c'est la rareté maximale qui est doté d'une puissance et peuvent a eux seule drastiquement changer la donne.
+- Brun : commun, les objets de base.
+- Vert : insolite, ce sont les objet de base, légèrement meilleur que les communs.
+- Bleu : rares, elles apportent un bonus notable.
+- Violet : très rare, des objets haut de gamme qui possède une grande durabilité et des effets puissant.
+- Rouge : viscéral,  c'est la rareté maximale qui est doté d'une puissance et peuvent a eux seule drastiquement changer la donne.
 
 ## Listing d'objets
 
-plus la rareté est meilleur plus les caractéristique sont meilleurs 
+Plus la rareté est meilleur plus les caractéristique sont meilleurs 
 
-### boite a outils 
+### Boite a outils 
 
 - Augmente la vitesse de réparation
 - Réduit la taille des skillcheks
-- permet l'action saboter
+- Permet l'action saboter
 
 <img width="400" height="300" alt="image" src="https://github.com/user-attachments/assets/19fcca45-6f80-4631-b265-bbf1f8437a19" />
 
-### lampe torche 
+### Lampe torche 
 
-Permet d'aveugler le tueur en le visant le visage. quand le tueur porte un survivant si le survivant arrive a aveugler le tueur alors il lachera le survivant porté et pourra s'enfuir.
+Permet d'aveugler le tueur en le visant le visage. Quand le tueur porte un survivant si le survivant arrive a aveugler le tueur alors il lâchera le survivant porté et pourra s'enfuir.
 
 <img width="500" height="300" alt="image" src="https://github.com/user-attachments/assets/eaf70bb4-670d-494c-8e8f-85ecb86af7f3" />
 
@@ -39,35 +39,34 @@ Pov du tueur
 
 Se débloque seulement a partir de la rareté insolite.
 
-### ampoule de brouillard
+### Ampoule de brouillard
 
-libère du brouillard, à l'intérieur du brouillard les survivants ne font aucun gémissement de douleur et ne laisse aucune traces de sang et les auras sont annulés.
+Libère du brouillard, à l'intérieur du brouillard les survivants ne font aucun gémissement de douleur et ne laisse aucune traces de sang et les auras sont annulés.
 
-l'ampoule contient 4 charges et se recharge en 70 secondes.
+L'ampoule contient 4 charges et se recharge en 70 secondes.
 
 <img width="400" height="300" alt="image" src="https://github.com/user-attachments/assets/558fb9a3-d353-490e-b55b-983bbf73a12f" />
 
-### carte 
+### Carte 
 
 Permet de voir les auras des palettes et fenêtres autour du joueur en utilisant la touche utiliser l'objet.
 en appuyant sur le bouton d'interaction secondaire la carte génère un faisceau lumineux que seule les survivants peuvent voir et révèle les gé
 
-permet de savoir les emplacements des générateurs
+Permet de savoir les emplacements des générateurs
 
 <img width="500" height="300" alt="image" src="https://github.com/user-attachments/assets/2fc3f9cd-c66c-44f3-9dd0-70ee93f74ec9" />
 
-### clé
+### Clé
 
-la clé permet de savoir la position des joueurs et si la trappe est fermé elle peut être utilisé pour ouvrir la trappe sauf la clé commun qui ne peut pas 
+La clé permet de savoir la position des joueurs et si la trappe est fermé elle peut être utilisé pour ouvrir la trappe sauf la clé commun qui ne peut pas 
 
 <img width="500" height="300" alt="image" src="https://github.com/user-attachments/assets/04bca374-9daa-499a-8cab-89be93605f52" />
 <img width="500" height="400" alt="image" src="https://github.com/user-attachments/assets/a827e48a-7362-412c-a76e-1b9356479460" />
 
-### kit de soins
+### Kit de soins
 
-- augmente la vitesse a laquelle on soigne ses alliées
-- permet de débloquer l'action soin personnel
-- diminue la vitesse et l'efficacité lorsque le survivant se soigne tout seul 
+- Augmente la vitesse a laquelle on soigne ses alliées
+- Permet de débloquer l'action soin personnel
+- Diminue la vitesse et l'efficacité lorsque le survivant se soigne tout seul 
 
 <img width="500" height="300" alt="image" src="https://github.com/user-attachments/assets/69692b81-fafd-4d07-9d3a-b5621481bb80" />
-
