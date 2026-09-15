@@ -6,7 +6,7 @@
 
 1. [Système](https://github.com/Drayzzer/GDD-Dead-By-Daylight-Jorxis/wiki/Syst%C3%A8me)
 
-1. [3C](https://github.com/Drayzzer/GDD-Dead-By-Daylight-Jorxis/wiki/3C)
+1. # [3C](https://github.com/Drayzzer/GDD-Dead-By-Daylight-Jorxis/wiki/3C)
    1. [Caméra](https://github.com/Drayzzer/GDD-Dead-By-Daylight-Jorxis/wiki/3C#cam%C3%A9ra)
    1. [Character](https://github.com/Drayzzer/GDD-Dead-By-Daylight-Jorxis/wiki/3C#character)
    1. [Controller](https://github.com/Drayzzer/GDD-Dead-By-Daylight-Jorxis/wiki/3C#controller)
