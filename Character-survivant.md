@@ -11,7 +11,7 @@ A la différence des tueurs, les survivants partagent tous les mêmes **statisti
 - Une vitesse de déplacement de **4**m/s
 - Une vitesse de réparation de générateurs de **1** charge/s 
 - Une vitesse de soin de **6.25** charges/s
-- Une vitesse d'ouverture des portes de sorties de *5** charges/s
+- Une vitesse d'ouverture des portes de sorties de **5** charges/s
 - Une vitesse d'ouverture des coffres de **10** charges/s
 
 Etant donné leurs statistiques communes, en jeu, les différents survivants changent seulement l'aspect **cosmétique** du jeu.
