@@ -1,4 +1,4 @@
-La Franchise Dead by Daylight possède plusieurs spin-offs sur le marché. 
+La Franchise **Dead by Daylight** possède plusieurs **spin-offs** sur le marché. 
 
 Le premier d'entre eux est paru le 3 **Aout 2022**. Il s'agit de ***Hooked on You : A Dead by Daylight Dating Sim***.\
 Il s'agit d'un simulateur de rencontres qui met en scène des tueurs iconiques de la franchise dans un format de **Visual Novel**.
