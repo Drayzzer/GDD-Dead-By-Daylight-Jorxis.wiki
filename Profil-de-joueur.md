@@ -16,6 +16,9 @@ Le **niveau de joueur** et la **dévotion** sont des systèmes représentant la 
 
 Le joueur **accumule** de l'**expérience** de **compte** en **fin de partie**, qu'il joue en tueur ou en survivant. Cette expérience sert à faire **progresser** son **niveau de joueur**. Lorsqu'un joueur **augmente** son **niveau de compte** de 1, il est **récompensé** avec des **éclats iridescents**.
 
+<img width="575" height="550" alt="image" src="https://github.com/user-attachments/assets/d512d001-fecd-4063-95cb-4dcd6d47c567" />
+
+
 Lorsque le **niveau de joueur** atteint **100**, il repasse à 0 et le rang de **dévotion augmente** de 1.
 
 ***
