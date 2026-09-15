@@ -38,7 +38,7 @@
 
 1. [Parties personalisées](https://github.com/Drayzzer/GDD-Dead-By-Daylight-Jorxis/wiki/Parties-personnalis%C3%A9es)
 
-1. [Modes spéciaux](https://github.com/Drayzzer/GDD-Dead-By-Daylight-Jorxis/wiki/Modes-sp%C3%A9ciaux)
+1. [Modes de jeux](https://github.com/Drayzzer/GDD-Dead-By-Daylight-Jorxis/wiki/Modes-de-jeux)
 
 1. [Temple des secrets](https://github.com/Drayzzer/GDD-Dead-By-Daylight-Jorxis/wiki/Temple-des-secrets)
 
