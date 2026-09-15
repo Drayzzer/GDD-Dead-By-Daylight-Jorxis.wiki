@@ -14,7 +14,13 @@
    1. [Character Survivant](https://github.com/Drayzzer/GDD-Dead-By-Daylight-Jorxis/wiki/Character-survivant)
    1. [Controller](https://github.com/Drayzzer/GDD-Dead-By-Daylight-Jorxis/wiki/3C#controller)
 
+1. [**Etats spéciaux**](https://github.com/Drayzzer/GDD-Dead-By-Daylight-Jorxis/wiki/Etats-sp%C3%A9ciaux)
+
+1. [**Modes de jeux**](https://github.com/Drayzzer/GDD-Dead-By-Daylight-Jorxis/wiki/Modes-de-jeux)
+
 1. [**U.I.**](https://github.com/Drayzzer/GDD-Dead-By-Daylight-Jorxis/wiki/U.I.)
+
+1. [**Chat**](https://github.com/Drayzzer/GDD-Dead-By-Daylight-Jorxis/wiki/Chat)
 
 1. # [**Ressources**](https://github.com/Drayzzer/GDD-Dead-By-Daylight-Jorxis/wiki/Ressources)
 
@@ -26,20 +32,14 @@
 
 1. [**Objets**](https://github.com/Drayzzer/GDD-Dead-By-Daylight-Jorxis/wiki/Objets)
 
-1. [**Etats spéciaux**](https://github.com/Drayzzer/GDD-Dead-By-Daylight-Jorxis/wiki/Etats-sp%C3%A9ciaux)
-
-1. [**Level design**](https://github.com/Drayzzer/GDD-Dead-By-Daylight-Jorxis/wiki/Level-design)
-
-1. [**Modes de jeux**](https://github.com/Drayzzer/GDD-Dead-By-Daylight-Jorxis/wiki/Modes-de-jeux)
-
 1. [**Temple des secrets**](https://github.com/Drayzzer/GDD-Dead-By-Daylight-Jorxis/wiki/Temple-des-secrets)
 
-1. [**Magasin**](https://github.com/Drayzzer/GDD-Dead-By-Daylight-Jorxis/wiki/Magasin)
+1. # [**Level design**](https://github.com/Drayzzer/GDD-Dead-By-Daylight-Jorxis/wiki/Level-design)
+
+1. # [**Magasin**](https://github.com/Drayzzer/GDD-Dead-By-Daylight-Jorxis/wiki/Magasin)
 
 1. [**Passe de la faille**](https://github.com/Drayzzer/GDD-Dead-By-Daylight-Jorxis/wiki/Passe-de-la-faille)
 
 1. [**Quêtes**](https://github.com/Drayzzer/GDD-Dead-By-Daylight-Jorxis/wiki/Qu%C3%AAtes)
 
-1. [**Chat**](https://github.com/Drayzzer/GDD-Dead-By-Daylight-Jorxis/wiki/Chat)
-
-1. [**Spin-Offs**](https://github.com/Drayzzer/GDD-Dead-By-Daylight-Jorxis/wiki/Spin%E2%80%90Offs)
+1. ## [**Spin-Offs**](https://github.com/Drayzzer/GDD-Dead-By-Daylight-Jorxis/wiki/Spin%E2%80%90Offs)
