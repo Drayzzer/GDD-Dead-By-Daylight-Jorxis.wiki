@@ -84,7 +84,7 @@ Peut être altéré ou amélioré en fonction des compétences.
 
 **Soigner des alliés** peut se faire plus ou moins rapidement en fonction du nombre de joueurs soignant la personne, mais contrairement au générateur il ne peut pas y avoir plus de **2** personnes qui soignent la même personne ;
 
-1 joueur : **16** secondes 
+1 joueur : **16** secondes  
 2 joueurs : **8** secondes 
 
 <img width="500" height="300" alt="image" src="https://github.com/user-attachments/assets/1321a387-5de9-43ee-834f-ac8affb3f0e2" /><br>
