@@ -18,7 +18,7 @@ Pour jouer seulement avec ses amis ou contre des bots
 
 ## 2vs8 
 
-très populaire et apprécié par la communité ou il y a 2 tueurs et 8 survivants, le concept du jeu est très différent notamment avec la disparition des crochets, l'absence de tri-gen. il y a 8 générateurs a faire sur les 13 disponibles.
+très populaire et apprécié par la communauté ou il y a 2 tueurs et 8 survivants, le concept du jeu est très différent notamment avec la disparition des crochets, l'absence de tri-gen. il y a 8 générateurs a faire sur les 13 disponibles.
 
 <img width="500" height="300" alt="image" src="https://github.com/user-attachments/assets/930bbf5d-ddec-4274-bd28-55c144b3c289" />
 
