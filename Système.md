@@ -10,7 +10,6 @@ Pour ralentir la progression des joueurs, le tueur peut casser des générateurs
 
 <img width="500" height="300" alt="image" src="https://github.com/user-attachments/assets/761b8ac1-196f-4fe3-9602-38a49e174c45" />
 
-
 ## crochet  
 
 Quand un tueur met a terre un survivant il dois le transporter jusqu'à un crochet.
@@ -80,8 +79,19 @@ le skillchecks se compose de 3 zones :
 
 <img width="400" height="300" alt="image" src="https://github.com/user-attachments/assets/bb42fea1-e460-4761-98cc-bef6efe58023" />
 
-
 peut etre alterer ou améliorer en fonction des compétences.
+
+
+## Soigner des alliés
+
+soigner des alliés peut se faire plus ou moins rapidement en fonction du nombre de joueurs soignant la personne mais contrairement au générateur il ne peut pas avoir plus de 2 personnes qui soignent la même personne ;
+
+1 joueur : 16 secondes 
+2 joueurs : 8 secondes 
+
+<img width="500" height="300" alt="image" src="https://github.com/user-attachments/assets/1321a387-5de9-43ee-834f-ac8affb3f0e2" />
+
+peut être améliorer via des compétences ou objets.
 
 ## Générateur 
 
@@ -100,24 +110,11 @@ Quand le joueur subit un bonus la barre de progression devient jaune.
 
 <img width="500" height="300" alt="image" src="https://github.com/user-attachments/assets/d2627d7e-4d20-4a78-a7e3-d7fe3a06993b" />
 
-
 Quand le joueur subit aucun bonus/malus alors la barre est bleue.
 
 <img width="500" height="300" alt="image" src="https://github.com/user-attachments/assets/a868d4b0-1057-48b2-8291-2022c169dd13" />
 
-
 <img width="500" height="300" alt="image" src="https://github.com/user-attachments/assets/96ff9fc0-0a24-4a3b-8bb4-1393942d0128" />
-
-peut être améliorer via des compétences ou objets.
-
-## Soigner des alliés
-
-soigner des alliés peut se faire plus ou moins rapidement en fonction du nombre de joueurs soignant la personne mais contrairement au générateur il ne peut pas avoir plus de 2 personnes qui soignent la même personne ;
-
-1 joueur : 16 secondes 
-2 joueurs : 8 secondes 
-
-<img width="500" height="300" alt="image" src="https://github.com/user-attachments/assets/1321a387-5de9-43ee-834f-ac8affb3f0e2" />
 
 peut être améliorer via des compétences ou objets.
 
@@ -126,6 +123,10 @@ peut être améliorer via des compétences ou objets.
 La porte de sortie met 20 secondes a s'ouvrir.
 
 <img width="500" height="300" alt="image" src="https://github.com/user-attachments/assets/9cb01b70-cae6-41c3-8251-1efb26a9bc64" />
+
+dès que la porte est ouvertes un minuteur de 3 min se lance, les survivants doivent s'échapper avant la fin du compte a rebours.
+
+le minuteur ralentis si un survivant entre en état critique ou est accroché à un crochet 
 
 Peut être améliorer via des compétences.
 
@@ -142,8 +143,26 @@ A l'inverse si c'est le survivant qui trouve la trappe en premier alors la parti
 
 <img width="500" height="300" alt="image" src="https://github.com/user-attachments/assets/f150bc0e-8711-4538-a167-ea7a15e0751b" />
 
-
 Si les deux trouvent la trappe en premier. Ca sera le premier qui interagis avec elle pour avoir la priorité.
+
+## Aura 
+
+certains effets débloquent le potentiel de repérage d'aura. les auras sont visible au travers des obstacles et sur de longues distance. La capacité à  voir les auras est très pratique pour localiser, les ennemis et les objets.
+
+<img width="500" height="300" alt="image" src="https://github.com/user-attachments/assets/d043718e-cee9-456d-b6fe-20f7460f22c5" />
+
+## Obsession 
+
+La mécanique d'Obsession désigne un Survivant aléatoire qui devient l'Obsession du Tueur.
+L'Obsession est marquée par les pattes d'araignée de l'entité autour de l'icône de l'Obsession sur l'Interface, et elle est annoncée par un indice sonore global joué au début de la partie.
+Les pattes similaires à celles d'araignées gigoteront de chaque côté lorsque l'Obsession est la proie d'une Poursuite, véhiculant des informations importantes aux autres Survivants.
+
+Au début de chaque partie, un Survivant est choisit aléatoirement pour qu'il devienne l'Obsession initiale.
+
+Chaque Survivant possède des chances égales d'être choisi en tant qu'Obsession (25 % dans une partie classique avec quatre Survivants).
+Cette chance de base peut être modifiée en utilisant des Éléments Déblocables
+
+si aucune Compétence permettant d'altérer l'Obsession du Tueur ne soit utilisée, l'Obsession initiale restera généralement l'Obsession durant l'entièreté de la partie.
 
 ## Obstacles 
 
