@@ -10,7 +10,7 @@ Pour ralentir la progression des joueurs, le tueur peut casser des générateurs
 
 <img width="500" height="300" alt="image" src="https://github.com/user-attachments/assets/761b8ac1-196f-4fe3-9602-38a49e174c45" />
 
-## crochet  
+## Crochet  
 
 Quand un tueur met a terre un survivant il dois le transporter jusqu'à un crochet.
 
@@ -39,7 +39,7 @@ si un tueur met a terre un survivant mais qu'il ne le porte pas alors le joueur 
 
 le rayon de terreur est une zone invisible autour du tueur qui prévient le survivant de sa proximité grâce une musique qui se lance et s'accentue s'il se rapproche. En moyenne le rayon est de 32 mètres ( peuvent varier selon le tueur). Il est aussi représenter par un battement de cœur visuelle au milieu de l'écran qui grossis en fonction de la distance et sonore qui devient plus forte.
 
-<img width="300" height="400" alt="image" src="https://github.com/user-attachments/assets/3c2b5a47-a53e-4fa1-b024-7b77d54a1414" />
+<img width="300" height="350" alt="image" src="https://github.com/user-attachments/assets/3c2b5a47-a53e-4fa1-b024-7b77d54a1414" />
 
 le rayon de terreur peut être sous forme de berceuse qui n'affiche pas de portées que ce soit sonore ou visuelle.
 
