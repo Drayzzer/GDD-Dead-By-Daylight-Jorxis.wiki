@@ -1,6 +1,6 @@
 # Mode Principale
 
-il existe 2 modes permanents 
+il existe 3 modes permanents 
 
 ## le mode Standard
 
@@ -13,6 +13,20 @@ il existe 2 modes permanents
 Pour jouer seulement avec ses amis ou contre des bots
 
 <img width="500" height="150" alt="image" src="https://github.com/user-attachments/assets/ba5a0e55-7a5f-4c00-b01f-89e7b3d86f36" />
+
+## tutoriel
+
+permet aux nouveaux joueurs d'apprendre les bases du jeu dans de bonnes conditions.
+
+<img width="500" height="150" alt="image" src="https://github.com/user-attachments/assets/82c72515-8d72-46e6-8250-50284946d847" />
+
+on peut retrouver dedans les différents didacticiel 
+
+<img width="500" height="300" alt="image" src="https://github.com/user-attachments/assets/140eadba-0af8-4e77-95f5-0b3014295398" />
+
+et le manuel du jeu
+
+<img width="500" height="300" alt="image" src="https://github.com/user-attachments/assets/2f9c30fe-f44e-4abb-a73a-a238992d09a7" />
 
 # Modes alternatifs et événementiels
 
