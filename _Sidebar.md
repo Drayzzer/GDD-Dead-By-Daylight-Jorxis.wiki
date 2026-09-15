@@ -51,5 +51,3 @@
 1. [Chat](https://github.com/Drayzzer/GDD-Dead-By-Daylight-Jorxis/wiki/Chat)
 
 1. [Spin-Offs](https://github.com/Drayzzer/GDD-Dead-By-Daylight-Jorxis/wiki/Spin%E2%80%90Offs)
-
-1. [Jeu mobile](https://github.com/Drayzzer/GDD-Dead-By-Daylight-Jorxis/wiki/Mobile)
