@@ -1283,7 +1283,7 @@ Si plusieurs casiers sont proches les uns des autres, Le Dragage sortira **toujo
 
 *** 
 
-## The Mastermind
+## Le Mastermind
 
 <img width="400" height="500" alt="image" src="https://github.com/user-attachments/assets/2553134e-3c6c-4ff7-ae70-620f61926064" />
 
@@ -1296,38 +1296,38 @@ Taille : Moyen
 Pouvoir : 
 ### BOND VIRULENT
 
-Vous commencez avec 2 jetons de Bond.
+Vous commencez avec **2** jetons de Bond.
 
-Maintenir M2 charge le Bond virulent, puis appuyer sur M1 Fait bondir vers l'avant sur une distance allant jusqu'à 7 m.
-Après un Bond, The Mastermind dispose d'une fenêtre de 2 s pour appuyer sur M1 et enchaîner un Bond supplémentaire, parcourant jusqu'à 14 m.
+Maintenir M2 charge le **Bond virulent**, puis appuyer sur M1 Fait bondir vers l'avant sur une distance allant jusqu'à **7** m.
+Après un Bond, le Mastermind dispose d'une fenêtre de **2** s pour appuyer sur M1 et enchaîner un **Bond supplémentaire**, parcourant jusqu'à **14** m.
 
-Lors d'un Bond, entrer en collision avec un Survivant l'infecte et l'entraîne vers l'avant.
+Lors d'un Bond, entrer en collision avec un Survivant l'**infecte** et l'entraîne vers l'avant.
 
-Bondir vers une palette renversée ou une fenêtre les franchis.
+Bondir vers une palette renversée ou une fenêtre les **franchis**.
 
-Chaque Bond consomme 1 jeton. Les jetons de Bond mettent 5,5 s à se recharger ; ce délai est réduit de 0,5 s pour chaque Survivant infecté.
+Chaque Bond consomme **1** jeton. Les jetons de Bond mettent **5,5** s à se **recharger** ; ce délai est réduit de **0,5** s pour chaque Survivant **infecté**.
 
 ### PROJECTION ET ÉCRASEMENT
 
-Lors d'un bond, entrer en collision avec un Survivant l'infecte et l'entraîne vers l'avant.
+Lors d'un bond, entrer en collision avec un Survivant l'**infecte** et l'**entraîne vers l'avant**.
 
-Lorsque The Mastermind entraîne un Survivant, s'il heurte un obstacle, il y projette violemment le Survivant, lui infligeant des dégâts. Sinon, il projette le Survivant à 8 mètres devant lui ; si ce dernier heurte alors un obstacle, il subit des dégâts.
+Lorsque le Mastermind entraîne un Survivant, s'il heurte un **obstacle**, il y **projette** violemment le Survivant, lui infligeant des **dégâts**. Sinon, il projette le Survivant à **8** mètres **devant** lui ; si ce dernier heurte alors un **obstacle**, il subit des **dégâts**.
 
-Si le Survivant entre en collision avec un autre Survivant, ce dernier subit des dégâts ainsi que l'effet Blessure grave.
+Si le Survivant entre en **collision** avec un autre **Survivant**, ce dernier subit des **dégâts** ainsi que l'effet **Blessure grave**.
 
 ### SPRAY DE PREMIERS SOINS
 
-Les Survivants saisis par un Bond sont Infectés. L'Infection progresse passivement sur une durée de 100 secondes jusqu'à atteindre le stade d'Infection critique. En état d'Infection critique, les Survivants subissent un ralentissement de 4 %.
+Les Survivants saisis par un Bond sont **Infectés**. L'Infection progresse passivement sur une durée de **100** secondes jusqu'à atteindre le stade d'**Infection critique**. En état d'Infection critique, les Survivants subissent un **ralentissement** de **4** %.
 
-Les Survivants projetés par un Bond virulent alors qu'ils sont en état d'Infection critique passent instantanément à l'état « transporté ».
+Les Survivants projetés par un **Bond virulent** alors qu'ils sont en état d'**Infection critique** passent instantanément à l'état **transporté**.
 
-6 caisses de ravitaillement apparaissent sur la carte. Chaque caisse contient un spray de premiers soins utilisable à deux reprises.
+**6** caisses de ravitaillement apparaissent sur la carte. Chaque caisse contient un **spray** de premiers soins utilisable à **2** reprises.
 
-Les Survivants peuvent utiliser le spray de premiers soins pour soigner leur propre Infection ou celle d'un autre Survivant, ce qui révèle leur position via l'Instinct du tueur pendant 4 secondes.
+Les Survivants peuvent utiliser le **spray** de premiers soins pour **soigner** leur propre **Infection* ou celle d'un autre Survivant, ce qui révèle leur position via l'**Instinct du tueur** pendant **4** secondes.
 
 *** 
 
-## The Knight
+## Le Chevalier
 
 <img width="400" height="500" alt="image" src="https://github.com/user-attachments/assets/b220329d-175f-424f-9115-be7ea7966ff1" />
 
@@ -1340,58 +1340,58 @@ Taille : Moyen
 Pouvoir : 
 ### INVOQUER UN GARDE
 
-Appuyer sur M2 trace un itinéraire de patrouille que le Garde suivra.
+Appuyer sur M2 trace un itinéraire de **patrouille** que le Garde suivra.
 
-Tout en traçant l'itinéraire, appuyer sur M2 pour invoque le Gardien.
+Tout en traçant l'itinéraire, appuyer sur M2 pour **invoque** le Gardien.
 
-Tout en traçant l'itinéraire, appuyer sur M1 pour ordonner au Gardien de passer 5 secondes à détruire un mur destructible ou une palette, ou à endommager un générateur.
+Tout en traçant l'itinéraire, appuyer sur M1 pour ordonner au Gardien de passer **5** secondes à **détruire** un mur destructible ou une palette, ou à **endommager** un générateur.
 
-Lorsqu'il patrouille, le Gardien fait des allers-retours le long de l'itinéraire. S'il repère un Survivant à portée, il lance une Traque.
+Lorsqu'il patrouille, le Gardien fait des **allers-retours** le long de l'itinéraire. S'il repère un Survivant à portée, il lance une **Traque**.
 
 ### TYPES DE GARDES
 
-Appuyer sur Ctrl gauche permet de cycler parmi 3 Gardes différents.
+Appuyer sur Ctrl gauche permet de **cycler** parmi **3** Gardes différents.
 
 Chaque Garde à des statistiques uniques : 
-- Le Carnifex :
-  - Exécute les ordres de garde en 1,8 s.
-  - Durée de traque : 12 s.
-  - Temps de recharge : 20 s.
-- Le Geôlier :
-  - Patrouille plus rapidement.
-  - Repère les Survivants de plus loin.
-  - Délai standard plus long.
-  - Durée de traque : 24 s.
-  - Temps de recharge : 24 s.
--L'Assassin :
-  - Traque plus rapidement.
-  - Applique l'effet Blessure profonde.
-  - Durée de traque : 12 s.
-  - Temps de recharge : 30 s.
+- Le **Carnifex** :
+  - Exécute les ordres de garde en **1,8** s.
+  - Durée de **traque** : **12** s.
+  - Temps de **recharge** : **20** s.
+- Le **Geôlier** :
+  - **Patrouille** plus rapidement.
+  - **Repère** les Survivants de plus **loin**.
+  - Délai de l'**étendard** plus **long**.
+  - Durée de **traque** : **24** s.
+  - Temps de **recharge** : **24** s.
+-L'**Assassin** :
+  - **Traque** plus rapidement.
+  - Applique l'effet **Blessure profonde**.
+  - Durée de **traque** : **12** s.
+  - Temps de **recharge** : **30** s.
 
 ### TRAQUE DU GARDE
 
-Si un Garde en patrouille aperçoit un Survivant, il lance une Traque.
+Si un Garde en patrouille aperçoit un Survivant, il lance une **Traque**.
 
-Lorsqu'un Garde lance une Traque, il laisse derrière lui un Étendard et se déplace rapidement à travers les obstacles pour atteindre le Survivant.
+Lorsqu'un Garde lance une Traque, il laisse derrière lui un **Étendard** et se déplace rapidement à travers les obstacles pour atteindre le Survivant.
 
-Pendant la Traque, le Garde poursuit le Survivant en franchissant les Palettes et les Fenêtres. S'il atteint un Survivant au cours de la Traque, il lui inflige des dégâts et disparaît. Si le Survivant traqué tente de décrocher un allié, la Traque prend fin.
+Pendant la Traque, le Garde poursuit le Survivant en franchissant les **Palettes** et les **Fenêtres**. S'il atteint un Survivant au cours de la Traque, il lui inflige des **dégâts** et disparaît. Si le Survivant traqué tente de **décrocher** un allié, la Traque **prend fin**.
 
-Lorsque le Chevalier se trouve à moins de 8 mètres d'un Garde en train de traquer, la durée de la Traque de ce Garde est réduite au tiers.
+Lorsque le Chevalier se trouve à moins de **8** mètres d'un Garde en train de traquer, la durée de la Traque de ce Garde est **réduite** au **tiers**.
 
 ### ÉTENDARD
 
-Les Gardes déploient un Étendard au début d'une Traque. Il s'active 5 secondes après sa création.
+Les Gardes déploient un Étendard au début d'une Traque. Il s'active **5** secondes après sa création.
 
-Un Survivant traqué peut toucher l'Étendard actif du Garde pour mettre fin à la Traque, bénéficiant alors de 50 % de célérité et de l'effet Endurance pendant 3 secondes.
+Un Survivant traqué peut **toucher** l'Étendard actif du Garde pour mettre **fin** à la **Traque**, bénéficiant alors de **50** % de **Hâte** et de l'effet **Endurance** pendant **3** secondes.
 
-Lorsqu'il est traqué, le Survivant peut s'approcher de palettes renversées ou de fenêtres à proximité pour distraire le Garde, le forçant à inspecter d'abord la palette ou la fenêtre avant de reprendre la Traque.
+Lorsqu'il est traqué, le Survivant peut s'approcher de **palettes** renversées ou de **fenêtres** à proximité pour **distraire** le Garde, le forçant à **inspecter** d'abord la palette ou la fenêtre avant de **reprendre** la Traque.
 
-Les Gardes ne peuvent pas être étourdis ; ils traversent les palettes renversées sur eux.
+Les Gardes ne peuvent **pas** être **étourdis** ; ils **traversent** les palettes renversées sur eux.
 
 *** 
 
-## The Skull Merchant
+## La Marchande de Crânes
 
 <img width="400" height="500" alt="image" src="https://github.com/user-attachments/assets/6b46d78f-79c2-49d6-81df-cdc024d79f0f" />
 
@@ -1404,45 +1404,45 @@ Taille : Moyenne
 Pouvoir : 
 ### DRONES
 
-The Skull Merchant commence avec 6 drones.
+La Marchande de Crânes commence avec **6** drones.
 
-Appuyer sur M2 pour déploie un drone.
+Appuyer sur M2 **déploie** un drone.
 
-Les drones effectuent un balayage autour d'eux à l'aide d'un faisceau de détection. Les survivants détectés reçoivent un effet de Verrouillage et apparaissent brièvement sur le radar.
+Les drones effectuent un **balayage** autour d'eux à l'aide d'un **faisceau de détection**. Les survivants détectés reçoivent un effet de **Verrouillage** et apparaissent brièvement sur le **radar**.
 
-Si un drone détecte un survivant dans les 5 secondes suivant son déploiement ou une modification de sa rotation, The Skull Merchant gagne 5 % de Hâte pendant 8 secondes.
+Si un drone détecte un survivant dans les **5** secondes suivant son déploiement ou une modification de sa rotation, la Marchande de Crânes gagne **5** % de **Hâte** pendant **8** secondes.
 
-Le déploiement d'un drone a un temps de recharge de 7 secondes.
+Le déploiement d'un drone a un temps de recharge de **7** secondes.
 
 ### RADAR
 
-Maintenir la touche Ctrl gauche pour utiliser le radar et repérer les Survivants récemment scannés ou ceux équipés d'un piège à griffes.
+Maintenir la touche Ctrl gauche pour utiliser le radar et **repérer** les Survivants récemment **scannés** ou ceux équipés d'un **piège à griffes**.
 
-En consultant le radar, appuyer sur le bouton droit de la souris (M2) rappelle les drones. Après avoir rappelé un drone, vous bénéficiez de l'effet Indétectable pendant 8 secondes.
+En consultant le radar, appuyer sur le bouton droit de la souris (M2) **rappelle** les drones. Après avoir rappelé un drone, vous bénéficiez de l'effet **Indétectable** pendant **8** secondes.
 
-Lors de l'utilisation du radar, appuyez sur le bouton gauche de la souris (M1) pour modifier la rotation de la ligne de balayage d'un drone.
+Lors de l'utilisation du radar, appuyez sur le bouton gauche de la souris (M1) pour modifier la **rotation** de la ligne de **balayage** d'un drone.
 
 ### PIÈGE A GRIFFES
 
-Les Survivants peuvent s'accroupir ou rester immobiles pour éviter le faisceau de balayage d'un Drone. Les Survivants balayés cumulent une charge de Verrouillage.
+Les Survivants peuvent s'**accroupir** ou rester **immobiles** pour éviter le faisceau de **balayage** d'un Drone. Les Survivants **balayés** cumulent une **charge de Verrouillage**.
 
-À trois charges, le Survivant reçoit un Piège à griffes et subit les états Blessé et Brisé. Cet effet ne peut pas mettre à terre un Survivant déjà blessé ; il lui inflige à la place l'effet Hémorragie profonde.
+À **3** charges, le Survivant reçoit un **Piège à griffes** et subit les états **Blessé** et **Brisé**. Cet effet ne peut **pas** mettre **à terre** un Survivant déjà blessé ; il lui inflige à la place l'effet **Hémorragie profonde**.
 
-Le Piège à griffes dure 45 s et révèle la position du Survivant sur le radar.
+Le Piège à griffes dure **45** s et révèle la position du Survivant sur le **radar**.
 
-Un Survivant balayé alors qu'il porte un Piège à griffes est révélé par l'Instinct du tueur et subit un ralentissement de 10 % pendant 6 s.
+Un Survivant balayé alors qu'il porte un Piège à griffes est révélé par l'**Instinct du tueur** et subit un **ralentissement** de **10** % pendant **6** s.
 
 ### PIRATAGE
 
-Les Survivants peuvent s'approcher des drones et appuyer sur M1 pour les pirater.
+Les Survivants peuvent s'approcher des drones et appuyer sur M1 pour les **pirater**.
 
-Les Survivants doivent saisir la bonne séquence de directions pour réussir à pirater le drone, le désactivant ainsi pendant 45 secondes.
+Les Survivants doivent saisir la bonne **séquence** de **directions** pour réussir à **pirater** le drone, le désactivant ainsi pendant **45** secondes.
 
-En cas d'échec du piratage, le Survivant reçoit un cumul de Verrouillage.
+En cas d'**échec** du piratage, le Survivant reçoit un cumul de **Verrouillage**.
 
 *** 
 
-## The Singularity
+## La Singularité
 
 <img width="473" height="487" alt="image" src="https://github.com/user-attachments/assets/423cb5bf-3f14-44ed-a2c4-bcb81304103a" />
 
@@ -1455,57 +1455,57 @@ Taille : Moyenne
 Pouvoir : 
 ### BIOPODE
 
-The Singularity commence avec 8 Biopode .
+La Singularité commence avec **8** Biopodes .
 
-Maintenir le bouton droit de la souris (M2) permet de viser et appuyer sur le bouton gauche (M1) tire un Biopode .
+Maintenir le bouton droit de la souris (M2) permet de viser et appuyer sur le bouton gauche (M1) **tire** un **Biopode** .
 
-En regardant un Biopode :
-- Appuyer sur Ctrl gauche pour y entrer et observer les environs.
-- Maintenir le bouton droit de la souris (M2) pour viser et appuyer sur le bouton gauche (M1) pour le détruire.
+En **regardant** un Biopode :
+- Appuyer sur Ctrl gauche pour y **entrer** et **observer** les environs.
+- Maintenir le bouton droit de la souris (M2) pour viser et appuyer sur le bouton gauche (M1) pour le **détruire**.
 
-En observant à travers un Biopode :
-- The Singularity deviens indétectable.
-- Regarder un Survivant pour le marquer du Flux.
-- Regarder un Survivant marqué du Flux pour vous téléporter vers lui.
-- Appuyer sur Ctrl gauche en visant un autre Biopode pour basculer vers celui-ci.
-- Appuyer sur le bouton droit de la souris (M2) pour revenir au Biopode précédent.
-- Maintenir le bouton gauche de la souris (M1) pour détruire le Biopode actuel.
-- Appuyer sur Espace pour quitter le Biopode.
+En **observant** à travers un Biopode :
+- La Singularité deviens **Indétectable**.
+- Regarder un Survivant pour le marquer du **Flux**.
+- Regarder un Survivant marqué du Flux pour vous **téléporter** vers lui.
+- Appuyer sur Ctrl gauche en visant un autre Biopode pour **basculer** vers celui-ci.
+- Appuyer sur le bouton droit de la souris (M2) pour revenir au Biopode **précédent**.
+- Maintenir le bouton gauche de la souris (M1) pour **détruire** le Biopode actuel.
+- Appuyer sur Espace pour **quitter** le Biopode.
 
-### SURCADENCEMENT
+### SURCADENCE
 
-Maintenir le bouton secondaire (M2) pour viser un Survivant affecté par le Flux, puis appuyer sur le bouton principal (M1) pour s'y téléporter.
-En observant à travers un Biopode, fixer un Survivant affecté par le Flux pour se téléporter jusqu'à lui.
+Maintenir le bouton secondaire (M2) pour viser un Survivant affecté par le Flux, puis appuyer sur le bouton principal (M1) pour s'y **téléporter**.
+En observant à travers un Biopode, **fixer** un Survivant affecté par le Flux pour se **téléporter** jusqu'à lui.
 
-Se téléporter vers un Survivant active le mode Surcadencement pendant 5,7 s.
+Se téléporter vers un Survivant active le mode **Surcadence** pendant **5,7** s.
 
-En mode Surcadencement :
-- Vitesse de déplacement augmentée à 4,73 m/s.
-- Franchissement des fenêtres 75 % plus rapide.
-- Destruction des palettes et des murs destructibles 75 % plus rapide.
-- Endommagement des générateurs 75 % plus rapide.
-- Immunité aux étourdissements.
-- En cas d'étourdissement, vous subissez à la place une Surchauffe et un ralentissement de 50 % pendant 3 s.
+En mode **Surcadence** :
+- **Vitesse** de déplacement augmentée à **4,73 m/s**.
+- Franchissement des fenêtres **75** % plus rapide.
+- Destruction des palettes et des murs destructibles **75** % plus rapide.
+- Endommagement des générateurs **75** % plus rapide.
+- **Immunité** aux étourdissements.
+- En cas d'étourdissement, vous subissez à la place une **Surchauffe** et un **ralentissement** de **50** % pendant **3** s.
 
 ### FLUX PARASITE
 
-Les survivants infectés au Flux parasite sont vulnérables à la téléportation. Ils peuvent aussi propager le Flux parasite aux survivants à proximité.
+Les survivants **infectés** au Flux parasite sont **vulnérables** à la téléportation. Ils peuvent aussi **propager** le **Flux** parasite aux survivants à proximité.
 
-Quand un survivant reçoit le Flux parasite, il est révélé par Instinct de tueur pendant 3 secondes.
+Quand un survivant reçoit le Flux parasite, il est révélé par **Instinct de tueur** pendant **3** secondes.
 
-Les survivants peuvent utiliser les IEM pour se débarrasser eux et les autres du Flux parasite.
+Les survivants peuvent utiliser les **IEM** pour se débarrasser eux et les autres du Flux parasite.
 
 ### IEM
 
-4 caisses de matériel apparaissent dans toute la carte. Elles impriment passivement des IEM. Les survivants peuvent maintenir M1 à une caisse de matériel pour accélérer l'impression.
+**4** caisses de matériel apparaissent dans toute la carte. Elles **impriment** passivement des IEM. Les survivants peuvent maintenir M1 à une caisse de matériel pour **accélérer** l'impression.
 
-Quand l'impression est complète, le survivant peut prendre une IEM.
+Quand l'impression est complète, le survivant peut **prendre** une IEM (objet spécial).
 
-Les survivants peuvent maintenir M2 avec une IEM pour créer une zone d'effet de 10 metres. Relacher M2 va consumer l'IEM, désactiver tout les Biopodes pendant 45 secondes et retirer toutes les présences de Flux parasite à portée.
+Les survivants peuvent maintenir M2 avec une IEM pour créer une **zone** d'effet de **10** mètres. Relâcher M2 va **consumer** l'IEM, **désactiver** tout les Biopodes pendant **45** secondes et **retirer** toutes les présences de Flux parasite à portée.
 
 *** 
 
-## The Xenomorph
+## Le Xénomorphe
 
 <img width="400" height="500" alt="image" src="https://github.com/user-attachments/assets/20f65477-84ee-44de-9472-b589b5339b55" />
 
@@ -1518,59 +1518,56 @@ Taille : Moyenne
 Pouvoir : 
 ### MODE QUADRUPÈDE
 
-Vous gagnez passivement des charges du Mode Quadrupède.
+Vous gagnez passivement des charges du Mode **Quadrupède**.
 
-Vous entrez automatiquement en Mode Quadrupède une fois qu'il est
-chargé.
+Vous entrez **automatiquement** en Mode Quadrupède une fois qu'il est chargé.
 
-En étant en Mode Quadrupède :
-- Le rayon de terreur est de 24 mètres.
-- The Xenomorph peut utiliser l'Attaque caudale.
+En étant en Mode **Quadrupède** :
+- Le rayon de terreur est de **24** mètres.
+- Le Xénomorphe peut utiliser l'**Attaque caudale**.
 
-Appuyer sur M2 déclenche une Attaque caudale de courte portée qui frappe vers l'avant et blesse un survivant.
+Appuyer sur M2 déclenche une Attaque caudale de courte portée qui **frappe** vers l'avant et **blesse** un survivant.
 
 ### STATIONS DE CONTRÔLE
 
-7 Stations de contrôle apparaissent dans toute la carte.
+**7** Stations de contrôle apparaissent dans toute la carte.
 
-Maintenez ESPACE à une Station de contrôle pour entrer dans le réseau de tunnels. Le réseau de tunnels relie toutes les Stations de contrôle.
+Maintenez ESPACE à une Station de contrôle pour **entrer** dans le **réseau** de tunnels. Le réseau de tunnels relie **toutes** les Stations de contrôle.
 
-Les survivants peuvent appuyer sur M1 à une Station de contrôle pour préparer une Tourelle de flammes portable, puis maintenir M1 pour la récupérer. Les survivants peuvent placer 4 tourelles.
+Les survivants peuvent appuyer sur M1 à une Station de contrôle pour préparer une **Tourelle de flammes** portable, puis maintenir M1 pour la **récupérer**. Les survivants peuvent placer **4** tourelles.
 
-Les Stations de contrôle se rechargent en 30 secondes avant qu'une autre tourelle puisse être récupérée.
+Les Stations de contrôle se rechargent en **30** secondes avant qu'une autre tourelle puisse être récupérée.
 
 ### TUNNELS
 
-En étant dans les tunnels :
-· vous gagnez Indétectable.
-· votre vitesse de mouvement augmente à 18 m/s.
-· vous voyez les empreinte de pas des survivants qui marchent ou
-courent au-dessus.
-· la vitesse de charge du Mode Quadrupède augmente.
+En étant dans les **tunnels** :
+- Le Xénomorphe gagne **Indétectable**.
+- Sa **vitesse** de mouvement augmente à **18 m/s**.
+- Le Xénomorphe voyez les empreinte de pas des survivants qui marchent ou courent **au-dessus**.
+- La vitesse de charge du Mode Quadrupède **augmente**.
 
 En sortant d'un tunnel :
-. vous gagnez Instinct de tueur sur les survivants dans un rayon de
-16 mètres pendant 3 secondes.
-· vous désactivez toutes les tourelles pendant 2.5 secondes.
+- Le Xénomorphe gagnez **Instinct** de tueur sur les survivants dans un rayon de **16** mètres pendant **3** secondes.
+- Le Xénomorphe **désactive** toutes les tourelles pendant **2.5** secondes.
 
 ### TOURELLE DE FLAMMES
 
 En transportant une tourelle, les survivants :
-· subissent Épuisement.
-· subissent Incapacité.
-· subissent 35 % d'Entrave.
-· ne révèlent plus leurs empreintes de pas.
-· peuvent maintenir M1 pour déployer une tourelle.
+- Subissent **Épuisement**.
+- Subissent **Incapacité**.
+- Subissent **35** % d'**Entrave**.
+- Ne révèlent plus leurs *empreintes de pas**.
+- Peuvent maintenir M1 pour **déployer** une tourelle.
 
-Quand le Xénomorphe se trouve dans un rayon de 10 mètres d'une tourelle, il se fait bruler. Si The Xenomorph est touché suffisamment longtemps, il sort du Mode Quadrupède.
+Quand le Xénomorphe se trouve dans un rayon de **10** mètres d'une tourelle, il se fait **bruler**. Si le Xénomorphe est touché suffisamment **longtemps**, il **sort** du Mode **Quadrupède**.
 
-Les tourelles font du bruit pour indiquer la proximité du Xénomorphe.
+Les tourelles font du **bruit** pour indiquer la proximité du Xénomorphe.
 
-Le Xénomorphe peut détruire les tourelles en les attaquant.
+Le Xénomorphe peut **détruire** les tourelles en les attaquant.
 
 *** 
 
-## The Good Guy
+## Le Brave Gars
 
 <img width="400" height="500" alt="image" src="https://github.com/user-attachments/assets/9b134150-6367-4e86-afa4-38dc62657a2b" />
 
@@ -1583,29 +1580,29 @@ Taille : Petit
 Pouvoir : 
 ### MODE HIDEY-HO
 
-Appuyer sur L CTRL pour entrer en Mode Hidey-Ho pendant 14 secondes au maximum.
+Appuyer sur L CTRL pour entrer en Mode **Hidey-Ho** pendant **14** secondes au maximum.
 
-En étant en Mode Hidey-Ho :
-- The Good Guy gagne Indétectable.
-- Des Bruits de pas illusoires sont créés autour des survivants.
-- The Good Guy accède à Hacher menu.
-- Les attaques de base retirent 50 % de sa durée.
+En étant en Mode **Hidey-Ho** :
+- Le Brave Gars gagne **Indétectable**.
+- Des **Bruits de pas illusoires** sont créés autour des survivants.
+- Le Brave Gars accède à **Hacher menu**.
+- Les **attaques de base** retirent **50** % de sa durée.
 
-Le Mode Hidey-Ho se recharge en 12 secondes.
+Le Mode Hidey-Ho se recharge en **12** secondes.
 
-Les Bruits de pas de The Good Guy sont affichés autour des objets plus petits.
+Les Bruits de pas de The Good Guy sont **affichés** autour des objets plus petits.
 
 ### HACHER MENU
 
-Pendant le Mode Hidey-Ho, maintenir M2 pour Hacher menu, se jeter en avant a 8 m/s et finir le Mode Hidey-Ho.
+Pendant le Mode Hidey-Ho, maintenir M2 pour **Hacher menu**, se jeter en avant a **8 m/s** et **finir** le Mode Hidey-Ho.
 
-Relâcher M2 attaque et arrête Hacher menu prématurément, ou attendre la fin du mouvement déclenche l'attaque.
+Relâcher M2 **attaque** et **arrête** Hacher menu prématurément, ou **attendre** la fin du mouvement déclenche l'attaque.
 
-Pendant Hacher menu, entrer en contact avec une palette ou un point de saut permet de se Précipiter, franchir ce point et réinitialiser la durée de Hacher menu.
+Pendant Hacher menu, entrer en contact avec une palette ou un point de saut permet de se **Précipiter**, franchir ce point et **réinitialiser** la durée de Hacher menu.
 
 *** 
 
-## The Unkwown
+## L'Inconnu
 
 <img width="400" height="500" alt="image" src="https://github.com/user-attachments/assets/f80ecd9f-2eba-4950-ab0d-b2ab8abfee1c" />
 
@@ -1618,37 +1615,37 @@ Taille : Moyenne
 Pouvoir : 
 ### PROJECTILE VIX
 
-Maintenir M2 permet de viser avec le VIX, puis appuyer sur M1 tire. Le Projectile VIX rebondit sur le premier obstacle qu'il touche et explose au contact du second.
+Maintenir M2 permet de viser avec le **VIX**, puis appuyer sur M1 tire. Le Projectile VIX **rebondit** sur le premier obstacle qu'il touche et **explose** au contact du second.
 
-Quand le Projectile explose, les survivants dans le rayon d'impact subissent Affaiblissement. Un survivant déjà affaibli est blessé et son Affaiblissement augmente de 8 secondes.
+Quand le Projectile explose, les survivants dans le rayon d'impact subissent **Affaiblissement**. Un survivant déjà affaibli est **blessé** et son Affaiblissement augmente de 8 secondes.
 
-Si le Projectile traverse plusieurs survivants, ils subissent 6 % d'Entrave pendant 3 secondes.
+Si le Projectile **traverse** plusieurs survivants, ils subissent **6** % d'**Entrave** pendant **3** secondes.
 
-Le VIX se recharge en 6.25 secondes.
+Le VIX se recharge en **6.25** secondes.
 
 ### HALLUCINATIONS
 
-The Unknown charge des Hallucinations au bout de 45 secondes. Quand les survivants se retrouvent affaiblis, la charge augmente de 10 secondes. Les Hallucinations se chargent plus vite pour chaque survivant affaibli.
+L'Inconnu charge des **Hallucinations** au bout de **45** secondes. Quand les survivants se retrouvent **affaiblis**, la charge augmente de **10** secondes. Les Hallucinations se chargent plus vite pour chaque survivant **affaibli**.
 
-Quand la charge est pleine, vous laissez une Hallucination. Vous pouvez créer un maximum de 4 Hallucinations. Si une Hallucination supplémentaire est créée, la plus vieille est détruite.
+Quand la charge est pleine, vous laissez une **Hallucination**. Vous pouvez créer un maximum de **4** Hallucinations. Si une Hallucination supplémentaire est créée, la plus vieille est **détruite**.
 
-Appuyez sur L CTRL pour vous téléporter vers une Hallucination. La téléportation laisse un leurre temporaire.
+Appuyez sur L CTRL pour vous **téléporter** vers une Hallucination. La téléportation laisse un **leurre** temporaire.
 
-La téléportation se recharge en 25 secondes.
+La téléportation se recharge en **25** secondes.
 
 ### AFFAIBLISSEMENT
 
-Les survivants sont affaiblis par le VIX de The Unknown. Ils doivent fixer l'Inconnu pendant 10 s pour supprimer leur état Affaibli.
+Les survivants sont affaiblis par le VIX de l'Inconnu. Ils doivent **fixer** l'Inconnu pendant **10** s pour supprimer leur état **Affaibli**.
 
-Les survivants peuvent maintenir M1 devant une hallucination pour la dissiper.
+Les survivants peuvent maintenir M1 devant une hallucination pour la **dissiper**.
 
-Les survivants affaiblis dissipent les hallucinations 25 % plus lentement.
+Les survivants **affaiblis** dissipent les hallucinations **25** % plus **lentement**.
 
-Les survivants dont la Dissipation d'une hallucination est interrompue deviennent affaiblis et sont révélés par Instinct de tueur pendant 5 s.
+Les survivants dont la **Dissipation** d'une hallucination est **interrompue** deviennent **affaiblis** et sont révélés par **Instinct** de tueur pendant **5** s.
 
 *** 
 
-## The Lich
+## La Liche
 
 <img width="400" height="500" alt="image" src="https://github.com/user-attachments/assets/d07fbf97-3f43-472c-b7ee-3b1646257b47" />
 
@@ -1661,61 +1658,62 @@ Taille : Moyenne
 Pouvoir : 
 ### VOL
 
-Maintenir L CTRL permet de choisir 1 des 4 sortilèges.
+Maintenir L CTRL permet de choisir 1 des 4 **sortilèges**.
 
-Maintenir M2 charge le Vol, puis appuyer sur M1 permet de voler dans les airs pendant 5 secondes.
+Maintenir M2 charge le **Vol**, puis appuyer sur M1 permet de voler dans les airs pendant **5** secondes.
 
-Pendant que The Lich vole :
-- Vitesse de déplacement augmente à 8 m/s.
-- The Lich ignore les palettes renversées et les points de saut.
-- Franchir une palette renversée ou un point de saut mettra un terme prématuré à Vol.
-- Appuyer sur M1 met un terme prématuré à Vol.
+Pendant que La Liche vole :
+- **Vitesse** de déplacement augmente à **8** m/s.
+- La Liche **ignore** les palettes renversées et les points de saut.
+- Franchir une palette renversée ou un point de saut **arrête** prématurément le Vol.
+- Appuyer sur M1 **arrête** prématurément le à Vol.
 
-Vol se recharge en 20 secondes.
+Vol se recharge en **20** secondes.
 
 ### VOLÉE DES DAMNÉS
 
-Maintenez L CTRL pour choisir 1 des 4 sortilèges.
+Maintenez L CTRL pour choisir 1 des 4 **sortilèges**.
 
-Maintenir M2 charge Volée des Damnés, puis appuyer sur M1 la déclenche. 5 squelettes volent sur 22 mètres, traversent les obstacles
-et blessent tout survivant touche.
+Maintenir M2 charge **Volée des Damnés**, puis appuyer sur M1 la déclenche. **5** squelettes volent sur **22** mètres, **traversent** les obstacles
+et **blessent** tout survivant touche.
 
-Les survivants peuvent s'accroupir pour esquiver les squelettes.
+Les survivants peuvent s'**accroupir** pour **esquiver** les squelettes.
 
-Volée des Damnés se recharge en 30 secondes.
+Volée des Damnés se recharge en **30** secondes.
 
 ### SPHÈRE DE DISSIPATION
 
-Maintenir L CTRL pour choisir 1 des 4 sortilèges.
+Maintenir L CTRL pour choisir 1 des 4 **sortilèges**.
 
-Maintenir M2 pour charger Sphère de dissipation, puis appuyer sur M1 pour l'envoyer. Une énorme sphère invisible pour les survivants vole en avant, révélant tout survivant avec qui elle entre en contact avec Instinct de tueur pendant 5 secondes et désactivant leurs Objets magiques pendant 45 secondes.
+Maintenir M2 pour charger **Sphère de dissipation**, puis appuyer sur M1 pour l'envoyer. Une énorme sphère **invisible** pour les survivants vole en avant, révèle tout survivant avec qui elle entre en contact avec **Instinct de tueur** pendant **5** secondes et **désactive** leurs **Objets magiques** pendant **45** secondes.
 
-La Sphère de dissipation se recharge en 30 secondes.
+La Sphère de dissipation se recharge en **30** secondes.
 
 ### MAIN DE MAGE
 
-Maintenir L CTRL pour choisir 1 des 4 sortilèges.
+Maintenir L CTRL pour choisir 1 des 4 **sortilèges**.
 
-Maintenez M2 pour charger Main de Mage, puis appuyez sur M1 pour au choix :
-- Soulever une palette renversée, ce qui empêchera les survivants de la franchir.
-- Bloquer une palette debout pendant 4 secondes, empêchant les survivants de la renverser.
+Maintenez M2 pour charger **Main de Mage**, puis appuyez sur M1 pour au choix :
+- **Soulever** une palette renversée, ce qui empêchera les survivants de la franchir.
+- **Bloquer** une palette debout pendant **4** secondes, empêchant les survivants de la renverser.
 
-Main de Mage se recharge en 35 secondes.
+Main de Mage se recharge en **35** secondes.
 
 ### OBJETS MAGIQUES
 
-6 Coffres au trésor apparaissent dans toute la carte.
+**6** Coffres au trésor apparaissent dans toute la carte.
 
-Les survivants peuvent fouiller ces coffres pour y trouver des Objets magiques. Un survivant peut porter 2 Objets magiques : une paire de
-bottes et une paire de gants.
+Les survivants peuvent **fouiller** ces coffres pour y trouver des **Objets magiques** après un lancé de dé 20. Un résultat de **1** avertis la Liche et **blesse** et **bloque** temporairement le survivant.
 
-Chaque Objet magique donne un petit avantage contre l'un des sortilèges de la Liche, dont il révèle l'aura quand celui-ci se sert de ce sortilège.
+Un survivant peut porter **2** Objets magiques : une paire de **bottes** et une paire de **gants**.
 
-Les survivants chanceux peuvent trouver la Main ou l'Œil de Vecna, qui donnent des pouvoirs très utiles.
+Chaque Objet magique donne un petit **avantage** contre l'un des sortilèges de la Liche, dont il révèle l'aura quand celui-ci se sert de ce sortilège.
+
+Les survivants **chanceux** peuvent trouver la Main ou l'Œil de Vecna, qui donnent des **pouvoirs** très utiles.
 
 *** 
 
-## The Dark Lord
+## Le Seigneur des ténèbres
 
 <img width="400" height="500" alt="image" src="https://github.com/user-attachments/assets/95904def-ab2a-465a-aaa7-86db816f84fb" />
 
@@ -1728,54 +1726,53 @@ Taille : Grand
 Pouvoir : 
 ### FORME DE VAMPIRE
 
-Maintenir L CTRL pour se métamorphoser, puis appuyer sur M1 pour prendre la Forme de loup ou M2 pour prendre la Forme de chauve-souris.
+Maintenir L CTRL pour se **métamorphoser**, puis appuyer sur M1 pour prendre la Forme de **loup** ou M2 pour prendre la Forme de **chauve-souris**.
 
-La Forme de vampire est la forme par défaut, et elle donne accès à Feu de l'enfer.
+La Forme de **vampire** est la forme par **défaut**, et elle donne accès à **Feu de l'enfer**.
 
-Maintenir M2 charge Feu de l'enfer, puis appuyer sur M1 déchaîne en ligne droite 8 colonnes de flammes. Les colonnes de flammes traversent les obstacles peu élevés, mais elles sont stoppées par les obstacles élevés et les murs.
+Maintenir M2 charge Feu de l'enfer, puis appuyer sur M1 déchaîne en ligne droite **8** colonnes de flammes. Les colonnes de flammes traversent les obstacles **peu élevés**, mais elles sont stoppées par les obstacles **élevés** et les **murs**.
 
-Les survivants frappés par une colonne de flammes sont blessés.
+Les survivants frappés par une colonne de flammes sont **blessés**.
 
-Feu de l'enfer se recharge en 9.5 secondes.
+Feu de l'enfer se recharge en **9.5** secondes.
 
 ### FORME DE LOUP
 
-Maintenir L CTRL pour se métamorphoser, puis appuyer sur M1 pour prendre la Forme de loup ou M2 pour prendre la Forme de chauve-souris.
+Maintenir L CTRL pour se **métamorphoser**, puis appuyer sur M1 pour prendre la Forme de **loup** ou M2 pour prendre la Forme de **chauve-souris**.
 
 En Forme de loup :
-- The Dark Lord peut voir et récupérer les Orbes odorants laissés par les
-survivants.
-- La vitesse de mouvement est réduite en marchant reculons.
-- The Dark Lord obtiens Instinct de tueur pendant 2 s sur les survivants qui franchissent une fenêtre à vitesse normale ou rapide.
-- Les flaques de sang sont très visibles.
-- Vous avez accès au Bond.
+- Le Seigneur des ténèbres peut voir et récupérer les **Orbes odorants** laissés par les survivants.
+- La vitesse de mouvement est **réduite** en marchant reculons.
+- Le Seigneur des ténèbres obtiens **Instinct de tueur** pendant **2** s sur les survivants qui **franchissent** une fenêtre à vitesse normale ou rapide.
+- Les flaques de sang sont **très** visibles.
+- Vous avez accès au **Bond**.
 
-Les Orbes odorants peuvent être récupérés pour obtenir Rapidité 4.35 % pendant 2.5 s et réduire de 20 % le temps de recharge de Bond.
+Les Orbes odorants peuvent être récupérés pour obtenir Hâte **4.35** % pendant **2.5** s et réduire de **20** % le temps de recharge de Bond.
 
-Maintenir M2 pour effectuer un Bond, en projetant The Dark Lord deux fois rapidement vers l'avant sur une distance de 6 m et en infligeant des dégâts aux survivants. Si le tueur percute une palette ou un mur destructible avec un Bond, celui-ci est automatiquement détruit.
+Maintenir M2 pour effectuer un **Bond**, en projetant The Dark Lord **deux** fois rapidement vers l'avant sur une distance de **6** m et en infligeant des **dégâts** aux survivants. Si le tueur percute une palette ou un mur destructible avec un Bond, celui-ci est automatiquement **détruit** (action spéciale).
 
-Le Bond a un temps de recharge de 20 s.
+Le Bond a un temps de recharge de **20** s.
 
 ### FORME DE CHAUVE-SOURIS
 
-Maintenir L CTRL pour se métamorphoser, puis appuyer sur M1 pour prendre la Forme de loup ou M2 pour prendre la Forme de chauve-souris.
+Maintenir L CTRL pour se **métamorphoser**, puis appuyer sur M1 pour prendre la Forme de **loup** ou M2 pour prendre la Forme de **chauve-souris**.
 
 En Forme de chauve-souris :
-- La vitesse de mouvement de The Dark Lord augmente à 6.5 m/s.
-- The Dark Lord obtiens Indétectable.
-- The Dark Lord ne peux pas voir les flaques de sang.
-- The Dark Lord ne peux pas voir les survivants.
-- The Dark Lord ne peux pas infliger de dégâts aux survivants.
-- Berceuse d'un rayon de 48 mètres.
-- The Dark Lord a accès à la téléportation.
+- La **vitesse** de mouvement du Seigneur des ténèbres augmente à **6.5m/s**.
+- Le Seigneur des ténèbres obtiens **Indétectable**.
+- Le Seigneur des ténèbres ne peux pas voir les flaques de sang.
+- Le Seigneur des ténèbres ne peux pas voir les survivants.
+- Le Seigneur des ténèbres ne peux pas infliger de dégâts aux survivants.
+- **Berceuse** d'un rayon de **48** mètres.
+- Le Seigneur des ténèbres a accès à la **téléportation**.
 
-Maintenir M2 pour charger la téléportation, puis appuyer sur M1 pour traverser rapidement les obstacles à une vitesse de 12 m/s et se téléporter jusqu'à n'importe quelle palette renversée ou fenêtre située dans un rayon de 32 m.
+Maintenir M2 pour charger la **téléportation**, puis appuyer sur M1 pour **traverser** rapidement les obstacles à une vitesse de **12 m/s** et se téléporter jusqu'à n'importe quelle **palette** renversée ou **fenêtre** située dans un rayon de **32** m.
 
-La téléportation a un temps de recharge de 15 secondes.
+La téléportation a un temps de recharge de **15** secondes.
 
 *** 
 
-## The Houndmaster
+## La Maîtresse des molosses
 
 <img width="400" height="500" alt="image" src="https://github.com/user-attachments/assets/2fb3e26b-a331-41f4-8f43-0b3b2266a8b1" />
 
@@ -1787,40 +1784,40 @@ Taille : Moyenne
 
 Pouvoir : ### ORDRE CHASSE
 
-Maintenir M2 pour charger Chasse, puis appuyer sur M1 ordonne au chien de se jeter en avant sur une distance de 15 mètres. Le chien saisit tout survivant qu'il frappe.
+Maintenir M2 pour charger **Chasse**, puis appuyer sur M1 ordonne au chien de se **jeter** en avant sur une distance de **15** mètres. Le chien **saisit** tout survivant qu'il frappe.
 
-Appuyer sur M2 en cours de chasse ou peu après permet de rediriger le chien dans une nouvelle direction, puis appuyer sur M1 ordonne au chien de foncer a nouveau sur 15 mètres.
+Appuyer sur M2 en cours de chasse ou peu après permet de **rediriger** le chien dans une nouvelle direction, puis appuyer sur M1 ordonne au chien de **foncer** a nouveau sur **15** mètres.
 
-L'ordre Chasse se recharge en 3 secondes.
+L'ordre Chasse se recharge en **3** secondes.
 
 ### PRISE DU CHIEN
 
-Quand le chien tient un survivant, celui-ci :
-- Subit 10 % d'Entrave.
-- Subit Incapacité.
-- Ne peut pas entrer dans les casiers.
-- Ne peut pas s'échapper par la porte de sortie.
-- Ne fait entraîner vers la Maîtresse des molosses.
+Quand le chien **tient** un survivant, celui-ci :
+- Subit **10** % d'**Entrave**.
+- Subit **Incapacité**.
+- Ne peut pas entrer dans les **casiers**.
+- Ne peut pas s'échapper par la **porte de sortie**.
+- Se fait **entraîner** vers la Maîtresse des molosses.
 - Peut renverser une palette pour étourdir le chien et se libérer.
 
-Au bout de 8 secondes, le chien relâche le survivant.
+Au bout de **8** secondes, le chien **relâche** le survivant.
 
-Les survivants peuvent libérer un autre survivant qui est saisi par le chien.
+Les survivants peuvent **libérer** un autre survivant qui est saisi par le chien.
 
 ### ORDRE CHERCHE
 
-Maintenir M2 charge Cherche et permet de sélectionner un point à 40 mètres de distance au maximum, puis appuyer sur M1 ordonne au chien de courir vers ce point. Les objets comme les générateurs peuvent être sélectionnés comme cible de Cherche.
+Maintenir M2 charge **Cherche** et permet de sélectionner un point à **40** mètres de distance au maximum, puis appuyer sur M1 ordonne au chien de courir vers ce point. Les **objets** comme les générateurs peuvent être sélectionnés comme cible de Cherche.
 
-Pendant Cherche :
-- Instinct de tueur révèle tous les survivants près du chien.
-- Flair de molosse est appliqué aux survivants près du chien.
-- La vitesse de mouvement augmente de 6 m/s tout en suivant le chien.
+Pendant **Cherche** :
+- **Instinct de tueur** révèle tous les survivants près du chien.
+- **Flair de molosse** est appliqué aux survivants près du chien.
+- La **vitesse** de mouvement augmente de **6** m/s tout en **suivant** le chien.
 
-Les survivants avec Flair de molosse souffrent de Blessure profonde quand ils sont blessés, et leurs Gémissements de douleur et leurs Flaques de sang augmentent quand ils sont terrassés.
+Les survivants avec Flair de molosse souffrent de **Blessure profonde** quand ils sont blessés, et leurs Gémissements de douleur et leurs Flaques de sang **augmentent** quand ils sont terrassés.
 
 *** 
 
-## The Ghoul
+## La Goule
 
 <img width="400" height="500" alt="Capture d&#39;écran 2026-09-14 192059" src="https://github.com/user-attachments/assets/2a9cc138-6433-42ea-b017-1c5ed0025e17" />
 
@@ -1835,45 +1832,45 @@ Pouvoir :
 
 Vous commencez avec 2 jetons de Bond.
 
-Maintenir M2 permet de viser les Kagune, puis appuyer sur M1 les projettent. Lorsqu'ils sont projetés sur une surface verticale ou un survivant, les Kagune tirent The Ghoul vers l'avant et lui permettent d'effectuer un Bond sur une distance maximale de 14 m. Après un Bond, The Ghoul dispose de 5 s pour appuyer sur M1 et enchaîner avec un autre Bond.
+Maintenir M2 permet de viser les Kagune, puis appuyer sur M1 les projettent. Lorsqu'ils sont projetés sur une **surface verticale** ou un **survivant**, les Kagune tirent La Goule vers l'avant et lui permettent d'effectuer un **Bond** sur une distance maximale de **14** m. Après un Bond, la Goule dispose de **5** s pour appuyer sur M1 et **enchaîner** avec un autre Bond.
 
-Effectuer un deuxième Bond sur un survivant déclenche une Attaque-attrape.
+Effectuer un **deuxième Bond** sur un survivant déclenche une **Attaque-attrape**.
 
-Effectuer un Bond vers une palette renversée ou une fenêtre la fait franchir à The Ghoul.
+Effectuer un Bond vers une palette renversée ou une fenêtre la fait **franchir** à la Goule.
 
-Chaque Bond consomme 1 jeton. Chaque jeton de Bond se recharge en 4 s.
+Chaque Bond consomme **1** jeton. Chaque jeton de Bond se recharge en **4** s.
 
-Le Saut de Kagune fait perdre un jeton à The Ghoul si il détruit une palette.
+Le Saut de Kagune fait **perdre** un jeton à The Ghoul si il **détruit** une palette.
 
 ### ATTAQUE-ATTRAPE
 
-Utiliser le second Saut sur un survivant effectue une Attaque-attrape.
+Utiliser le second Saut sur un survivant effectue une **Attaque-attrape**.
 
-Les survivants frappés par une Attaque-attrape :
-- Sont blessés.
-- Subissent Blessure profonde.
-- Reçoivent la Marque du Kagune.
+Les survivants **frappés** par une Attaque-attrape :
+- Sont **blessés**.
+- Subissent **Blessure profonde**.
+- Reçoivent la **Marque du Kagune**.
 
-The Ghoul entre en Mode Enragé après avoir effectué une Attaque-attrape.
+La Goule entre en Mode **Enragé** après avoir effectué une Attaque-attrape.
 
-En effectuant une Attaque-attrape, appuyer sur M1 au bon moment augmente la durée du Mode Enragé de 10 secondes (QTE).
+En effectuant une Attaque-attrape, appuyer sur M1 au bon moment **augmente** la durée du Mode Enragé de **10** secondes (QTE).
 
 ### MODE ENRAGÉ
 
-The Ghoul entre en Mode Enrage après avoir effectue une Attaque-attrape.
+La Goule entre en Mode **Enragé** après avoir effectue une Attaque-attrape.
 
-Le Mode Enragé prend fin lorsque le survivant perd sa Marque du Kagune, puis dure encore 40 s.
+Le Mode Enragé prend fin lorsque le survivant **perd** sa Marque du Kagune, puis dure encore **40** s.
 
-Les survivants perdent leur Marque du Kagune lorsqu'ils se suturent ou sont mis à terre.
+Les survivants perdent leur Marque du Kagune lorsqu'ils se **suturent** ou sont mis **à terre**.
 
 En Mode Enragé :
-- The Ghoul obtiens 1 jeton de Bond supplémentaire.
-- Chaque jeton de Bond se recharge en 2.5 s.
-- Le Saut de Kagune permet de franchir les fenêtres et les palettes plus rapidement.
+- The Ghoul obtiens **1** jeton de Bond supplémentaire.
+- Chaque jeton de Bond se recharge en **2.5** s.
+- Le Saut de Kagune permet de franchir les fenêtres et les palettes plus **rapidement**.
 
 *** 
 
-## The Animatronic
+## L'Animatronique
 
 <img width="400" height="500" alt="image" src="https://github.com/user-attachments/assets/656418fc-0c6b-4790-a663-31cac936ef9c" />
 
@@ -1886,44 +1883,44 @@ Taille : Moyenne
 Pouvoir : 
 ### HACHE D'INCENDIE
 
-Maintenir M2 pour viser la Hache d'incendie, puis appuyer sur M1 pour la lancer.
+Maintenir M2 pour viser la **Hache d'incendie**, puis appuyer sur M1 pour la lancer.
 
-Lorsque la Hache d'incendie se plante dans un survivant :
-- A moins de 3 m du survivant, appuyer sur M2 l'agrippe.
-- Le survivant subit Inconscient.
-- Le survivant subit Brisé.
-- Vitesse de mouvement augmentée à 4.6 m/s.
-- Le survivant peut maintenir M1 pour retirer la Hache d'incendie.
-- La Hache d'incendie a un temps de recharge de 8 s avant de pouvoir être rappelée.
+Lorsque la Hache d'incendie se plante dans un **survivant** :
+- A moins de **3** m du survivant, appuyer sur M2 l'**agrippe**.
+- Le survivant subit **Inconscient**.
+- Le survivant subit **Brisé**.
+- Vitesse de mouvement augmentée à **4.6 m/s**.
+- Le survivant peut maintenir M1 pour **retirer** la Hache d'incendie.
+- La Hache d'incendie a un temps de recharge de **8** s avant de pouvoir être **rappelée**.
 
-Lorsque la Hache d'incendie se plante dans l'environnement :
-- Les survivants se trouvant dans un rayon de 2 m sont révélés par Instinct de tueur.
-- Vitesse de mouvement augmentée à 4.6 m/s.
-- La Hache d'incendie a un temps de recharge de 6 s avant de pouvoir être rappelée.
+Lorsque la Hache d'incendie se plante dans l'**environnement** :
+- Les survivants se trouvant dans un rayon de **2** m sont révélés par **Instinct de tueur**.
+- Vitesse de mouvement augmentée à **4.6 m/s**.
+- La Hache d'incendie a un temps de recharge de **6** s avant de pouvoir être **rappelée**.
 
 ### PORTES DE SÉCURITÉ
 
-7 Portes de sécurité apparaissent dans toute la carte.
+**7** Portes de sécurité apparaissent dans toute la carte.
 
-N'importe quel joueur peut interagir avec une Porte de sécurité pour y entrer, ce qui lui permet de se téléporter vers une autre Porte de sécurité.
+N'importe quel joueur peut interagir avec une Porte de sécurité pour y **entrer**, ce qui lui permet de se **téléporter** vers une autre Porte de sécurité.
 
-Si un survivant utilise une Porte de sécurité ou qu'il se téléporte pendant que l'Animatronique se téléporte, il se fera capturer.
+Si un survivant utilise une Porte de sécurité ou qu'il se téléporte pendant que l'Animatronique se téléporte, il se fera **capturer**.
 
-Lorsque The Animatronic sort d'une Porte de sécurité, il gagne Indétectable pendant 20 secondes.
+Lorsque The Animatronic sort d'une Porte de sécurité, il gagne **Indétectable** pendant **20** secondes.
 
 ### CAMÉRA
 
-Les survivants peuvent interagir avec le panneau d'une Porte de sécurité pour accéder au système de caméras et regarder par l'une des caméras disseminées dans toute la carte.
+Les survivants peuvent interagir avec le panneau d'une Porte de sécurité pour accéder au système de **caméras** et regarder par l'une des caméras disséminées dans toute la carte.
 
-Si un survivant regarde l'Animatronique par une caméra pendant 4 secondes, celui-ci sera révélé à tous les survivants pendant 10 secondes.
+Si un survivant regarde l'Animatronique par une caméra pendant **4** secondes, celui-ci sera **révélé** à tous les survivants pendant **10** secondes.
 
-La batterie des caméras est limitée, et elle éteindra le système si elle est employée trop souvent. Quand le système s'éteint, il lui faut 45 secondes pour se relancer. Pendant ce temps, les survivants ne peuvent pas utiliser les Portes de sécurité.
+La batterie des caméras est **limitée**, et elle **éteindra** le système si elle est employée trop souvent. Quand le système s'éteint, il lui faut **45** secondes pour se relancer. Pendant ce temps, les survivants ne peuvent pas utiliser les **Portes de sécurité**.
 
-Planter la Hache d'incendie dans une Porte de securité la désactive. Lorsque la Hache d'incendie est rappelée, la Porte de sécurité reste désactivée pendant 10 secondes de plus.
+Planter la Hache d'incendie dans une Porte de sécurité la **désactive**. Lorsque la Hache d'incendie est rappelée, la Porte de sécurité reste désactivée pendant **10** secondes de plus.
 
 *** 
 
-## The Krasue
+## Le Krasue
 
 <img width="400" height="500" alt="image" src="https://github.com/user-attachments/assets/2cda3529-9aad-4d02-a810-aa4f61623521" />
 
@@ -1936,49 +1933,49 @@ Taille : Moyenne
 Pouvoir : 
 ### LE CORPS
 
-Appuyer sur L CTRL pour permuter entre la Tête et le Corps. 
+Appuyer sur L CTRL pour **permuter** entre la **Tête** et le **Corps**. 
 
-Avec le Corps, The Krasue accède à Régurgiter.
+Avec le Corps, le Krasue accède à **Régurgiter**.
 
-Maintenir M2 pour viser Régurgiter, puis appuyer sur M1 pour tirer une Glande-sangsue. Elle explose en 4 Glandes-sangsues plus petites à l'impact. Si l'une d'elles touche un survivant, il se retrouve a Saignee I.
+Maintenir M2 pour viser Régurgiter, puis appuyer sur M1 pour tirer une **Glande-sangsue**. Elle explose en **4** Glandes-sangsues plus petites à l'impact. Si l'une d'elles touche un survivant, il se retrouve en **Saignée I**.
 
-Régurgiter se recharge en 2.5 secondes.
+Régurgiter se recharge en **2.5** secondes.
 
 ### LA TÊTE
 
-Appuyer sur L CTRL pour permuter entre la Tête et le Corps. Passer à la Tête génère un Champignon lumineux.
+Appuyer sur L CTRL pour permuter entre la Tête et le Corps. Passer à la Tête génère un **Champignon lumineux**.
 
-Avec la Tête :
-- Vitesse de mouvement augmente à 4.8 m/s.
-- The Krasue accède à Vol tête la première.
-- The Krasue accède à Fouet intestinal.
-- La caméra passe à la troisième personne.
+Avec la **Tête** :
+- Vitesse de mouvement augmente à **4.8 m/s**.
+- The Krasue accède à **Vol tête la première**.
+- The Krasue accède à **Fouet intestinal**.
+- La caméra passe à la **troisième personne**.
 
-Maintenir M2 pour utiliser Vol tête la première et se déplacer à une vitesse accrue de 7 m/s pendant 12 secondes au maximum.
+Maintenir M2 pour utiliser **Vol tête la première** et se déplacer à une vitesse accrue de **7 m/s** pendant **12** secondes au maximum.
 
-Vol tête la première peut être utilisé en se rechargeant et il gagne 1 seconde d'usage toutes les 2.5 secondes.
+**Vol tête la première** peut être utilisé en se rechargeant et il gagne **1** seconde d'usage toutes les **2.5** secondes.
 
-Appuyer sur M1 pour utiliser Fouet intestinal pour attaquer en avant et blesser tout survivant au Niveau de Saignée I ou supérieur.
+Appuyer sur M1 pour utiliser **Fouet intestinal** pour attaquer en avant et blesser tout survivant au Niveau de **Saignée I** ou supérieur.
 
-Sinon, sa Jauge de Saignée se remplit partiellement.
+Sinon, sa Jauge de Saignée se remplit **partiellement**.
 
 ### SAIGNÉE
 
 Saignée comporte 2 niveaux avec des effets qui augmentent :
 - Saignée I :
-  - Progresse vers Saignée II en 60 secondes.
-  - Fouet intestinal blesse les survivants.
+  - Progresse vers Saignée II en **60** secondes.
+  - Fouet intestinal **blesse** les survivants.
 - Saignée II :
-  - Le survivant se retrouve blessé.
-  - Le survivant gagne Brisé.
+  - Le survivant se retrouve **blessé**.
+  - Le survivant gagne **Brisé**.
 
-Les survivants peuvent trouver des champignons lumineux dans toute la carte et les consommer pour réduire leur Jauge de Saignée avec le temps.
+Les survivants peuvent trouver des **champignons lumineux** dans toute la carte et les consommer pour **réduire** leur Jauge de Saignée avec le temps.
 
-Se faire frapper par Régurgiter ou Fouet intestinal annule l'effet du champignon.
+Se faire frapper par Régurgiter ou Fouet intestinal **annule** l'effet du champignon.
 
 *** 
 
-## The First
+## Le Premier
 
 <img width="400" height="500" alt="image" src="https://github.com/user-attachments/assets/f7e62834-271d-4a5b-9d00-fbf5251ee1ac" />
 
@@ -1991,48 +1988,47 @@ Taille : Moyenne
 Pouvoir : 
 ### ATTAQUE DES PLANTES GRIMPANTES
 
-Maintenir M2 pour viser une petite zone d'effet au sol, puis appuyer sur M1 pour la faire entrer en éruption.
+Maintenir M2 pour viser une petite zone d'effet au sol, puis appuyer sur M1 pour la faire entrer en **éruption**.
 
-Les survivants frappés par une Attaque des plantes grimpantes reçoivent 1 charge de Ravageur du monde. Si Ravageur du monde est actif, les survivants frappés par une Attaque des plantes grimpantes sont blessés à la place.
+Les survivants frappés par une Attaque des plantes grimpantes reçoivent **1** charge de **Ravageur du monde**. Si Ravageur du monde est actif, les survivants frappés par une Attaque des plantes grimpantes sont **blessés** à la place.
 
-L'Attaque des plantes grimpantes se recharge en 3 secondes.
+L'Attaque des plantes grimpantes se recharge en **3** secondes.
 
 ### ATTAQUE DE L'UNDERGATE
 
-Appuyer sur L CTRL pour entrer dans le Monde à l'envers et traverser
-rapidement la carte.
+Appuyer sur L CTRL pour entrer dans le **Monde à l'envers** et traverser rapidement la carte.
 
 En étant dans le monde à l'envers :
-- The First se déplace sous les palettes renversées, les points de saut et les murs destructibles.
-- Vitesse de déplacement augmente à 8 m/s.
-- The First gagne Indétectable.
-- The First accède à l'Attaque de l'Undergate.
+- The First se déplace **sous** les palettes renversées, les points de saut et les murs destructibles.
+- Vitesse de déplacement augmente à **8 m/s**.
+- The First gagne **Indétectable**.
+- The First accède à l'**Attaque de l'Undergate**.
 
-Appuyez sur M1 pour sortir du Monde à l'envers et utiliser l'Attaque de l'Undergate, ce qui va créer une vaste zone d'effet et infliger à tout survivant frappé 2 charges de Ravageur du monde. Si Ravageur du monde est activé, les survivants frappés sont blessés à la place.
+Appuyez sur M1 pour sortir du Monde à l'envers et utiliser l'**Attaque de l'Undergate**, ce qui va créer une **vaste zone d'effet** et infliger à tout survivant frappé **2** charges de **Ravageur du monde**. Si Ravageur du monde est activé, les survivants frappés sont **blessés** à la place.
 
-L'entree dans le Monde a l'envers se recharge pendant 35 secondes.
+L'entrée dans le Monde a l'envers se recharge pendant **35** secondes.
 
 ### RAVAGEUR DU MONDE
 
-4 Horloges de parquet apparaissent dans toute la carte.
+**4** Horloges de parquet apparaissent dans toute la carte.
 
-Ravageur du monde se déclenche toutes les 2 charges de Ravageur du monde que gagnent les survivants.
+Ravageur du monde se déclenche toutes les **2** charges de Ravageur du monde que gagnent les survivants.
 
-Ravageur du monde a 2 phases :
-- La Phase 1 dure 45 secondes par survivant restant.
-- La Phase 2 dure 50 secondes.
+Ravageur du monde a **2** phases :
+- La Phase 1 dure **45** secondes par survivant **restant**.
+- La Phase 2 dure **50** secondes.
 
-En étant dans l'une ou l'autre des phases de Ravageur du monde, les capacités de The First blessent les survivants.
+En étant dans l'une ou l'autre des phases de Ravageur du monde, les capacités de The First **blessent** les survivants.
 
-Les survivants peuvent maintenir M1 à une horloge de parquet pour accélérer le minuteur de la Phase 1.
+Les survivants peuvent maintenir M1 à une **horloge** de parquet pour **accélérer** le minuteur de la **Phase 1**.
 
-Les survivants avec 4 charges de Ravageur du monde :
-- Font démarrer Ravageur du monde dès qu'ils sont frappés par n'importe quelle capacité.
-- Peuvent être tués lorsqu'ils sont pris dans une Attaque des plantes grimpantes ou une Attaque de l'Undergate pendant Ravageur du monde.
+Les survivants avec **4** charges de Ravageur du monde :
+- Font **démarrer** Ravageur du monde dès qu'ils sont frappés par n'importe quelle **capacité**.
+- Peuvent être **tués** lorsqu'ils sont pris dans une Attaque des plantes grimpantes ou une Attaque de l'Undergate pendant **Ravageur du monde**.
 
 *** 
 
-## The Slasher
+## Le Slasher
 
 <img width="400" height="500" alt="image" src="https://github.com/user-attachments/assets/6544237e-b5ce-4836-945c-650c16ec054d" />
 
@@ -2045,64 +2041,63 @@ Taille : Moyenne
 Pouvoir : 
 ### EMPALEMENT PAR LANCER
 
-Maintenir M2 pour orienter la Pique, puis appuyez sur M1 pour la lancer. Les survivants frappés par une Pique sont blessés et repoussés par la pique.
+Maintenir M2 pour **orienter la Pique**, puis appuyez sur M1 pour la lancer. Les survivants frappés par une Pique sont **blessés** et **repoussés** par la pique.
 
-Les survivants frappés par une Pique de crochet sont Empalés.
+Les survivants frappés par une **Pique de crochet** sont **Empalés**.
 
-10 Tas de rebut apparaissent dans toute la carte.
+**10** Tas de rebut apparaissent dans toute la carte.
 
-Appuyez sur SPACE devant un Tas de rebut pour prendre une Pique.
+Appuyez sur SPACE devant un Tas de rebut pour prendre une **Pique**.
 
-Appuyez sur SPACE devant un crochet pour prendre une Pique de crochet.
+Appuyez sur SPACE devant un crochet pour prendre une **Pique de crochet**.
 
-Vous prenez automatiquement une Pique de crochet quand vous accrochez un survivant.
+Le Slasher prend automatiquement une **Pique de crochet** quand il accroche un survivant.
 
 ### MAL OMNIPRÉSENT
 
-Appuyer sur L CTRL pour entrer en Mal omniprésent, ce qui recharge tous les crochets et tous les Tas de rebut.
+Appuyer sur L CTRL pour entrer en **Mal omniprésent**, ce qui **recharge** tous les crochets et tous les Tas de rebut.
 
 En étant en Mal omniprésent :
-- The Slasher gagne Indétectable.
-- Vitesse de mouvement augmente à 7 m/s.
-- The Slasher est invisible aux yeux des survivants.
+- The Slasher gagne **Indétectable**.
+- Vitesse de mouvement augmente à **7 m/s**.
+- The Slasher est **invisible** aux yeux des survivants.
 - The Slasher ne peut pas voir les survivants.
 - The Slasher vois la position des survivants qui ne sont pas accroupis.
 - The Slasher ne peut pas blesser les survivants.
-- The Slasher accède à Sursaut de peur.
+- The Slasher accède à **Sursaut de peur**.
 
-Mal omniprésent se recharge en 12 secondes.
+Mal omniprésent se recharge en **12** secondes.
 
 ### SURSAUT DE PEUR
 
-En Mal omniprésent et en regardant un point de saut, une palette ou un mur destructible, appuyer sur L CTRL pour effectuer un Sursaut de peur et sortir de Mal omniprésent.
+En Mal omniprésent et en regardant un point de saut, une palette ou un mur destructible, appuyer sur L CTRL pour effectuer un **Sursaut de peur** et sortir de Mal omniprésent.
 
-Si une palette renversée ou un mur destructible est intact, vous détruisez cet élément (action spéciale). Autrement, The Slasher bloque la palette ou le point de saut pendant 4 secondes.
+Si une palette renversée ou un mur destructible est intact, le Slasher **détruit** cet élément (action spéciale). Autrement, le Slasher **bloque** la palette ou le point de saut pendant 4 secondes.
 
-Tout survivant qui n'est pas accroupi dans un rayon de 16 mètres d'un Sursaut de peur hurle et Instinct de tueur le révèle pendant 4 secondes.
+Tout survivant qui n'est pas accroupi dans un rayon de **16** mètres d'un Sursaut de peur **hurle** et **Instinct de tueur** le révèle pendant **4** secondes.
 
-Après avoir effectué un Sursaut de peur, The Slasher gagne 4.54 % de Rapidité pendant 25 secondes.
+Après avoir effectué un Sursaut de peur, The Slasher gagne **4.54 %** de **Hâte** pendant **25** secondes.
 
 ### EMPALEMENT
 
 Les survivants frappés par une Pique de crochet sont empalés.
 
 En étant empalé, un survivant :
-- Se retrouve Brisé.
-- Dévoile l'aura de la Pique au Slasher.
-- Peut être tué s'il est à son second état de crochet.
-- Peut maintenir M1 pour retirer la Pique.
+- Se retrouve **Brisé**.
+- Dévoile l'**aura** de la Pique au Slasher.
+- Peut être **tué** s'il est à son second état de crochet.
+- Peut maintenir M1 pour **retirer** la Pique.
 
-Les survivants frappés par une Pique dans un mur ou une paroi sont
-cloués.
+Les survivants frappés par une Pique dans un mur ou une paroi sont **cloués**.
 
 En étant cloué, un survivant :
-- Est empalé.
+- Est **empalé**.
 - Ne peut pas bouger.
-- Peut être sauvé par un autre survivant.
+- Peut être **sauvé** par un autre survivant.
 
 *** 
 
-## The Judgment
+## Le Jugement
 
 <img width="400" height="500" alt="image" src="https://github.com/user-attachments/assets/4123496f-813f-4cde-8ac1-cd4d95701f91" />
 
@@ -2115,62 +2110,64 @@ Taille : Grand
 Pouvoir : 
 ### LUMIÈRE DIVINE
 
-Maintenir M2 pour appeler et contrôler une colonne de Lumière divine pendant 3 secondes au maximum, et pour la guider vers les survivants. Elle ne blesse pas les survivants pendant ce temps.
+Maintenir M2 pour appeler et contrôler une colonne de **Lumière divine** pendant **3** secondes au maximum, et pour la guider vers les survivants. Elle ne blesse pas les survivants pendant ce temps.
 
-Pendant que The Judgment guide Lumière divine, appuyer sur M1 pour la lancer en avant, ce qui après un bref délai blessera tout survivant frappé et lui infligera Hérésie.
+Pendant que le Jugement guide **Lumière divine**, appuyer sur M1 la lance en avant, ce qui après un bref délai blessera tout survivant frappé et lui infligera **Hérésie**.
 
-Plus la Lumière divine est contrôlée longtemps :
+Plus la **Lumière divine** est contrôlée longtemps :
 - Plus le délai non létal est court.
 - Plus la durée de lancer est courte.
 
-Le temps de recharge de Lumière divine est de 6 secondes.
+Le temps de recharge de **Lumière divine** est de **6** secondes.
 
 ### ZÈLE
 
-Appuyer sur L CTRL pour envoyer en Exil un Hérétique terrassé, et lui donner un état de crochet. Si ce survivant en était à son second état de crochet, il est tué instantanément.
+Appuyer sur L CTRL pour envoyer en **Exil** un **Hérétique** terrassé, et lui donner un état de crochet. Si ce survivant en était à son second état de crochet, il est tué instantanément.
 
-Lorsque The Judgment envoie un Hérétique en Exil :
-- The Judgment gagne Zèle pendant 60 secondes.
-- The Judgment gagne Instinct de tueur pendant 3 secondes sur tous les survivants Hérétiques dont l'Hérésie n'est pas en train de se dissiper.
-- Les deux autels les plus proches du Jugement s'activent.
+Lorsque Le Jugement envoie un **Hérétique** en **Exil** :
+- Le Jugement gagne **Zèle** pendant **60** secondes.
+- Le Jugement gagne **Instinct de tueur** pendant **3** secondes sur tous les survivants **Hérétiques** dont l'**Hérésie** n'est pas en train de se dissiper.
+- Les deux **autels** les plus proches du Jugement s'activent.
 
 Pendant Zèle :
-- La taille de Lumière divine augmente de 10 %.
-- La durée de lancer de Lumière divine augmente de 50 %.
-- La recharge de Lumière divine est réduite de 20 %.
-- The Judgment maintiens le contrôle de Lumière divine pendant 0.8 secondes après l'avoir lancée.
+- La taille de **Lumière divine** augmente de **10** %.
+- La durée de lancer de **Lumière divine** augmente de **50** %.
+- La recharge de **Lumière divine** est réduite de **20** %.
+- Le Jugement maintiens le contrôle de **Lumière divine** pendant **0.8** secondes après l'avoir lancée.
 
 ### EXIL
 
-L'Exil fonctionne comme un crochet. En se retrouvant en Exil, les survivants reçoivent un Pendentif du chercheur (objet).
+L'**Exil** fonctionne comme un crochet. En se retrouvant en **Exil**, les survivants reçoivent un **Pendentif du chercheur** (objet spécial).
 
-L'Exil est rempli de dangereuses Graines du châtiment (pililers de lumières qui tombent aléatoirement dans la zone d'exil) qui réduisent le compteur de sacrifice d'un survivant de 1 seconde quand il est touché.
+L'**Exil** est rempli de dangereuses **Graines du châtiment** (piliers de lumières qui tombent aléatoirement dans la zone d'exil) qui réduisent le compteur de sacrifice d'un survivant de **1** seconde quand il est touché.
 
-L'Exil est aussi rempli d'Âmes exilées utiles. Les survivants peuvent maintenir M2 pour braquer leur Pendentif du chercheur sur les Âmes exilées afin de les recueillir.
+L'**Exil** est aussi rempli d'**Âmes exilées** utiles. Les survivants peuvent maintenir M2 pour braquer leur **Pendentif du chercheur** sur les **Âmes exilées** afin de les recueillir.
 
-Pour chaque Âme exilée recueillie après avoir quitté l'Exil, les survivants gagnent :
-- 0.5 seconde supplémentaire de 10 % de Rapidité.
-- 0.5 seconde supplémentaire d'Endurance.
-- 0.5 seconde supplémentaire d'Insaisissable.
+Pour chaque **Âme exilée** recueillie après avoir quitté l'*Exil**, les survivants gagnent :
+- **0.5** seconde supplémentaire de **10** % de Rapidité.
+- **0.5** seconde supplémentaire d'Endurance.
+- **0.5** seconde supplémentaire d'Insaisissable.
 
-Les Âmes exilées n'accordent plus de protections supplémentaires quand tous les generateurs sont achevés.
+Les **Âmes exilées** n'accordent plus de protections supplémentaires quand tous les générateurs sont achevés.
 
-Les survivants qui ne sont pas en Exil peuvent maintenir M1 à un Autel du Jugement actif pour sauver un survivant de l'Exil.
+Les survivants qui ne sont pas en **Exil** peuvent maintenir M1 à un **Autel du Jugement** actif pour sauver un survivant de l'**Exil**.
 
 ### HÉRÉSIE / AUTELS DU JUGEMENT
 
-7 Autels du Jugement apparaissent dans toute la carte.
+**7 Autels du Jugement** apparaissent dans toute la carte.
 
-Les survivants subissent Hérésie lorsqu'ils sont frappés par la Lumière divine ou lorsqu'ils narguent le Jugement. Les survivants narguent le Jugement lorsqu'ils :
-- S'accroupissent 3 fois ou plus dans un rayon de 10 mètres.
-- Font des gestes 3 fois ou plus dans un rayon de 10 mètres.
-- Se tiennent dans le seuil de la sortie pendant 45 secondes.
+Les survivants subissent **Hérésie** lorsqu'ils sont frappés par la **Lumière divine** ou lorsqu'ils narguent le Jugement. Les survivants narguent le Jugement lorsqu'ils :
+- S'accroupissent **3** fois ou plus dans un rayon de **10** mètres.
+- Font des gestes **3** fois ou plus dans un rayon de **10** mètres.
+- Se tiennent dans le seuil de la sortie pendant **45** secondes.
 
-Les survivants qui subissent Hérésie quand le Jugement se trouve dans un rayon de 32 mètres de la porte de sortie ne peuvent pas quitter l'épreuve pendant 8 secondes.
+Les survivants qui subissent **Hérésie** quand le Jugement se trouve dans un rayon de **32** mètres de la porte de sortie ne peuvent pas quitter l'épreuve pendant **8** secondes.
 
-Les Hérétiques peuvent maintenir M1 à n'importe quel autel pendant 5 secondes pour commencer à réduire leur Hérésie sur une durée de 30 secondes.
+Les **Hérétiques** souffrent de tests d'habileté spéciaux quand ils réparent les générateurs. Rater la zone des tests d'habileté excellents fait régresser le générateur.
 
-Les survivants qui ne sont pas en Exil peuvent maintenir M1 à un Autel du Jugement actif pour sauver un survivant de l'Exil.
+Les **Hérétiques** peuvent maintenir M1 à n'importe quel **autel** pendant **5** secondes pour commencer à réduire leur **Hérésie** sur une durée de **30** secondes.
+
+Les survivants qui ne sont pas en **Exil** peuvent maintenir M1 à un **Autel du Jugement** actif pour sauver un survivant de l'**Exil**.
 
 *** 
 
