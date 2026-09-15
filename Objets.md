@@ -1,10 +1,10 @@
-Les items sont des éléments a débloquer sur la toile ou dans la partie a travers des coffres, Ils peuvent servir a faciliter les survivants.
+Les items sont des éléments a débloquer sur la **toile** ou dans la partie a travers des **coffres**, Ils peuvent servir a faciliter les survivants.
 
-Chaque items possède un nombre de charge limité qui diminue a raison d'une charge par seconde, une fois ses charges épuisées, l'item devient inutilisable mais reste toute fois dans la main. le joueur peut décider de le poser par terre si il décide de s'en débarrasser, mais s'il décide de le garder malgré qu'il n'y a plus de charge et qu'il arrive a s'en sortir alors l'objet retrouve toutes ses charges pour la prochaine game.
+Chaque items possède un nombre de **charge limité** qui diminue a raison d'une charge par seconde, une fois ses charges épuisées, l'item devient **inutilisable** mais reste toute fois dans la main. le joueur peut décider de le poser par terre si il décide de s'en débarrasser, mais s'il décide de le garder malgré qu'il n'y a plus de charge et qu'il arrive a s'en sortir alors l'objet **retrouve toutes ses charges pour la prochaine partie**.
 
 ## Rareté
 
-Les items ont un système de rareté ;
+Les items ont un système de **rareté**;
 - Brun : commun, les objets de base.
 - Vert : insolite, ce sont les objet de base, légèrement meilleur que les communs.
 - Bleu : rares, elles apportent un bonus notable.
@@ -19,13 +19,13 @@ Plus la rareté est meilleur plus les caractéristique sont meilleurs
 
 - Augmente la vitesse de réparation
 - Réduit la taille des skillcheks
-- Permet l'action saboter
+- Permet de **débloquer** l'action saboter
 
 <img width="400" height="300" alt="image" src="https://github.com/user-attachments/assets/19fcca45-6f80-4631-b265-bbf1f8437a19" />
 
 ### Lampe torche 
 
-Permet d'aveugler le tueur en le visant le visage. Quand le tueur porte un survivant si le survivant arrive a aveugler le tueur alors il lâchera le survivant porté et pourra s'enfuir.
+Permet **d'aveugler** le tueur en le visant le visage. Quand le tueur porte un survivant si le survivant arrive a aveugler le tueur alors il lâchera le survivant porté et pourra s'enfuir.
 
 <img width="500" height="300" alt="image" src="https://github.com/user-attachments/assets/eaf70bb4-670d-494c-8e8f-85ecb86af7f3" />
 
@@ -41,7 +41,7 @@ Se débloque seulement a partir de la rareté insolite.
 
 ### Ampoule de brouillard
 
-Libère du brouillard, à l'intérieur du brouillard les survivants ne font aucun gémissement de douleur et ne laisse aucune traces de sang et les auras sont annulés.
+Libère du brouillard, à l'intérieur du brouillard les survivants ne font **aucun gémissement de douleur** et **ne laisse aucune traces de sang** et **les auras sont annulés**.
 
 L'ampoule contient 4 charges et se recharge en 70 secondes.
 
@@ -49,8 +49,8 @@ L'ampoule contient 4 charges et se recharge en 70 secondes.
 
 ### Carte 
 
-Permet de voir les auras des palettes et fenêtres autour du joueur en utilisant la touche utiliser l'objet.
-en appuyant sur le bouton d'interaction secondaire la carte génère un faisceau lumineux que seule les survivants peuvent voir et révèle les gé
+Permet de voir les **auras** des palettes et fenêtres autour du joueur en utilisant la touche utiliser l'objet.
+en appuyant sur le bouton d'interaction secondaire la carte génère un faisceau lumineux que seule les survivants peuvent voir et révèle les générateurs.
 
 Permet de savoir les emplacements des générateurs
 
@@ -66,7 +66,7 @@ La clé permet de savoir la position des joueurs et si la trappe est fermé elle
 ### Kit de soins
 
 - Augmente la vitesse a laquelle on soigne ses alliées
-- Permet de débloquer l'action soin personnel
+- Permet de **débloquer** l'action soin personnel
 - Diminue la vitesse et l'efficacité lorsque le survivant se soigne tout seul 
 
 <img width="500" height="300" alt="image" src="https://github.com/user-attachments/assets/69692b81-fafd-4d07-9d3a-b5621481bb80" />
