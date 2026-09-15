@@ -3,6 +3,7 @@
 Les survivants sont (actuellement) au nombre de 53 dans le jeu. 
 
 Les survivants sont tous en caméra à la **3<sup>ème</sup>** personne, possèdent **4** emplacements de compétences, et ont chacun un set de **3** compétences personnelles.
+
 <img width="250" height="150" alt="image" src="https://github.com/user-attachments/assets/f27d8da0-f8d8-45dc-bcec-2e52e847dc74" />
 <img width="250" height="150" alt="image" src="https://github.com/user-attachments/assets/bbea6d07-b4b6-4377-8df7-b06e3f5047f3" />
 
