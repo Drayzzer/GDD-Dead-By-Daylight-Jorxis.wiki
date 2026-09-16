@@ -143,7 +143,7 @@ Si survivant et tueur trouvent la trappe, le premier qui interagis avec aura la 
 
 ## Aura 
 
-Certains effets débloquent le potentiel de **repérage d'aura**. Les auras sont visible au travers des obstacles et sur de longues distance. La capacité à  voir les auras est très pratique pour localiser, les ennemis et les objets.
+Certains effets débloquent le potentiel de **[repérage d'aura](https://github.com/Drayzzer/GDD-Dead-By-Daylight-Jorxis/wiki/Etats-sp%C3%A9ciaux#vision)**. Les auras sont visible au travers des obstacles et sur de longues distance. La capacité à  voir les auras est très pratique pour localiser les autres joueurs et les objets.
 
 <img width="500" height="300" alt="image" src="https://github.com/user-attachments/assets/d043718e-cee9-456d-b6fe-20f7460f22c5" />
 
@@ -166,7 +166,7 @@ Dans dead by daylight il y a **3** sortes d'obstacles
 
 ### Palettte
 
-- Palettes en bois : Obstacle que le joueur peut faire tomber (provoque du bruit). Si un survivant fait tomber une Palette sur le tueur, il sera **étourdit** pendant **2** secondes, ce qui réduit grandement son champ de vision et le ralentis. 
+- Palettes en bois : Obstacle que le joueur peut faire tomber (provoque du bruit). Si un survivant fait tomber une Palette sur le tueur, il sera **étourdi** pendant **2** secondes, ce qui réduit grandement son champ de vision et le ralentis. 
 
 <img width="500" height="300" alt="image" src="https://github.com/user-attachments/assets/63f67652-9084-45f7-a0bb-9d1e3390da22" /><br>
 
@@ -225,11 +225,13 @@ Des totems passifs sont générés **aléatoirement** sur la carte en début de 
 
 ### Totems ensorcelé 
 
-Certaines compétences du tueur sont retranscrites a travers les **Totems ensorcelés** et peuvent s'activer soit depuis le **début** de partie, soit suite à une **action** nécessaire a l'invocation du totem ensorcelé. Les survivants peuvent le **détruire** ce qui rapporte plus de points de sang et **annule** la compétence du tueur.
+Certaines compétences du tueur sont retranscrites a travers les **Totems ensorcelés** et peuvent s'activer soit depuis le **début** de partie, soit suite à une **action** nécessaire a l'invocation du totem ensorcelé. Les survivants peuvent le **détruire** ce qui rapporte plus de points de sang et **annule** la compétence du tueur.\
+Les **totems ensorcelés** sont indiqués au survivant par un [icône](https://github.com/Drayzzer/GDD-Dead-By-Daylight-Jorxis/wiki/Etats-sp%C3%A9ciaux#maudit) lorsqu'ils subissent leur effet.
 
 ### Totems de bénédictions 
 
-Il y a certaines compétences des survivants qui peuvent s'activer en bénissant un totem(interaction spéciale), ce qui active toutes leurs compétences de bénédictions.
+Il y a certaines compétences des survivants qui peuvent s'activer en bénissant un totem(interaction spéciale), ce qui active toutes leurs compétences de bénédictions.\
+
 
 <img width="500" height="250" alt="image" src="https://github.com/user-attachments/assets/6e6ea5b4-a972-4472-b6d2-c815231d4126" /><br>
 
