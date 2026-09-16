@@ -2146,7 +2146,7 @@ L'**Exil** est aussi rempli d'**Âmes exilées** utiles. Les survivants peuvent 
 Pour chaque **Âme exilée** recueillie après avoir quitté l'*Exil**, les survivants gagnent :
 - **0.5** seconde supplémentaire de **10** % de [Rapidité](https://github.com/Drayzzer/GDD-Dead-By-Daylight-Jorxis/wiki/Etats-sp%C3%A9ciaux#rapidit%C3%A9).
 - **0.5** seconde supplémentaire d'[Endurance](https://github.com/Drayzzer/GDD-Dead-By-Daylight-Jorxis/wiki/Etats-sp%C3%A9ciaux#endurance).
-- **0.5** seconde supplémentaire d'Insaisissable.
+- **0.5** seconde supplémentaire d'[Insaisissable](https://github.com/Drayzzer/GDD-Dead-By-Daylight-Jorxis/wiki/Etats-sp%C3%A9ciaux#insaisissable).
 
 Les **Âmes exilées** n'accordent plus de protections supplémentaires quand tous les générateurs sont achevés.
 
