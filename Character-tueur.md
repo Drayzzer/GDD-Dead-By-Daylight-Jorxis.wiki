@@ -24,7 +24,7 @@ Appuyer sur ESPACE permet de **ramasser** un piège. Le Piégeur peut en transpo
 
 Marcher dans son piège l'**étourdit** brièvement.
 
-Maintenir M2 permet de **poser** ou **réarmer** un piège désactivé. Poser un piège confère **7,5** % de **Hâte** pendant **5** secondes.
+Maintenir M2 permet de **poser** ou **réarmer** un piège désactivé. Poser un piège confère **7,5** % de [Rapidité](https://github.com/Drayzzer/GDD-Dead-By-Daylight-Jorxis/wiki/Etats-sp%C3%A9ciaux#rapidit%C3%A9) pendant **5** secondes.
 
 Les Survivants pris dans un **piège** subissent des **dégâts** et sont **immobilisés**. Ils peuvent maintenir M1 pour se **libérer**.
 
@@ -485,7 +485,7 @@ Le tonique explose dans un nuage de **gaz violet** à l'impact. Les survivants p
 
 ### BOUTEILLE ANTIDOTE
 
-L'Antidote explose en un nuage de **gaz blanc** à l'impact. Au bout d'une seconde, le gaz vire au **jaune**. Tant qu'il est jaune, toute personne présente dans le nuage bénéficie d'un bonus de **12 %** de **Hâte**, qui persiste pendant **6** secondes.
+L'Antidote explose en un nuage de **gaz blanc** à l'impact. Au bout d'une seconde, le gaz vire au **jaune**. Tant qu'il est jaune, toute personne présente dans le nuage bénéficie d'un bonus de **12 %** de [Rapidité](https://github.com/Drayzzer/GDD-Dead-By-Daylight-Jorxis/wiki/Etats-sp%C3%A9ciaux#rapidit%C3%A9), qui persiste pendant **6** secondes.
 
 *** 
 
@@ -1383,7 +1383,7 @@ Lorsque le Chevalier se trouve à moins de **8** mètres d'un Garde en train de 
 
 Les Gardes déploient un Étendard au début d'une Traque. Il s'active **5** secondes après sa création.
 
-Un Survivant traqué peut **toucher** l'Étendard actif du Garde pour mettre **fin** à la **Traque**, bénéficiant alors de **50** % de **Hâte** et de l'effet **Endurance** pendant **3** secondes.
+Un Survivant traqué peut **toucher** l'Étendard actif du Garde pour mettre **fin** à la **Traque**, bénéficiant alors de **50** % de [Rapidité](https://github.com/Drayzzer/GDD-Dead-By-Daylight-Jorxis/wiki/Etats-sp%C3%A9ciaux#rapidit%C3%A9) et de l'effet **Endurance** pendant **3** secondes.
 
 Lorsqu'il est traqué, le Survivant peut s'approcher de **palettes** renversées ou de **fenêtres** à proximité pour **distraire** le Garde, le forçant à **inspecter** d'abord la palette ou la fenêtre avant de **reprendre** la Traque.
 
@@ -1410,7 +1410,7 @@ Appuyer sur M2 **déploie** un drone.
 
 Les drones effectuent un **balayage** autour d'eux à l'aide d'un **faisceau de détection**. Les survivants détectés reçoivent un effet de **Verrouillage** et apparaissent brièvement sur le **radar**.
 
-Si un drone détecte un survivant dans les **5** secondes suivant son déploiement ou une modification de sa rotation, la Marchande de Crânes gagne **5** % de **Hâte** pendant **8** secondes.
+Si un drone détecte un survivant dans les **5** secondes suivant son déploiement ou une modification de sa rotation, la Marchande de Crânes gagne **5** % de [Rapidité](https://github.com/Drayzzer/GDD-Dead-By-Daylight-Jorxis/wiki/Etats-sp%C3%A9ciaux#rapidit%C3%A9) pendant **8** secondes.
 
 Le déploiement d'un drone a un temps de recharge de **7** secondes.
 
@@ -1747,7 +1747,7 @@ En Forme de loup :
 - Les flaques de sang sont **très** visibles.
 - Vous avez accès au **Bond**.
 
-Les Orbes odorants peuvent être récupérés pour obtenir Hâte **4.35** % pendant **2.5** s et réduire de **20** % le temps de recharge de Bond.
+Les Orbes odorants peuvent être récupérés pour obtenir [Rapidité](https://github.com/Drayzzer/GDD-Dead-By-Daylight-Jorxis/wiki/Etats-sp%C3%A9ciaux#rapidit%C3%A9) **4.35** % pendant **2.5** s et réduire de **20** % le temps de recharge de Bond.
 
 Maintenir M2 pour effectuer un **Bond**, en projetant The Dark Lord **deux** fois rapidement vers l'avant sur une distance de **6** m et en infligeant des **dégâts** aux survivants. Si le tueur percute une palette ou un mur destructible avec un Bond, celui-ci est automatiquement **détruit** (action spéciale).
 
@@ -2076,7 +2076,7 @@ Si une palette renversée ou un mur destructible est intact, le Slasher **détru
 
 Tout survivant qui n'est pas accroupi dans un rayon de **16** mètres d'un Sursaut de peur **hurle** et **Instinct de tueur** le révèle pendant **4** secondes.
 
-Après avoir effectué un Sursaut de peur, The Slasher gagne **4.54 %** de **Hâte** pendant **25** secondes.
+Après avoir effectué un Sursaut de peur, The Slasher gagne **4.54 %** de [Rapidité](https://github.com/Drayzzer/GDD-Dead-By-Daylight-Jorxis/wiki/Etats-sp%C3%A9ciaux#rapidit%C3%A9) pendant **25** secondes.
 
 ### EMPALEMENT
 
@@ -2144,7 +2144,7 @@ L'**Exil** est rempli de dangereuses **Graines du châtiment** (piliers de lumi�
 L'**Exil** est aussi rempli d'**Âmes exilées** utiles. Les survivants peuvent maintenir M2 pour braquer leur **Pendentif du chercheur** sur les **Âmes exilées** afin de les recueillir.
 
 Pour chaque **Âme exilée** recueillie après avoir quitté l'*Exil**, les survivants gagnent :
-- **0.5** seconde supplémentaire de **10** % de Rapidité.
+- **0.5** seconde supplémentaire de **10** % de [Rapidité](https://github.com/Drayzzer/GDD-Dead-By-Daylight-Jorxis/wiki/Etats-sp%C3%A9ciaux#rapidit%C3%A9).
 - **0.5** seconde supplémentaire d'Endurance.
 - **0.5** seconde supplémentaire d'Insaisissable.
 
