@@ -664,7 +664,7 @@ Frapper un Survivant **réinitialise** sa progression de traque.
 
 Lorsqu'un Survivant a atteint le maximum de progression de Traque, il devient **Marqué** pendant **60** secondes.
 
-Tant qu'il est Marqué, le Survivant est **Vulnérable** et ne peut pas **révéler** la position de Ghost Face.
+Tant qu'il est Marqué, le Survivant est [à découvert](https://github.com/Drayzzer/GDD-Dead-By-Daylight-Jorxis/wiki/Etats-sp%C3%A9ciaux#a-d%C3%A9couvert) et ne peut pas **révéler** la position de Ghost Face.
 
 Si des Survivants observent Ghost Face pendant **1,5** seconde, l'effet Linceul nocturne prend **fin**.
 
