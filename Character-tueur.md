@@ -1383,7 +1383,7 @@ Lorsque le Chevalier se trouve à moins de **8** mètres d'un Garde en train de 
 
 Les Gardes déploient un Étendard au début d'une Traque. Il s'active **5** secondes après sa création.
 
-Un Survivant traqué peut **toucher** l'Étendard actif du Garde pour mettre **fin** à la **Traque**, bénéficiant alors de **50** % de [Rapidité](https://github.com/Drayzzer/GDD-Dead-By-Daylight-Jorxis/wiki/Etats-sp%C3%A9ciaux#rapidit%C3%A9) et de l'effet **Endurance** pendant **3** secondes.
+Un Survivant traqué peut **toucher** l'Étendard actif du Garde pour mettre **fin** à la **Traque**, bénéficiant alors de **50** % de [Rapidité](https://github.com/Drayzzer/GDD-Dead-By-Daylight-Jorxis/wiki/Etats-sp%C3%A9ciaux#rapidit%C3%A9) et de l'effet [Endurance](https://github.com/Drayzzer/GDD-Dead-By-Daylight-Jorxis/wiki/Etats-sp%C3%A9ciaux#endurance) pendant **3** secondes.
 
 Lorsqu'il est traqué, le Survivant peut s'approcher de **palettes** renversées ou de **fenêtres** à proximité pour **distraire** le Garde, le forçant à **inspecter** d'abord la palette ou la fenêtre avant de **reprendre** la Traque.
 
@@ -2145,7 +2145,7 @@ L'**Exil** est aussi rempli d'**Âmes exilées** utiles. Les survivants peuvent 
 
 Pour chaque **Âme exilée** recueillie après avoir quitté l'*Exil**, les survivants gagnent :
 - **0.5** seconde supplémentaire de **10** % de [Rapidité](https://github.com/Drayzzer/GDD-Dead-By-Daylight-Jorxis/wiki/Etats-sp%C3%A9ciaux#rapidit%C3%A9).
-- **0.5** seconde supplémentaire d'Endurance.
+- **0.5** seconde supplémentaire d'[Endurance](https://github.com/Drayzzer/GDD-Dead-By-Daylight-Jorxis/wiki/Etats-sp%C3%A9ciaux#endurance).
 - **0.5** seconde supplémentaire d'Insaisissable.
 
 Les **Âmes exilées** n'accordent plus de protections supplémentaires quand tous les générateurs sont achevés.
