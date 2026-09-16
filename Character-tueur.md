@@ -790,7 +790,7 @@ Appuyer sur Ctrl gauche pour **recharger** la harponneuse.
 
 Un Survivant peut se déplacer légèrement lorsqu'il est touché par le harpon et tenter de **se libérer** en exerçant une tension sur la chaîne. La chaîne est mise sous tension lorsqu'elle entre en **contact avec l'environnement**.
 
-Si la chaîne reste sous tension assez longtemps, elle finit par **rompre**, libérant le Survivant tout en lui infligeant des **dégâts** et l'effet **Blessure profonde**. La rupture de la chaîne ne met **pas** le Survivant **à terre**.
+Si la chaîne reste sous tension assez longtemps, elle finit par **rompre**, libérant le Survivant tout en lui infligeant des **dégâts** et l'effet [Blessure profonde](https://github.com/Drayzzer/GDD-Dead-By-Daylight-Jorxis/wiki/Etats-sp%C3%A9ciaux#blessure-profonde). La rupture de la chaîne ne met **pas** le Survivant **à terre**.
 
 Le Lance-Mort est **étourdi** pendant un **court instant** lorsque la chaîne **rompt**.
 
@@ -1365,7 +1365,7 @@ Chaque Garde à des statistiques uniques :
   - Temps de **recharge** : **24** s.
 -L'**Assassin** :
   - **Traque** plus rapidement.
-  - Applique l'effet **Blessure profonde**.
+  - Applique l'effet [Blessure profonde](https://github.com/Drayzzer/GDD-Dead-By-Daylight-Jorxis/wiki/Etats-sp%C3%A9ciaux#blessure-profonde).
   - Durée de **traque** : **12** s.
   - Temps de **recharge** : **30** s.
 
@@ -1813,7 +1813,7 @@ Pendant **Cherche** :
 - **Flair de molosse** est appliqué aux survivants près du chien.
 - La **vitesse** de mouvement augmente de **6** m/s tout en **suivant** le chien.
 
-Les survivants avec Flair de molosse souffrent de **Blessure profonde** quand ils sont blessés, et leurs Gémissements de douleur et leurs Flaques de sang **augmentent** quand ils sont terrassés.
+Les survivants avec Flair de molosse souffrent de [Blessure profonde](https://github.com/Drayzzer/GDD-Dead-By-Daylight-Jorxis/wiki/Etats-sp%C3%A9ciaux#blessure-profonde) quand ils sont blessés, et leurs Gémissements de douleur et leurs Flaques de sang **augmentent** quand ils sont terrassés.
 
 *** 
 
@@ -1848,7 +1848,7 @@ Utiliser le second Saut sur un survivant effectue une **Attaque-attrape**.
 
 Les survivants **frappés** par une Attaque-attrape :
 - Sont **blessés**.
-- Subissent **Blessure profonde**.
+- Subissent [Blessure profonde](https://github.com/Drayzzer/GDD-Dead-By-Daylight-Jorxis/wiki/Etats-sp%C3%A9ciaux#blessure-profonde).
 - Reçoivent la **Marque du Kagune**.
 
 La Goule entre en Mode **Enragé** après avoir effectué une Attaque-attrape.
