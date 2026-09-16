@@ -54,7 +54,7 @@ Le Spectre commence la partie en état d'Invisibilité.
 **Maintenir** le bouton d'action secondaire (M2) permet de **basculer** entre **Camouflage** et **Réapparition**.
 
 Sous l'effet de **camouflage** :
-- Le Spectre bénéficie de l'effet Indétectable.
+- Le Spectre bénéficie de l'effet [Indétectable](https://github.com/Drayzzer/GDD-Dead-By-Daylight-Jorxis/wiki/Etats-sp%C3%A9ciaux#ind%C3%A9tectable).
 - Vitesse de **déplacement** augmentée à **6 m/s**.
 - **Impossible** de **blesser** les Survivants.
 - **Invisible** pour les Survivants situés à **plus** de **20 m**.
@@ -183,7 +183,7 @@ Appuyer sur Ctrl gauche fait **basculer** entre le mode **Traque** et le mode **
 
 En mode **Traque** :
 - **Vitesse** de déplacement réduite à **4,2 m/s**.
-- Obtention de l'effet **Indétectable**.
+- Obtention de l'effet [Indétectable](https://github.com/Drayzzer/GDD-Dead-By-Daylight-Jorxis/wiki/Etats-sp%C3%A9ciaux#ind%C3%A9tectable).
 - Accès à la capacité **Traquer**.
 
 En mode Poursuite :
@@ -428,7 +428,7 @@ Pouvoir :
 ### EMBUSCADE
 
 Appuyer sur Ctrl gauche permet à Le Cochon de s'**accroupir** :
-- Le Cochon deviens **indétectable**.
+- Le Cochon deviens [Indétectable](https://github.com/Drayzzer/GDD-Dead-By-Daylight-Jorxis/wiki/Etats-sp%C3%A9ciaux#ind%C3%A9tectable).
 - La **vitesse** de déplacement du Cochon passe à **4 m/s**.
 - Le Cochon accède à l'**attaque en embuscade**.
 
@@ -505,7 +505,7 @@ Pouvoir :
 Maintenir le bouton d'action secondaire (M2) lance la Marche en p^hase et laisse une **enveloppe** derrière l'Esprit.
 
 Pendant le Déplacement spectral, l'Esprit : 
-- Obtient l'effet **Indétectable**.
+- Obtient l'effet [Indétectable](https://github.com/Drayzzer/GDD-Dead-By-Daylight-Jorxis/wiki/Etats-sp%C3%A9ciaux#ind%C3%A9tectable).
 - Ne peut pas **blesser** les Survivants.
 - Augmente la **vitesse** de déplacement à **7 m/s**.
 - Devient **invisible** pour les Survivants.
@@ -643,7 +643,7 @@ Pouvoir :
 ### LINCEUL NOCTURNE
 
 Appuyer sur le bouton d'action secondaire (M2) active **Linceul nocturne** :
-- Ghost Face deviens **indétectable**.
+- Ghost Face deviens [Indétectable](https://github.com/Drayzzer/GDD-Dead-By-Daylight-Jorxis/wiki/Etats-sp%C3%A9ciaux#ind%C3%A9tectable).
 - Ghost Face accède à la capacité **Traque**.
 
 **Attaquer** ou être **révélé** par des Survivants met **fin** à Linceul nocturne.
@@ -699,7 +699,7 @@ Maintenir la touche Ctrl gauche permet de **placer** un **portail désactivé**.
 
 Lorsque Le Démogorgon se trouve sur un **portail** et qu'il regarde vers un autre **portail**, maintenir la touche Ctrl gauche permet de **voyager** de l'un à l'autre. Cette action **active** les deux **portails**, les rendant **visibles** pour les Survivants.
 
-Le Démogorgon bénéficie de l'effet **Indétectable** pendant **12** s après être sorti d'un portail.
+Le Démogorgon bénéficie de l'effet [Indétectable](https://github.com/Drayzzer/GDD-Dead-By-Daylight-Jorxis/wiki/Etats-sp%C3%A9ciaux#ind%C3%A9tectable) pendant **12** s après être sorti d'un portail.
 
 Les Survivants se trouvant à moins de **4** m d'un portail actif subissent l'effet **Inconscient**.
 
@@ -897,7 +897,7 @@ En contrôlant **Victor** :
 - Vitesse de déplacement augmentée à **6 m/s**.
 - Accès à la capacité **Bond**.
 - Portée de la **Berceuse** : **18** m.
-- Statut **Indétectable**.
+- Statut [Indétectable](https://github.com/Drayzzer/GDD-Dead-By-Daylight-Jorxis/wiki/Etats-sp%C3%A9ciaux#ind%C3%A9tectable).
 - **Impossible** de voir les marques d'**éraflure**.
 - **Impossible** de voir les **auras**.
 
@@ -1184,7 +1184,7 @@ Pouvoir :
 Maintenir M2 pour vous **matérialiser** et vous **dématérialiser** à volonté.
 
 En état de **dématérialisation** :
-- Obtient l'effet **Indétectable**.
+- Obtient l'effet [Indétectable](https://github.com/Drayzzer/GDD-Dead-By-Daylight-Jorxis/wiki/Etats-sp%C3%A9ciaux#ind%C3%A9tectable).
 - Ne peut **pas blesser** les Survivants.
 - Ne peut **pas** être **étourdie**.
 - **Invisible** pour les Survivants situés à **plus** de **24** m.
@@ -1266,7 +1266,7 @@ La jauge de la **Nuit tombante** se remplit passivement au fil du temps ; ce pro
 La Nuit tombante s'active une fois la jauge pleine, plongeant la **carte** dans l'**obscurité**.
 
 Pendant la **Nuit tombante** :
-- Le Dragage obtenez le statut **Indétectable**.
+- Le Dragage obtenez le statut [Indétectable](https://github.com/Drayzzer/GDD-Dead-By-Daylight-Jorxis/wiki/Etats-sp%C3%A9ciaux#ind%C3%A9tectable).
 - La capacité **Obscurité** a un temps de recharge de **4** secondes.
 - La **vitesse** de déplacement entre les **casiers** est portée à **38 m/s**.
 - Les Survivants déclenchent l'**Instinct du tueur** lorsqu'ils se trouvent à moins de 16 mètres d'un casier contenant Le Dragage.
@@ -1418,7 +1418,7 @@ Le déploiement d'un drone a un temps de recharge de **7** secondes.
 
 Maintenir la touche Ctrl gauche pour utiliser le radar et **repérer** les Survivants récemment **scannés** ou ceux équipés d'un **piège à griffes**.
 
-En consultant le radar, appuyer sur le bouton droit de la souris (M2) **rappelle** les drones. Après avoir rappelé un drone, vous bénéficiez de l'effet **Indétectable** pendant **8** secondes.
+En consultant le radar, appuyer sur le bouton droit de la souris (M2) **rappelle** les drones. Après avoir rappelé un drone, vous bénéficiez de l'effet [Indétectable](https://github.com/Drayzzer/GDD-Dead-By-Daylight-Jorxis/wiki/Etats-sp%C3%A9ciaux#ind%C3%A9tectable) pendant **8** secondes.
 
 Lors de l'utilisation du radar, appuyez sur le bouton gauche de la souris (M1) pour modifier la **rotation** de la ligne de **balayage** d'un drone.
 
@@ -1464,7 +1464,7 @@ En **regardant** un Biopode :
 - Maintenir le bouton droit de la souris (M2) pour viser et appuyer sur le bouton gauche (M1) pour le **détruire**.
 
 En **observant** à travers un Biopode :
-- La Singularité deviens **Indétectable**.
+- La Singularité deviens [Indétectable](https://github.com/Drayzzer/GDD-Dead-By-Daylight-Jorxis/wiki/Etats-sp%C3%A9ciaux#ind%C3%A9tectable).
 - Regarder un Survivant pour le marquer du **Flux**.
 - Regarder un Survivant marqué du Flux pour vous **téléporter** vers lui.
 - Appuyer sur Ctrl gauche en visant un autre Biopode pour **basculer** vers celui-ci.
@@ -1541,7 +1541,7 @@ Les Stations de contrôle se rechargent en **30** secondes avant qu'une autre to
 ### TUNNELS
 
 En étant dans les **tunnels** :
-- Le Xénomorphe gagne **Indétectable**.
+- Le Xénomorphe gagne [Indétectable](https://github.com/Drayzzer/GDD-Dead-By-Daylight-Jorxis/wiki/Etats-sp%C3%A9ciaux#ind%C3%A9tectable).
 - Sa **vitesse** de mouvement augmente à **18 m/s**.
 - Le Xénomorphe voyez les empreinte de pas des survivants qui marchent ou courent **au-dessus**.
 - La vitesse de charge du Mode Quadrupède **augmente**.
@@ -1583,7 +1583,7 @@ Pouvoir :
 Appuyer sur L CTRL pour entrer en Mode **Hidey-Ho** pendant **14** secondes au maximum.
 
 En étant en Mode **Hidey-Ho** :
-- Le Brave Gars gagne **Indétectable**.
+- Le Brave Gars gagne [Indétectable](https://github.com/Drayzzer/GDD-Dead-By-Daylight-Jorxis/wiki/Etats-sp%C3%A9ciaux#ind%C3%A9tectable).
 - Des **Bruits de pas illusoires** sont créés autour des survivants.
 - Le Brave Gars accède à **Hacher menu**.
 - Les **attaques de base** retirent **50** % de sa durée.
@@ -1759,7 +1759,7 @@ Maintenir L CTRL pour se **métamorphoser**, puis appuyer sur M1 pour prendre la
 
 En Forme de chauve-souris :
 - La **vitesse** de mouvement du Seigneur des ténèbres augmente à **6.5m/s**.
-- Le Seigneur des ténèbres obtiens **Indétectable**.
+- Le Seigneur des ténèbres obtiens [Indétectable](https://github.com/Drayzzer/GDD-Dead-By-Daylight-Jorxis/wiki/Etats-sp%C3%A9ciaux#ind%C3%A9tectable).
 - Le Seigneur des ténèbres ne peux pas voir les flaques de sang.
 - Le Seigneur des ténèbres ne peux pas voir les survivants.
 - Le Seigneur des ténèbres ne peux pas infliger de dégâts aux survivants.
@@ -1906,7 +1906,7 @@ N'importe quel joueur peut interagir avec une Porte de sécurité pour y **entre
 
 Si un survivant utilise une Porte de sécurité ou qu'il se téléporte pendant que l'Animatronique se téléporte, il se fera **capturer**.
 
-Lorsque The Animatronic sort d'une Porte de sécurité, il gagne **Indétectable** pendant **20** secondes.
+Lorsque l'Animatronique sort d'une Porte de sécurité, il gagne [Indétectable](https://github.com/Drayzzer/GDD-Dead-By-Daylight-Jorxis/wiki/Etats-sp%C3%A9ciaux#ind%C3%A9tectable) pendant **20** secondes.
 
 ### CAMÉRA
 
@@ -2001,7 +2001,7 @@ Appuyer sur L CTRL pour entrer dans le **Monde à l'envers** et traverser rapide
 En étant dans le monde à l'envers :
 - The First se déplace **sous** les palettes renversées, les points de saut et les murs destructibles.
 - Vitesse de déplacement augmente à **8 m/s**.
-- The First gagne **Indétectable**.
+- The First gagne [Indétectable](https://github.com/Drayzzer/GDD-Dead-By-Daylight-Jorxis/wiki/Etats-sp%C3%A9ciaux#ind%C3%A9tectable).
 - The First accède à l'**Attaque de l'Undergate**.
 
 Appuyez sur M1 pour sortir du Monde à l'envers et utiliser l'**Attaque de l'Undergate**, ce qui va créer une **vaste zone d'effet** et infliger à tout survivant frappé **2** charges de **Ravageur du monde**. Si Ravageur du monde est activé, les survivants frappés sont **blessés** à la place.
@@ -2058,7 +2058,7 @@ Le Slasher prend automatiquement une **Pique de crochet** quand il accroche un s
 Appuyer sur L CTRL pour entrer en **Mal omniprésent**, ce qui **recharge** tous les crochets et tous les Tas de rebut.
 
 En étant en Mal omniprésent :
-- The Slasher gagne **Indétectable**.
+- The Slasher gagne [Indétectable](https://github.com/Drayzzer/GDD-Dead-By-Daylight-Jorxis/wiki/Etats-sp%C3%A9ciaux#ind%C3%A9tectable).
 - Vitesse de mouvement augmente à **7 m/s**.
 - The Slasher est **invisible** aux yeux des survivants.
 - The Slasher ne peut pas voir les survivants.
