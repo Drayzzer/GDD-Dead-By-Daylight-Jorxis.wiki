@@ -367,7 +367,7 @@ Les survivants **accumulent** de la progression de sommeil au fil du temps. Apr�
 
 Les survivants touchés par une **attaque** de base s'endorment **instantanément**.
 
-Les survivants endormis subissent l'effet **Inconscient** et sont davantage **affectés** par les pouvoirs du Cauchemar.
+Les survivants endormis subissent l'effet [Inconscient](https://github.com/Drayzzer/GDD-Dead-By-Daylight-Jorxis/wiki/Etats-sp%C3%A9ciaux#inconscient) et sont davantage **affectés** par les pouvoirs du Cauchemar.
 
 Les survivants endormis peuvent **se réveiller** en :
 - Échouant un **test d'habileté**.
@@ -701,7 +701,7 @@ Lorsque Le Démogorgon se trouve sur un **portail** et qu'il regarde vers un aut
 
 Le Démogorgon bénéficie de l'effet [Indétectable](https://github.com/Drayzzer/GDD-Dead-By-Daylight-Jorxis/wiki/Etats-sp%C3%A9ciaux#ind%C3%A9tectable) pendant **12** s après être sorti d'un portail.
 
-Les Survivants se trouvant à moins de **4** m d'un portail actif subissent l'effet **Inconscient**.
+Les Survivants se trouvant à moins de **4** m d'un portail actif subissent l'effet [Inconscient](https://github.com/Drayzzer/GDD-Dead-By-Daylight-Jorxis/wiki/Etats-sp%C3%A9ciaux#inconscient).
 
 ### SCELLER LES PORTAILS
 
@@ -925,7 +925,7 @@ Lorsque **Victor** est **vulnérable**, les Survivants peuvent maintenir la touc
 Si **Victor** s'**agrippe** à un Survivant, ce Survivant :
 - Gagne l'état **Incapacité**.
 - Gagne l'état [Brisé](https://github.com/Drayzzer/GDD-Dead-By-Daylight-Jorxis/wiki/Etats-sp%C3%A9ciaux#bris%C3%A9).
-- Gagne l'état **Inconscient**.
+- Gagne l'état [Inconscient](https://github.com/Drayzzer/GDD-Dead-By-Daylight-Jorxis/wiki/Etats-sp%C3%A9ciaux#inconscient).
 - Ne peut **pas** entrer dans les **casiers**.
 - Ne peut **pas s'échapper** par les portes de sortie.
 - Peut maintenir la touche d'attaque (M1) pour **retirer Victor**.
@@ -1100,7 +1100,7 @@ Les Survivants peuvent maintenir M1 pour se **libérer** des Chaînes ou se dép
 
 La Configuration des Lamentations **apparaît aléatoirement** sur la carte. Tant qu'elle n'est pas résolue, le minuteur de la **Chasse aux chaînes** progresse.
 
-Lorsqu'il détient la Configuration des Lamentations, le Survivant subit l'effet **Inconscient** ainsi qu'une **Chasse aux chaînes personnelle**.
+Lorsqu'il détient la Configuration des Lamentations, le Survivant subit l'effet [Inconscient](https://github.com/Drayzzer/GDD-Dead-By-Daylight-Jorxis/wiki/Etats-sp%C3%A9ciaux#inconscient) ainsi qu'une **Chasse aux chaînes personnelle**.
 
 Le Survivant peut maintenir la touche M2 pour **résoudre la Configuration des Lamentations**. Cela mettra **fin** à la **Chasse aux chaînes** et réinitialisera son minuteur. Le Cénobite peut se **téléporter** vers un Survivant pendant que celui-ci résout la **Configuration des Lamentations**.
 
@@ -1887,7 +1887,7 @@ Maintenir M2 pour viser la **Hache d'incendie**, puis appuyer sur M1 pour la lan
 
 Lorsque la Hache d'incendie se plante dans un **survivant** :
 - A moins de **3** m du survivant, appuyer sur M2 l'**agrippe**.
-- Le survivant subit **Inconscient**.
+- Le survivant subit [Inconscient](https://github.com/Drayzzer/GDD-Dead-By-Daylight-Jorxis/wiki/Etats-sp%C3%A9ciaux#inconscient).
 - Le survivant subit [Brisé](https://github.com/Drayzzer/GDD-Dead-By-Daylight-Jorxis/wiki/Etats-sp%C3%A9ciaux#bris%C3%A9).
 - Vitesse de mouvement augmentée à **4.6 m/s**.
 - Le survivant peut maintenir M1 pour **retirer** la Hache d'incendie.
