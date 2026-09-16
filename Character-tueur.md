@@ -899,7 +899,7 @@ En contrôlant **Victor** :
 - Portée de la **Berceuse** : **18** m.
 - Statut [Indétectable](https://github.com/Drayzzer/GDD-Dead-By-Daylight-Jorxis/wiki/Etats-sp%C3%A9ciaux#ind%C3%A9tectable).
 - **Impossible** de voir les marques d'**éraflure**.
-- **Impossible** de voir les **auras**.
+- **Impossible** de voir les [Auras](https://github.com/Drayzzer/GDD-Dead-By-Daylight-Jorxis/wiki/Etats-sp%C3%A9ciaux#vision).
 
 En contrôlant **Charlotte** alors que Victor est **détaché** :
 - Les survivants situés à moins de **12** m de **Victor** qui ne sont pas accroupis sont révélés par **Instinct du tueur**.
@@ -1707,7 +1707,7 @@ Les survivants peuvent **fouiller** ces coffres pour y trouver des **Objets magi
 
 Un survivant peut porter **2** Objets magiques : une paire de **bottes** et une paire de **gants**.
 
-Chaque Objet magique donne un petit **avantage** contre l'un des sortilèges de la Liche, dont il révèle l'aura quand celui-ci se sert de ce sortilège.
+Chaque Objet magique donne un petit **avantage** contre l'un des sortilèges de la Liche, dont il révèle l'[Aura](https://github.com/Drayzzer/GDD-Dead-By-Daylight-Jorxis/wiki/Etats-sp%C3%A9ciaux#vision) quand celui-ci se sert de ce sortilège.
 
 Les survivants **chanceux** peuvent trouver la Main ou l'Œil de Vecna, qui donnent des **pouvoirs** très utiles.
 
@@ -2084,7 +2084,7 @@ Les survivants frappés par une Pique de crochet sont empalés.
 
 En étant empalé, un survivant :
 - Se retrouve **Brisé**.
-- Dévoile l'**aura** de la Pique au Slasher.
+- Dévoile l'[Aura](https://github.com/Drayzzer/GDD-Dead-By-Daylight-Jorxis/wiki/Etats-sp%C3%A9ciaux#vision) de la Pique au Slasher.
 - Peut être **tué** s'il est à son second état de crochet.
 - Peut maintenir M1 pour **retirer** la Pique.
 
