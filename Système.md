@@ -226,11 +226,12 @@ Des totems passifs sont générés **aléatoirement** sur la carte en début de 
 ### Totems ensorcelé 
 
 Certaines compétences du tueur sont retranscrites a travers les **Totems ensorcelés** et peuvent s'activer soit depuis le **début** de partie, soit suite à une **action** nécessaire a l'invocation du totem ensorcelé. Les survivants peuvent le **détruire** ce qui rapporte plus de points de sang et **annule** la compétence du tueur.\
-Les **totems ensorcelés** sont indiqués au survivant par un [icône](https://github.com/Drayzzer/GDD-Dead-By-Daylight-Jorxis/wiki/Etats-sp%C3%A9ciaux#maudit) lorsqu'ils subissent leur effet.
+Les **totems ensorcelés** sont indiqués au survivant par un [icône](https://github.com/Drayzzer/GDD-Dead-By-Daylight-Jorxis/wiki/Etats-sp%C3%A9ciaux#maudit) lorsqu'ils subissent leurs effets.
 
 ### Totems de bénédictions 
 
 Il y a certaines compétences des survivants qui peuvent s'activer en bénissant un totem(interaction spéciale), ce qui active toutes leurs compétences de bénédictions.\
+Les **totems de bénédictions** sont indiqués au survivant par un [icône](https://github.com/Drayzzer/GDD-Dead-By-Daylight-Jorxis/wiki/Etats-sp%C3%A9ciaux#b%C3%A9ni) lorsqu'ils bénéficient de leurs effets.
 
 
 <img width="500" height="250" alt="image" src="https://github.com/user-attachments/assets/6e6ea5b4-a972-4472-b6d2-c815231d4126" /><br>
@@ -239,7 +240,7 @@ Il faut **14** secondes pour purifier/casser ou bénir un totem.
 
 ### Casiers 
 
-Les survivants peuvent **entrer** dans les casiers afin de se cacher et être **Indétectable** pour le tueur.
+Les survivants peuvent **entrer** dans les casiers afin de se cacher et être [Indétectable](https://github.com/Drayzzer/GDD-Dead-By-Daylight-Jorxis/wiki/Etats-sp%C3%A9ciaux#ind%C3%A9tectable) pour le tueur.
 Cependant si les survivants entrent dans le casier en **courant**, cela créera du bruit et **notifiera** le tueur.
 
 Le tueur peut **ouvrir** les casiers. Si il y a un survivant dedans, le tueur ignore l'état de santé du joueur et le **porte** directement.
