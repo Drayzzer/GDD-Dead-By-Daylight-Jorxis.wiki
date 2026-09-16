@@ -605,7 +605,7 @@ La jauge de Maladie des Survivants augmente lorsqu'ils courent ou interagissent.
 
 Les Survivants qui ont atteints l'**accumulation maximale** de **Maladie** :
 - Sont **blessés**.
-- Subissent l'effet **Brisé**.
+- Subissent l'effet [Brisé](https://github.com/Drayzzer/GDD-Dead-By-Daylight-Jorxis/wiki/Etats-sp%C3%A9ciaux#bris%C3%A9).
 - **Vomissent** occasionnellement.
 - **Infectent** les **Survivants** et les **objets** avec lesquels ils interagissent.
 
@@ -924,7 +924,7 @@ Lorsque **Victor** est **vulnérable**, les Survivants peuvent maintenir la touc
 
 Si **Victor** s'**agrippe** à un Survivant, ce Survivant :
 - Gagne l'état **Incapacité**.
-- Gagne l'état **Brisé**.
+- Gagne l'état [Brisé](https://github.com/Drayzzer/GDD-Dead-By-Daylight-Jorxis/wiki/Etats-sp%C3%A9ciaux#bris%C3%A9).
 - Gagne l'état **Inconscient**.
 - Ne peut **pas** entrer dans les **casiers**.
 - Ne peut **pas s'échapper** par les portes de sortie.
@@ -1426,7 +1426,7 @@ Lors de l'utilisation du radar, appuyez sur le bouton gauche de la souris (M1) p
 
 Les Survivants peuvent s'**accroupir** ou rester **immobiles** pour éviter le faisceau de **balayage** d'un Drone. Les Survivants **balayés** cumulent une **charge de Verrouillage**.
 
-À **3** charges, le Survivant reçoit un **Piège à griffes** et subit les états **Blessé** et **Brisé**. Cet effet ne peut **pas** mettre **à terre** un Survivant déjà blessé ; il lui inflige à la place l'effet **Hémorragie profonde**.
+À **3** charges, le Survivant reçoit un **Piège à griffes** et subit les états **Blessé** et [Brisé](https://github.com/Drayzzer/GDD-Dead-By-Daylight-Jorxis/wiki/Etats-sp%C3%A9ciaux#bris%C3%A9). Cet effet ne peut **pas** mettre **à terre** un Survivant déjà blessé ; il lui inflige à la place l'effet **Hémorragie profonde**.
 
 Le Piège à griffes dure **45** s et révèle la position du Survivant sur le **radar**.
 
@@ -1888,7 +1888,7 @@ Maintenir M2 pour viser la **Hache d'incendie**, puis appuyer sur M1 pour la lan
 Lorsque la Hache d'incendie se plante dans un **survivant** :
 - A moins de **3** m du survivant, appuyer sur M2 l'**agrippe**.
 - Le survivant subit **Inconscient**.
-- Le survivant subit **Brisé**.
+- Le survivant subit [Brisé](https://github.com/Drayzzer/GDD-Dead-By-Daylight-Jorxis/wiki/Etats-sp%C3%A9ciaux#bris%C3%A9).
 - Vitesse de mouvement augmentée à **4.6 m/s**.
 - Le survivant peut maintenir M1 pour **retirer** la Hache d'incendie.
 - La Hache d'incendie a un temps de recharge de **8** s avant de pouvoir être **rappelée**.
@@ -1967,7 +1967,7 @@ Saignée comporte 2 niveaux avec des effets qui augmentent :
   - Fouet intestinal **blesse** les survivants.
 - Saignée II :
   - Le survivant se retrouve **blessé**.
-  - Le survivant gagne **Brisé**.
+  - Le survivant gagne [Brisé](https://github.com/Drayzzer/GDD-Dead-By-Daylight-Jorxis/wiki/Etats-sp%C3%A9ciaux#bris%C3%A9).
 
 Les survivants peuvent trouver des **champignons lumineux** dans toute la carte et les consommer pour **réduire** leur Jauge de Saignée avec le temps.
 
@@ -2083,7 +2083,7 @@ Après avoir effectué un Sursaut de peur, The Slasher gagne **4.54 %** de [Rapi
 Les survivants frappés par une Pique de crochet sont empalés.
 
 En étant empalé, un survivant :
-- Se retrouve **Brisé**.
+- Se retrouve [Brisé](https://github.com/Drayzzer/GDD-Dead-By-Daylight-Jorxis/wiki/Etats-sp%C3%A9ciaux#bris%C3%A9).
 - Dévoile l'[Aura](https://github.com/Drayzzer/GDD-Dead-By-Daylight-Jorxis/wiki/Etats-sp%C3%A9ciaux#vision) de la Pique au Slasher.
 - Peut être **tué** s'il est à son second état de crochet.
 - Peut maintenir M1 pour **retirer** la Pique.
