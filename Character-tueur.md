@@ -1553,7 +1553,7 @@ En sortant d'un tunnel :
 ### TOURELLE DE FLAMMES
 
 En transportant une tourelle, les survivants :
-- Subissent **Épuisement**.
+- Subissent [Épuisement](https://github.com/Drayzzer/GDD-Dead-By-Daylight-Jorxis/wiki/Etats-sp%C3%A9ciaux#epuisement).
 - Subissent **Incapacité**.
 - Subissent **35** % d'**Entrave**.
 - Ne révèlent plus leurs *empreintes de pas**.
