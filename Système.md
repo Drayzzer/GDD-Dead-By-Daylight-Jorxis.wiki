@@ -35,6 +35,10 @@ Quand un joueur est accroché il a **2** phase :
 
 Si un tueur met a terre un survivant mais qu'il ne le porte pas, alors le joueur aura une **jauge** qui diminuera et les survivants pourront venir le sauver. Si personne ne vient relever le survivant a terre jusqu'à ce que la barre se vide totalement, alors il **meurt** et le tueur ne gagnera pas de point a la fin de la partie.
 
+## Débattre
+
+Quand le tueur porte le survivant a terre. Le survivant voit une barre s'afficher et peut encore se débattre pour s'échapper via un test d'habileté ce qui a pour effet de donner du mal au tueur a bouger correctement, si le survivant arrive à remplir la barre alors ça aura pour effet de paralyser le tueur un moment et au joueur de s'enfuir en état blessé.
+
 ## Rayon de terreur 
 
 Le **Rayon de terreur** est une zone invisible autour du tueur qui prévient le survivant de sa proximité grâce une **musique** qui s'**accentue** s'il se rapproche. En moyenne le rayon est de 32 mètres ( peuvent varier selon le tueur). Il est aussi représenté par un **battement de cœur** visible au travers du torse du survivant qui grossis en fonction de la distance qui devient plus forte.
