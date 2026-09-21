@@ -37,7 +37,7 @@ Si un tueur met a terre un survivant mais qu'il ne le porte pas, alors le joueur
 
 ## Débattre
 
-Quand le tueur porte le survivant a terre. Le survivant voit une barre s'afficher et peut encore se débattre pour s'échapper via un test d'habileté ce qui a pour effet de donner du mal au tueur a bouger correctement, si le survivant arrive à remplir la barre alors ça aura pour effet de paralyser le tueur un moment et au joueur de s'enfuir en état blessé.
+Quand le tueur **porte** le survivant a terre. Le survivant voit une barre s'afficher et peut encore se **débattre** pour s'**échapper** via une série de  tests d'habileté ce qui a pour effet de donner du mal au tueur à bouger correctement, si le survivant arrive à remplir la barre alors ça aura pour effet d'**étourdir** le tueur un moment et au joueur de s'enfuir en état **blessé**.
 
 ## Rayon de terreur 
 
