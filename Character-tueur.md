@@ -556,8 +556,8 @@ Le temps de recharge de Frénésie sauvage **dépend** de la **durée** de l'eff
 Pendant la Frénésie sauvage, appuyer sur M1 effectue une **Entaille sauvage**.
 
 Lorsqu'un Survivant est **frappé** par Entaille sauvage :
-- Il subit l'effet **Hémorragie profonde**.
-- Tous les Survivants ne souffrant pas d'Hémorragie profonde situés dans le Rayon de terreur de La Légion sont révélés grâce à l'**Instinct du tueur**.
+- Il subit l'effet **[Hémorragie profonde](https://github.com/Drayzzer/GDD-Dead-By-Daylight-Jorxis/wiki/Etats-sp%C3%A9ciaux#h%C3%A9morragie-profonde)**.
+- Tous les Survivants ne souffrant pas d'[Hémorragie profonde](https://github.com/Drayzzer/GDD-Dead-By-Daylight-Jorxis/wiki/Etats-sp%C3%A9ciaux#h%C3%A9morragie-profonde) situés dans le Rayon de terreur de La Légion sont révélés grâce à l'**Instinct du tueur**.
 - La durée de Frénésie sauvage est **réinitialisée**.
 
 La Légion obtient un **bonus** de vitesse cumulable de **0,24 m/s** par Survivant touché, jusqu'à un maximum de **6,16 m/s**.
@@ -568,7 +568,7 @@ La **5<sup>ème</sup>** Entaille sauvage consécutive mettra **instantanément**
 
 Mettre fin à la Frénésie sauvage provoque une Fatigue de **2,5** s qui réduit la vitesse de déplacement et la visibilité.
 
-Toucher un Survivant affecté par **Hémorragie profonde**, appuyer sur M2 ou **rater** une Entaille sauvage **met fin** prématurément à la Frénésie sauvage.
+Toucher un Survivant affecté par **[Hémorragie profonde](https://github.com/Drayzzer/GDD-Dead-By-Daylight-Jorxis/wiki/Etats-sp%C3%A9ciaux#h%C3%A9morragie-profonde)**, appuyer sur M2 ou **rater** une Entaille sauvage **met fin** prématurément à la Frénésie sauvage.
 
 *** 
 
@@ -1426,7 +1426,7 @@ Lors de l'utilisation du radar, appuyez sur le bouton gauche de la souris (M1) p
 
 Les Survivants peuvent s'**accroupir** ou rester **immobiles** pour éviter le faisceau de **balayage** d'un Drone. Les Survivants **balayés** cumulent une **charge de Verrouillage**.
 
-À **3** charges, le Survivant reçoit un **Piège à griffes** et subit les états **Blessé** et [Brisé](https://github.com/Drayzzer/GDD-Dead-By-Daylight-Jorxis/wiki/Etats-sp%C3%A9ciaux#bris%C3%A9). Cet effet ne peut **pas** mettre **à terre** un Survivant déjà blessé ; il lui inflige à la place l'effet **Hémorragie profonde**.
+À **3** charges, le Survivant reçoit un **Piège à griffes** et subit les états **Blessé** et [Brisé](https://github.com/Drayzzer/GDD-Dead-By-Daylight-Jorxis/wiki/Etats-sp%C3%A9ciaux#bris%C3%A9). Cet effet ne peut **pas** mettre **à terre** un Survivant déjà blessé ; il lui inflige à la place l'effet **[Hémorragie profonde](https://github.com/Drayzzer/GDD-Dead-By-Daylight-Jorxis/wiki/Etats-sp%C3%A9ciaux#h%C3%A9morragie-profonde)**.
 
 Le Piège à griffes dure **45** s et révèle la position du Survivant sur le **radar**.
 
