@@ -1,4 +1,4 @@
-# Mode Principal
+# Modes principaux
 
 Il existe **3 modes permanents**. 
 
