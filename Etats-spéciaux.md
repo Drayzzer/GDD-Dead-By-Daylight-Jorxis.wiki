@@ -61,7 +61,7 @@ Permet au tueur de mettre a terre en un seul coup classique, même si le surviva
 
 ## Brisé
 
-Empêche le survivant d'être soigné au-delà de l'état blessé.
+Empêche le survivant d'être [Soigné](https://github.com/Drayzzer/GDD-Dead-By-Daylight-Jorxis/wiki/Syst%C3%A8me#soigner-des-alli%C3%A9s) au-delà de l'état blessé.
 
 <img width="90" height="90" alt="image" src="https://github.com/user-attachments/assets/31d15dd0-3481-4362-bd52-18fbe8a1ac67" />
 
@@ -73,19 +73,19 @@ Le survivant n'entend plus le battement de cœur du tueur ni son [Rayon de terre
 
 ## Blessure profonde 
 
-Ajoute une barre de temps orange, le survivant doit se panser avant la fin du compte a rebours sous peine de tomber directement.
+Ajoute une barre de temps orange, le survivant doit se panser avant la fin du compte a rebours sous peine de passer en état blessure critique.
 
 <img width="110" height="110" alt="image" src="https://github.com/user-attachments/assets/f5d0e671-33cc-4a7f-89ac-508219bb5d41" />
 
 ## Estropié
 
-Ralentit considérablement la vitesse à laquelle le survivant peut être soigné.
+Ralentit considérablement la vitesse à laquelle le survivant peut être [Soigné](https://github.com/Drayzzer/GDD-Dead-By-Daylight-Jorxis/wiki/Syst%C3%A8me#soigner-des-alli%C3%A9s).
 
 <img width="100" height="100" alt="image" src="https://github.com/user-attachments/assets/3fbacfb0-e202-4e0b-add3-5b22be912795" />
 
 ## Hémorragie profonde
 
-Fait perdre la progression des soins si le survivant s'arrête de se soigner et fait apparaître plus de flaques de sang.
+Fait perdre la progression des soins si le survivant s'arrête de se [Soigner](https://github.com/Drayzzer/GDD-Dead-By-Daylight-Jorxis/wiki/Syst%C3%A8me#soigner-des-alli%C3%A9s) et fait apparaître plus de flaques de sang.
 
 <img width="90" height="100" alt="image" src="https://github.com/user-attachments/assets/cc623511-8194-4aff-aec3-4c03e1acf6b3" />
 
