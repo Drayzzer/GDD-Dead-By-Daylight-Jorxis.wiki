@@ -4,20 +4,20 @@ Il existe 7 statues bonus
 
 ## Rapidité
 
-Augmente la vitesse de déplacement.
+Augmente la **vitesse de déplacement**.
 
 <img width="100" height="110" alt="image" src="https://github.com/user-attachments/assets/b60b6e45-4f4a-4d0b-ae25-87125a0cedb0" />
 
 ## Endurance
 
-Permet de résister à un coup mortel qui mettrait normalement a terre.
+Permet de **résister** à un **coup mortel** qui mettrait normalement le survivant en état critique.
 
 <img width="100" height="100" alt="image" src="https://github.com/user-attachments/assets/7ff9df83-a57b-456f-afb0-bbefb5bb9c36" />
 
 ## Indétectable 
 
-Pour les survivants, masque leur aura lorsque le tueur devrait la voir.\
-Pour le tueur, masque le rayon de terreur, sa lueur rouge et son aura. 
+Pour les survivants, **masque** leur **[Aura](https://github.com/Drayzzer/GDD-Dead-By-Daylight-Jorxis/wiki/Syst%C3%A8me#aura)** lorsque le tueur devrait la voir.\
+Pour le tueur, **masque** le **[Rayon de terreur](https://github.com/Drayzzer/GDD-Dead-By-Daylight-Jorxis/wiki/Syst%C3%A8me#rayon-de-terreur)**, sa **lueur rouge** et son **[Aura](https://github.com/Drayzzer/GDD-Dead-By-Daylight-Jorxis/wiki/Syst%C3%A8me#aura)**. 
 
 <img width="90" height="100" alt="image" src="https://github.com/user-attachments/assets/bf86f5a5-3c92-41f4-abbb-3e45a240353a" />
 
@@ -29,7 +29,7 @@ Indique qu'un survivant bénéficie des effets d'un totem de bénédiction.
 
 ## Insaisissable
 
-Supprime les marques d'éraflures, les gémissement de douleur et masque l'aura.
+Supprime les marques d'éraflures, les gémissement de douleur et masque l'[Aura](https://github.com/Drayzzer/GDD-Dead-By-Daylight-Jorxis/wiki/Syst%C3%A8me#aura).
 
 <img width="100" height="100" alt="image" src="https://github.com/user-attachments/assets/9ef1be2c-5390-446b-ab31-0ea82496605f" />
 
@@ -41,7 +41,7 @@ Pour le tueur -> augmente sa vitesse lors d'une course poursuite prolongée.
 
 ## Vision
 
-Améliore ou modifie la capacité à lire les auras.
+Améliore ou modifie la capacité à lire les [Auras](https://github.com/Drayzzer/GDD-Dead-By-Daylight-Jorxis/wiki/Syst%C3%A8me#aura).
 
 <img width="100" height="100" alt="image" src="https://github.com/user-attachments/assets/6c1ba174-6a73-4e7d-af60-065451215ef9" />
  
@@ -91,7 +91,7 @@ Fait perdre la progression des soins si le survivant s'arrête de se soigner et 
 
 ## Aveuglement 
 
-Empêche de voir toutes les auras ( générateur, obstacles, alliés au sol.)
+Empêche de voir toutes les [Auras](https://github.com/Drayzzer/GDD-Dead-By-Daylight-Jorxis/wiki/Syst%C3%A8me#aura) (générateur, obstacles, alliés au sol...)
 
 <img width="100" height="90" alt="image" src="https://github.com/user-attachments/assets/08898b11-70a8-4af3-8a89-320dad7e7cce" />
 
