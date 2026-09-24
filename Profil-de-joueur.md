@@ -14,7 +14,7 @@ Le **niveau de joueur** et la **dévotion** sont des systèmes représentant la 
 
 <img width="575" height="343" alt="Capture d&#39;écran 2026-09-11 143458" src="https://github.com/user-attachments/assets/6034f72b-0512-46c9-a5fa-a00a6173a8f4" />
 
-Le joueur **accumule** de l'**expérience** de **compte** en **fin de partie**, qu'il joue en tueur ou en survivant. Cette expérience sert à faire **progresser** son **niveau de joueur**. Lorsqu'un joueur **augmente** son **niveau de compte** de 1, il est **récompensé** avec des **éclats iridescents**.
+Le joueur **accumule** de l'**expérience** de **compte** en **fin de partie**, qu'il joue en tueur ou en survivant. Cette expérience sert à faire **progresser** son **niveau de joueur**. Lorsqu'un joueur **augmente** son **niveau de compte** de 1, il est **récompensé** avec des **[Éclats irisés](https://github.com/Drayzzer/GDD-Dead-By-Daylight-Jorxis/wiki/Ressources#eclats-iris%C3%A9s)**.
 
 <img width="575" height="550" alt="image" src="https://github.com/user-attachments/assets/d512d001-fecd-4063-95cb-4dcd6d47c567" />
 
@@ -43,4 +43,4 @@ Le rang de survivant représente la **progression mensuelle** du joueur dans le 
 
 A la **fin** d'une **partie** en temps que **survivant**, le joueur obtient des **éclats** en fonction de ses **actions en jeu**. Ces éclats font **progresser** sont **rang**, de Cendre 4 à Iridescent 1.
 
-Lors de la **13ème** journée de **chaque mois** le rang de survivant est **réinitialisé**, et le joueur est **récompensé** en **points de sang** en fonction de son **rang de survivant**.
+Lors de la **13ème** journée de **chaque mois** le rang de survivant est **réinitialisé**, et le joueur est **récompensé** en **[Points de sang](https://github.com/Drayzzer/GDD-Dead-By-Daylight-Jorxis/wiki/Ressources#points-de-sang)** en fonction de son **rang de survivant**.
