@@ -1,39 +1,39 @@
-Les items sont des éléments a débloquer sur la **toile** ou dans la partie a travers des **coffres**, Ils peuvent servir a faciliter les survivants.
+Les objets sont des éléments a débloquer sur la **toile** ou dans la partie a travers des **coffres**, Ils peuvent servir a faciliter la tâche des survivants.
 
-Chaque items possède un nombre de **charge limité** qui diminue a raison d'une charge par seconde, une fois ses charges épuisées, l'item devient **inutilisable** mais reste toute fois dans la main. le joueur peut décider de le poser par terre si il décide de s'en débarrasser, mais s'il décide de le garder malgré qu'il n'y a plus de charge et qu'il arrive a s'en sortir alors l'objet **retrouve toutes ses charges pour la prochaine partie**.
+Chaque objet possède un nombre de **charge limité** qui diminue a raison d'une charge par seconde, une fois ses charges épuisées, l'objet devient **inutilisable** mais reste dans la main du survivant. Le joueur peut le poser par terre si il décide de s'en débarrasser. Si un survivant s'échappe avec un objet, même vide, alors il conserve l'objet et se dernier **récupère toutes ses charges pour la prochaine partie**.
 
 ## Rareté
 
-Les items ont un système de **rareté**;
+Les objets ont un système de **rareté**;
 - Brun : commun, les objets de base.
-- Vert : insolite, ce sont les objet de base, légèrement meilleur que les communs.
-- Bleu : rares, elles apportent un bonus notable.
+- Vert : insolite, légèrement meilleurs que les objets communs.
+- Bleu : rares, ils apportent un bonus notable.
 - Violet : très rare, des objets haut de gamme qui possède une grande durabilité et des effets puissant.
-- Rouge : viscéral,  c'est la rareté maximale qui est doté d'une puissance et peuvent a eux seule drastiquement changer la donne.
+- Rouge : viscéral, c'est la rareté maximale. Les objets de cette rareté sont doté d'une grande puissance et peuvent a eux seuls changer la donne.
 
 ## Listing d'objets
 
-Plus la rareté est meilleur plus les caractéristique sont meilleurs 
+Plus la rareté est élevée, plus les caractéristique sont puissantes.
 
 ### Boite a outils 
 
-- Augmente la vitesse de réparation
-- Réduit la taille des skillcheks
-- Permet de **débloquer** l'action saboter
+- Augmente la vitesse de réparation.
+- Réduit la taille des tests d'habileté.
+- **Débloque** l'action saboter.
 
-<img width="400" height="300" alt="image" src="https://github.com/user-attachments/assets/19fcca45-6f80-4631-b265-bbf1f8437a19" />
+<img width="500" height="300" alt="image" src="https://github.com/user-attachments/assets/19fcca45-6f80-4631-b265-bbf1f8437a19" />
 
 ### Lampe torche 
 
-Permet **d'aveugler** le tueur en le visant le visage. Quand le tueur porte un survivant si le survivant arrive a aveugler le tueur alors il lâchera le survivant porté et pourra s'enfuir.
+Permet **d'aveugler** le tueur en visant son visage. Quand le tueur porte un survivant, si un autre survivant arrive a l'aveugler, il est forcé de lâcher le survivant porté et ce dernier pourra s'enfuir.
 
 <img width="500" height="300" alt="image" src="https://github.com/user-attachments/assets/eaf70bb4-670d-494c-8e8f-85ecb86af7f3" />
 
-Pov du survivant 
+POV du survivant 
 
 <img width="500" height="300" alt="image" src="https://github.com/user-attachments/assets/dfba2866-21ab-4364-9e6a-fcf4cb2770a5" />
 
-Pov du tueur
+POV du tueur
 
 <img width="500" height="300" alt="image" src="https://github.com/user-attachments/assets/23582ac2-c699-4702-8a92-0a79645d934c" />
 
