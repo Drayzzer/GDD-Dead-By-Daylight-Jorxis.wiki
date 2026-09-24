@@ -29,7 +29,7 @@ On peut y retrouver les différents didacticiels et le manuel du jeu.
 
 ## 2vs8 
 
-Très populaire et apprécié par la communauté. Le mode 2v8 comporte 2 tueurs et 8 survivants, le concept du jeu est très différent notamment avec la **disparition des crochets**, **l'absence de tri-gen**. il y a **8 [Générateurs](https://github.com/Drayzzer/GDD-Dead-By-Daylight-Jorxis/wiki/Syst%C3%A8me#g%C3%A9n%C3%A9rateur)** à compléter sur 13 disponibles.
+Très populaire et apprécié par la communauté. Le mode 2v8 comporte 2 tueurs et 8 survivants, le concept du jeu est très différent notamment avec la **disparition des [Crochets](https://github.com/Drayzzer/GDD-Dead-By-Daylight-Jorxis/wiki/Syst%C3%A8me#crochet)**, **l'absence de tri-gen**. il y a **8 [Générateurs](https://github.com/Drayzzer/GDD-Dead-By-Daylight-Jorxis/wiki/Syst%C3%A8me#g%C3%A9n%C3%A9rateur)** à compléter sur 13 disponibles.
 
 <img width="500" height="300" alt="image" src="https://github.com/user-attachments/assets/930bbf5d-ddec-4274-bd28-55c144b3c289" />
 
@@ -37,7 +37,7 @@ Dans ce mode, tout les tueurs ne sont pas disponibles car ils ne sont pas confor
 
 ## Lights out
 
-La **visibilité est réduite** sans [Rayon de terreur classique](https://github.com/Drayzzer/GDD-Dead-By-Daylight-Jorxis/wiki/Syst%C3%A8me#rayon-de-terreur), sans [Objets](, sans accessoire au départ.
+La **visibilité est réduite** sans [Rayon de terreur classique](https://github.com/Drayzzer/GDD-Dead-By-Daylight-Jorxis/wiki/Syst%C3%A8me#rayon-de-terreur), sans [Objets](https://github.com/Drayzzer/GDD-Dead-By-Daylight-Jorxis/wiki/Objets), sans accessoire au départ.
 
 <img width="500" height="300" alt="image" src="https://github.com/user-attachments/assets/df2ed2a4-70e6-4e13-aba7-512f8ef688a1" />
 
