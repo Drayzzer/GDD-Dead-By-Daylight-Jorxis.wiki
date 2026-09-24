@@ -104,11 +104,11 @@ Un **Générateur** se répare plus ou moins rapidement en fonction du nombre de
 - 3 joueurs : **43** secondes
 - 4 joueurs : **41** secondes 
 
-Quand le joueur subit un **malus** la barre de progression devient **rouge**.
+Quand le joueur subit un **malus**, la barre de progression devient **rouge**.
 
 <img width="500" height="300" alt="image" src="https://github.com/user-attachments/assets/3bf492d4-cd9a-4c0a-b747-930a764cf143" /><br>
 
-Quand le joueur subit un **bonus** la barre de progression devient **jaune**.
+Quand le joueur bénéficie d'un **bonus**, la barre de progression devient **jaune**.
 
 <img width="500" height="300" alt="image" src="https://github.com/user-attachments/assets/d2627d7e-4d20-4a78-a7e3-d7fe3a06993b" /><br>
 
