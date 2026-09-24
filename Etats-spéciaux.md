@@ -115,7 +115,7 @@ Indique que vous subissez les effets négatifs d'un [Totem ensorcelé](https://g
 
 ## Folie
 
-Spécialement pour le [Docteur](https://github.com/Drayzzer/GDD-Dead-By-Daylight-Jorxis/wiki/Character-tueur#le-docteur) -> Provoque des hallucinations visuelles et des test d'habiletés difficiles.
+Spécialement pour le [Docteur](https://github.com/Drayzzer/GDD-Dead-By-Daylight-Jorxis/wiki/Character-tueur#le-docteur) -> Provoque des hallucinations visuelles et des [Test d'habiletés](https://github.com/Drayzzer/GDD-Dead-By-Daylight-Jorxis/wiki/Syst%C3%A8me#tests-de-comp%C3%A9tence) difficiles.
 
 <img width="100" height="100" alt="image" src="https://github.com/user-attachments/assets/ce85d72d-f491-4cfc-9254-102170f3ced0" />
 
