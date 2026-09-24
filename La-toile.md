@@ -4,25 +4,25 @@ La toile est un **système de progression** pour les **personnages** de Dead by 
 
 Les niveaux de la toile se présente au joueur sous la forme d'une **arborescence** avec plusieurs points que le joueur peut **débloquer** manuellement moyennant un **prix** en **points de sang**.
 
-<img width="700" height="646" alt="Capture d&#39;écran 2026-09-11 111939" src="https://github.com/user-attachments/assets/e8bb2721-d8da-447e-9623-6934979f8f5b" />
+<img width="500" height="300" alt="Capture d&#39;écran 2026-09-11 111939" src="https://github.com/user-attachments/assets/e8bb2721-d8da-447e-9623-6934979f8f5b" />
 
 
 **Chaque personnage** a une **toile** qui lui est **spécifique**, et la toile **augmente** de **niveau** à chaque **arborescence complétée**, du niveau **1 à 50**.
 
-<img width="700" height="784" alt="Capture d&#39;écran 2026-09-11 113011" src="https://github.com/user-attachments/assets/8e69cd87-13ad-415b-aaff-7633522e82a6" />
+<img width="500" height="300" alt="Capture d&#39;écran 2026-09-11 113011" src="https://github.com/user-attachments/assets/8e69cd87-13ad-415b-aaff-7633522e82a6" />
 
 Ici, il s'agit de la toile de Lee Yun-Jin, dont le niveau est de 50.
 
 Plus le **niveau** de toile est **élevé**, plus la toile contient de **récompenses** à échanger. 
 
-<img width="700" height="793" alt="Capture d&#39;écran 2026-09-11 114407" src="https://github.com/user-attachments/assets/f774bcbb-95fd-4477-90c7-3f9084e6dc47" />
+<img width="500" height="300" alt="Capture d&#39;écran 2026-09-11 114407" src="https://github.com/user-attachments/assets/f774bcbb-95fd-4477-90c7-3f9084e6dc47" />
 
 En comparaison, la toile de niveau 1 de Mikaela Reid est bien dégarnie.
 
 
 Lorsque l'on échange des récompenses dans la toile, l'entité en bloquera d'autre au fur et à mesure que l'on progresse dans l'arborescence.
 
-<img width="700" height="677" alt="Capture d&#39;écran 2026-09-11 115551" src="https://github.com/user-attachments/assets/d7515c85-a7ab-47d4-844b-d54a8fbb798a" />
+<img width="500" height="300" alt="Capture d&#39;écran 2026-09-11 115551" src="https://github.com/user-attachments/assets/d7515c85-a7ab-47d4-844b-d54a8fbb798a" />
 
 On voit ici des récompenses bloquées recouvertes de noir.
 
@@ -34,8 +34,8 @@ Il existe une fonction pour **récupérer automatiquement** les récompenses du 
 
 Et il existe aussi une fonction pour **récupérer automatiquement plusieurs** niveaux de **toiles**.
 
-<img width="708" height="229" alt="Capture d&#39;écran 2026-09-11 122923" src="https://github.com/user-attachments/assets/a2e266d8-7269-42a9-b5cc-c15985dc1733" />
-<img width="1360" height="723" alt="Capture d&#39;écran 2026-09-11 122935" src="https://github.com/user-attachments/assets/88997af6-3149-4d12-8c9f-b6463cc8c277" />
+<img width="500" height="300" alt="Capture d&#39;écran 2026-09-11 122923" src="https://github.com/user-attachments/assets/a2e266d8-7269-42a9-b5cc-c15985dc1733" />
+<img width="500" height="300" alt="Capture d&#39;écran 2026-09-11 122935" src="https://github.com/user-attachments/assets/88997af6-3149-4d12-8c9f-b6463cc8c277" />
 
 
 ***
@@ -43,7 +43,7 @@ Et il existe aussi une fonction pour **récupérer automatiquement plusieurs** n
 
 Une fois le **niveau 50 complété**, Le joueur a la possibilité de débloquer un **niveau de prestige**.
 
-<img width="700" height="586" alt="Capture d&#39;écran 2026-09-11 120138" src="https://github.com/user-attachments/assets/628a1a00-709b-4931-aa41-ff38ce97dd04" />
+<img width="500" height="300" alt="Capture d&#39;écran 2026-09-11 120138" src="https://github.com/user-attachments/assets/628a1a00-709b-4931-aa41-ff38ce97dd04" />
 
 
 Les **niveaux** de **prestige** sont répartis du **niveau 0** au **niveau 100**.
@@ -60,4 +60,4 @@ Le joueur est **récompensé** lorsqu'il débloque les niveaux de **prestiges** 
 
 Une fois le niveau de **prestige 100 débloqué**, la toile proposera toujours des **récompenses** de **niveau 50**.
 
-<img width="700" height="873" alt="Capture d&#39;écran 2026-09-11 122415" src="https://github.com/user-attachments/assets/6657f4c3-de8b-4043-b506-da9fb423d6e1" />
+<img width="300" height="500" alt="Capture d&#39;écran 2026-09-11 122415" src="https://github.com/user-attachments/assets/6657f4c3-de8b-4043-b506-da9fb423d6e1" />
