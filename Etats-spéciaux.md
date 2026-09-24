@@ -67,7 +67,7 @@ Empêche le survivant d'être soigné au-delà de l'état blessé.
 
 ## Inconscient
 
-Le survivant n'entend plus le battement de coeur du tueur ni son rayon de terreur
+Le survivant n'entend plus le battement de cœur du tueur ni son [Rayon de terreur](https://github.com/Drayzzer/GDD-Dead-By-Daylight-Jorxis/wiki/Syst%C3%A8me#rayon-de-terreur).
 
 <img width="100" height="100" alt="image" src="https://github.com/user-attachments/assets/a3fb5577-a039-47fa-92df-9f73949f96d0" />
 
