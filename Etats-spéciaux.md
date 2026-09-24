@@ -23,7 +23,7 @@ Pour le tueur, **masque** le **[Rayon de terreur](https://github.com/Drayzzer/GD
 
 ## Béni
 
-Indique qu'un survivant bénéficie des effets d'un totem de bénédiction.
+Indique qu'un survivant bénéficie des effets d'un [Totem de bénédiction](https://github.com/Drayzzer/GDD-Dead-By-Daylight-Jorxis/wiki/Syst%C3%A8me#totems-de-b%C3%A9n%C3%A9dictions).
 
 <img width="100" height="100" alt="image" src="https://github.com/user-attachments/assets/9e854a67-3371-4c1c-b20c-b4d1f6fd1412" />
 
@@ -103,13 +103,13 @@ Réduit la vitesse de déplacement du personnage
 
 ## Immobilisé
 
-Empêche d'interagir avec les générateurs, les coffres, totems ou de soigner les alliés
+Empêche d'interagir avec les [Générateurs](https://github.com/Drayzzer/GDD-Dead-By-Daylight-Jorxis/wiki/Syst%C3%A8me#g%C3%A9n%C3%A9rateur), les [Coffres](https://github.com/Drayzzer/GDD-Dead-By-Daylight-Jorxis/wiki/Syst%C3%A8me#coffres), [Totems](https://github.com/Drayzzer/GDD-Dead-By-Daylight-Jorxis/wiki/Syst%C3%A8me#totems) ou de [Soigner les alliés](https://github.com/Drayzzer/GDD-Dead-By-Daylight-Jorxis/wiki/Syst%C3%A8me#soigner-des-alli%C3%A9s).
 
 <img width="100" height="100" alt="image" src="https://github.com/user-attachments/assets/a6c4ef26-58da-4109-af5a-469a1e951a5a" />
 
 ## Maudit 
 
-Indique que vous subissez les effets négatifs d'un totem ensorcelé actif du tueur.
+Indique que vous subissez les effets négatifs d'un [Totem ensorcelé](https://github.com/Drayzzer/GDD-Dead-By-Daylight-Jorxis/wiki/Syst%C3%A8me#totems-ensorcel%C3%A9) actif du tueur.
 
 <img width="100" height="100" alt="image" src="https://github.com/user-attachments/assets/ae3cbf1a-0b93-4998-be87-dd976ce827cf" />
 
