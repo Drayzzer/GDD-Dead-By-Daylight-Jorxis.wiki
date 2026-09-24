@@ -2,7 +2,7 @@
 
 Dans le menu principal, L'UI se concentre sur les **bords de l'écran**, laissant une large partie du centre de l'écran disponible pour un décor d'ambiance.
 
-<img width="500" height="300" alt="image" src="https://github.com/user-attachments/assets/33705bb7-2e70-4b8d-9f3c-ff173f24bf95" />
+<img width="500" height="300" alt="image" src="https://github.com/user-attachments/assets/33705bb7-2e70-4b8d-9f3c-ff173f24bf95" /></br>
 
 Avant les parties, les écrans de **sélections de personnage**, de l'**équipement**, et de la **toile** envahisse le **centre de l'écran** depuis sa gauche.
 
