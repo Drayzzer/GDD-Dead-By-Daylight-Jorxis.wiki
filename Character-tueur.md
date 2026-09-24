@@ -247,7 +247,7 @@ Maintenir le bouton M2 envoie une **décharge électrique** à **12 m** devant L
 Un Survivant touché par l'**Électrochoc** :
 - Pousse un **cri**.
 - Est **incapable d'interagir** avec des objets pendant **2,5 s**.
-- Augmente le niveau de **Folie** de **0,5**.
+- Augmente le niveau de **[Folie](https://github.com/Drayzzer/GDD-Dead-By-Daylight-Jorxis/wiki/Etats-sp%C3%A9ciaux#folie)** de **0,5**.
 
 ### DÉCHARGE STATIQUE
 
@@ -255,27 +255,27 @@ Maintenir la touche Ctrl gauche génère une **décharge électrique** couvrant 
 
 Un Survivant touché par la **Décharge statique** :
 - **Hurle**.
-- Gagne **1** niveau de **Folie**.
+- Gagne **1** niveau de **[Folie](https://github.com/Drayzzer/GDD-Dead-By-Daylight-Jorxis/wiki/Etats-sp%C3%A9ciaux#folie)**.
 
 La Décharge statique a un temps de recharge de **45 secondes**, réduit de **15 secondes** si elle ne touche **aucun Survivant**.
 
-### FOLIE
+### [FOLIE](https://github.com/Drayzzer/GDD-Dead-By-Daylight-Jorxis/wiki/Etats-sp%C3%A9ciaux#folie)
 
-La Folie comporte **3 niveaux**, avec des effets de démence croissants.
+La [Folie](https://github.com/Drayzzer/GDD-Dead-By-Daylight-Jorxis/wiki/Etats-sp%C3%A9ciaux#folie) comporte **3 niveaux**, avec des effets de démence croissants.
 
-Folie I :
-- **33 %** de chances de déclencher des **tests de compétence** liés à la Folie.
+[Folie](https://github.com/Drayzzer/GDD-Dead-By-Daylight-Jorxis/wiki/Etats-sp%C3%A9ciaux#folie) I :
+- **33 %** de chances de déclencher des **tests de compétence** liés à la [Folie](https://github.com/Drayzzer/GDD-Dead-By-Daylight-Jorxis/wiki/Etats-sp%C3%A9ciaux#folie).
 
-Folie II :
-- **66 %** de chances de déclencher des **tests de compétence** liés à la Folie.
+[Folie](https://github.com/Drayzzer/GDD-Dead-By-Daylight-Jorxis/wiki/Etats-sp%C3%A9ciaux#folie) II :
+- **66 %** de chances de déclencher des **tests de compétence** liés à la [Folie](https://github.com/Drayzzer/GDD-Dead-By-Daylight-Jorxis/wiki/Etats-sp%C3%A9ciaux#folie).
 - Le survivant voit de **illusions** du Docteur.
 
-Folie III :
+[Folie](https://github.com/Drayzzer/GDD-Dead-By-Daylight-Jorxis/wiki/Etats-sp%C3%A9ciaux#folie) III :
 - **Impossibilité** d'effectuer la plupart des actions.
-- **100 %** de chances de déclencher des **tests de compétence** liés à la Folie (Il s'agit de tests qui apparaissent n'importe où sur l'écran et tournent dans un sens aléatoire).
+- **100 %** de chances de déclencher des **tests de compétence** liés à la [Folie](https://github.com/Drayzzer/GDD-Dead-By-Daylight-Jorxis/wiki/Etats-sp%C3%A9ciaux#folie) (Il s'agit de tests qui apparaissent n'importe où sur l'écran et tournent dans un sens aléatoire).
 - Le survivant voit de **illusions** du Docteur.
 
-Les Survivants au stade Folie III peuvent maintenir le clic gauche (M1) pour **Se ressaisir** et revenir au stade Folie I.
+Les Survivants au stade [Folie](https://github.com/Drayzzer/GDD-Dead-By-Daylight-Jorxis/wiki/Etats-sp%C3%A9ciaux#folie) III peuvent maintenir le clic gauche (M1) pour **Se ressaisir** et revenir au stade Folie I.
 
 *** 
 
