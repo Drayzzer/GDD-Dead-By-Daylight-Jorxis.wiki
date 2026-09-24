@@ -2,7 +2,7 @@ La toile est un **système de progression** pour les **personnages** de Dead by 
 
 ### Niveaux de la toile
 
-Les niveaux de la toile se présente au joueur sous la forme d'une **arborescence** avec plusieurs points que le joueur peut **débloquer** manuellement moyennant un **prix** en **points de sang**.
+Les niveaux de la toile se présente au joueur sous la forme d'une **arborescence** avec plusieurs points que le joueur peut **débloquer** manuellement moyennant un **prix** en **[Points de sang](https://github.com/Drayzzer/GDD-Dead-By-Daylight-Jorxis/wiki/Ressources#points-de-sang)**.
 
 <img width="500" height="300" alt="Capture d&#39;écran 2026-09-11 111939" src="https://github.com/user-attachments/assets/e8bb2721-d8da-447e-9623-6934979f8f5b" />
 
