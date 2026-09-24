@@ -14,7 +14,7 @@ Le nombre de point de sang est limité a **5 000 000**.
 
 # Eclats irisés
 
-Les éclats irisés sont une **monnaie différentes des points sang**. Ils sont utilisés pour **déverrouiller des personnages**, des objets de personnalisation et de cosmétique, et des compétences dans le **temple des secrets**. Pour en obtenir il faut monter de niveaux.
+Les éclats irisés sont une **monnaie différentes des points sang**. Ils sont utilisés pour **déverrouiller des personnages**, des objets de personnalisation et de cosmétique, et des compétences dans le **[Temple des secrets](https://github.com/Drayzzer/GDD-Dead-By-Daylight-Jorxis/wiki/Temple-des-secrets)**. Pour en obtenir il faut monter de niveaux.
 
 <img width="100" height="50" alt="image" src="https://github.com/user-attachments/assets/14d9efc8-084f-4d99-ba73-2f5c6d9fb649" />
 
