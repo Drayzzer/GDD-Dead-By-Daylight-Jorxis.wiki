@@ -83,7 +83,7 @@ Ralentit considérablement la vitesse à laquelle le survivant peut être soign�
 
 <img width="100" height="100" alt="image" src="https://github.com/user-attachments/assets/3fbacfb0-e202-4e0b-add3-5b22be912795" />
 
-## Hémorragie
+## Hémorragie profonde
 
 Fait perdre la progression des soins si le survivant s'arrête de se soigner et fait apparaître plus de flaques de sang.
 
