@@ -33,11 +33,11 @@ Quand un joueur est accroché il a **2** phase :
 
 - Si personne ne vient décrocher le joueur, il **mourra**. Si on vient le sauver, il pourra alors continuer la partie jusqu'à qu'il soit accroché une troisième fois.
 
-Si un tueur met a terre un survivant mais qu'il ne le porte pas, alors le joueur aura une **jauge** qui diminuera et les survivants pourront venir le sauver. Si personne ne vient relever le survivant a terre jusqu'à ce que la barre se vide totalement, alors il **meurt** et le tueur ne gagnera pas de point a la fin de la partie.
+Si un tueur met a terre un survivant mais qu'il ne le porte pas, alors le joueur [Aura](https://github.com/Drayzzer/GDD-Dead-By-Daylight-Jorxis/wiki/Syst%C3%A8me#aura) une **jauge** qui diminuera et les survivants pourront venir le sauver. Si personne ne vient relever le survivant a terre jusqu'à ce que la barre se vide totalement, alors il **meurt** et le tueur ne gagnera pas de point a la fin de la partie.
 
 ## Se Débattre
 
-Quand le tueur **porte** le survivant a terre. Le survivant voit une barre s'afficher et peut encore se **débattre** pour s'**échapper** via une série de  tests d'habileté ce qui a pour effet de donner du mal au tueur à bouger correctement, si le survivant arrive à remplir la barre alors ça aura pour effet d'**étourdir** le tueur un moment et au joueur de s'enfuir en état **blessé**.
+Quand le tueur **porte** le survivant a terre. Le survivant voit une barre s'afficher et peut encore se **débattre** pour s'**échapper** via une série de  tests d'habileté ce qui a pour effet de donner du mal au tueur à bouger correctement, si le survivant arrive à remplir la barre, le tueur sera **étourdi** un moment et le survivant pourra s'enfuir en état **blessé**.
 
 <img width="500" height="300" alt="Capture d&#39;écran 2026-09-20 153851" src="https://github.com/user-attachments/assets/22ae6899-42fe-4afb-acba-9a5aa103b410" />
 
@@ -145,11 +145,11 @@ Cependant si le survivant possède une **clé** alors il pourra **rouvrir** la t
 
 <img width="500" height="300" alt="image" src="https://github.com/user-attachments/assets/f150bc0e-8711-4538-a167-ea7a15e0751b" /><br>
 
-Si survivant et tueur trouvent la trappe, le premier qui interagis avec aura la priorité.
+Si survivant et tueur trouvent la trappe, le premier qui interagis avec a la priorité.
 
 ## Aura 
 
-Certains effets débloquent le potentiel de **[repérage d'aura](https://github.com/Drayzzer/GDD-Dead-By-Daylight-Jorxis/wiki/Etats-sp%C3%A9ciaux#vision)**. Les auras sont visible au travers des obstacles et sur de longues distance. La capacité à  voir les auras est très pratique pour localiser les autres joueurs et les objets.
+Certains effets débloquent le potentiel de **repérage d'aura**. Les auras sont visible au travers des obstacles et sur de longues distance. La capacité à  voir les auras est très pratique pour localiser les autres joueurs et les objets.
 
 <img width="500" height="300" alt="image" src="https://github.com/user-attachments/assets/d043718e-cee9-456d-b6fe-20f7460f22c5" />
 
