@@ -9,7 +9,7 @@ Les survivants sont tous en caméra à la **3<sup>ème</sup>** personne, possèd
 
 A la différence des tueurs, les survivants partagent tous les mêmes **statistiques** :
 - Une vitesse de déplacement de **4**m/s
-- Une vitesse de réparation de générateurs de **1** charge/s 
+- Une vitesse de réparation de [Générateurs](https://github.com/Drayzzer/GDD-Dead-By-Daylight-Jorxis/wiki/Syst%C3%A8me#g%C3%A9n%C3%A9rateur) de **1** charge/s 
 - Une vitesse de [Soin](https://github.com/Drayzzer/GDD-Dead-By-Daylight-Jorxis/wiki/Syst%C3%A8me#soigner-des-alli%C3%A9s) de **6.25** charges/s
 - Une vitesse d'ouverture des [Portes de sorties](https://github.com/Drayzzer/GDD-Dead-By-Daylight-Jorxis/wiki/Syst%C3%A8me#porte-de-sortie) de **5** charges/s
 - Une vitesse d'ouverture des coffres de **10** charges/s
