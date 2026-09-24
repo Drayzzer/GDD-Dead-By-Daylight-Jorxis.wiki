@@ -26,7 +26,7 @@ Marcher dans son piège l'**étourdit** brièvement.
 
 Maintenir M2 permet de **poser** ou **réarmer** un piège désactivé. Poser un piège confère **7,5** % de [Rapidité](https://github.com/Drayzzer/GDD-Dead-By-Daylight-Jorxis/wiki/Etats-sp%C3%A9ciaux#rapidit%C3%A9) pendant **5** secondes.
 
-Les Survivants pris dans un **piège** subissent des **dégâts** et sont **immobilisés**. Ils peuvent maintenir M1 pour se **libérer**.
+Les Survivants pris dans un **piège** subissent des **dégâts** et sont **[Immobilisés](https://github.com/Drayzzer/GDD-Dead-By-Daylight-Jorxis/wiki/Etats-sp%C3%A9ciaux#immobilis%C3%A9)**. Ils peuvent maintenir M1 pour se **libérer**.
 
 ### DÉSARMER LES PIÈGES
 
@@ -1109,7 +1109,7 @@ Une fois résolue, la Configuration des Lamentations réapparaît après **45** 
 Le Cénobite peut appuyer sur ESPACE pour **ramasser** la Configuration des Lamentations, ce qui entraîne : 
 - Le déclenchement d'une **Chasse aux chaînes**.
 - Le fait que les Survivants **crient** et **révèlent** leur position.
-- L'immobilisation des Survivants par **3** chaînes.
+- L'[Immobilisation](https://github.com/Drayzzer/GDD-Dead-By-Daylight-Jorxis/wiki/Etats-sp%C3%A9ciaux#immobilis%C3%A9) des Survivants par **3** chaînes.
 - La réapparition de la Configuration des Lamentations après **10** s.
 
 ### TÉLÉPORTATION
