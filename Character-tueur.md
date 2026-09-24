@@ -481,7 +481,7 @@ Maintenir Ctrl gauche recharge les bouteilles.
 
 ### TONIQUE AFTERPIECE
 
-Le tonique explose dans un nuage de **gaz violet** à l'impact. Les survivants pris dans le nuage subissent l'effet **Entravé** pendant **1,6** seconde.
+Le tonique explose dans un nuage de **gaz violet** à l'impact. Les survivants pris dans le nuage subissent l'effet **[Entravé](https://github.com/Drayzzer/GDD-Dead-By-Daylight-Jorxis/wiki/Etats-sp%C3%A9ciaux#entrave)** pendant **1,6** seconde.
 
 ### BOUTEILLE ANTIDOTE
 
@@ -1083,9 +1083,9 @@ Maintenir M2 vise un **Portail** et relâcher M2 le place. Une fois le Portail o
 
 Appuyer sur M1 tout en visant le Portail **annule** l'action.
 
-Si la **Chaîne possédée** entre en contact avec un Survivant, celui-ci est **entravé** par **3 Chaînes**. 
+Si la **Chaîne possédée** entre en contact avec un Survivant, celui-ci est **[Entravé](https://github.com/Drayzzer/GDD-Dead-By-Daylight-Jorxis/wiki/Etats-sp%C3%A9ciaux#entrave)** par **3 Chaînes**. 
 
-Lorsqu'il est **entravé** par des Chaînes, le Survivant :
+Lorsqu'il est **[Entravé](https://github.com/Drayzzer/GDD-Dead-By-Daylight-Jorxis/wiki/Etats-sp%C3%A9ciaux#entrave)** par des Chaînes, le Survivant :
 - Voit sa **vitesse** de déplacement **réduite** à :
   - **2,26 m/s** pour **1** Chaîne.
   - **1,695 m/s** pour **2** Chaînes.
@@ -1555,7 +1555,7 @@ En sortant d'un tunnel :
 En transportant une tourelle, les survivants :
 - Subissent [Épuisement](https://github.com/Drayzzer/GDD-Dead-By-Daylight-Jorxis/wiki/Etats-sp%C3%A9ciaux#epuisement).
 - Subissent **Incapacité**.
-- Subissent **35** % d'**Entrave**.
+- Subissent **35** % d'**[Entrave](https://github.com/Drayzzer/GDD-Dead-By-Daylight-Jorxis/wiki/Etats-sp%C3%A9ciaux#entrave)**.
 - Ne révèlent plus leurs *empreintes de pas**.
 - Peuvent maintenir M1 pour **déployer** une tourelle.
 
@@ -1619,7 +1619,7 @@ Maintenir M2 permet de viser avec le **VIX**, puis appuyer sur M1 tire. Le Proje
 
 Quand le Projectile explose, les survivants dans le rayon d'impact subissent **Affaiblissement**. Un survivant déjà affaibli est **blessé** et son Affaiblissement augmente de 8 secondes.
 
-Si le Projectile **traverse** plusieurs survivants, ils subissent **6** % d'**Entrave** pendant **3** secondes.
+Si le Projectile **traverse** plusieurs survivants, ils subissent **6** % d'**[Entrave](https://github.com/Drayzzer/GDD-Dead-By-Daylight-Jorxis/wiki/Etats-sp%C3%A9ciaux#entrave)** pendant **3** secondes.
 
 Le VIX se recharge en **6.25** secondes.
 
@@ -1793,7 +1793,7 @@ L'ordre Chasse se recharge en **3** secondes.
 ### PRISE DU CHIEN
 
 Quand le chien **tient** un survivant, celui-ci :
-- Subit **10** % d'**Entrave**.
+- Subit **10** % d'**[Entrave](https://github.com/Drayzzer/GDD-Dead-By-Daylight-Jorxis/wiki/Etats-sp%C3%A9ciaux#entrave)**.
 - Subit **Incapacité**.
 - Ne peut pas entrer dans les **casiers**.
 - Ne peut pas s'échapper par la **porte de sortie**.
