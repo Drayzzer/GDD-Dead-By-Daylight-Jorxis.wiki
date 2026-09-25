@@ -2,7 +2,7 @@ Le système de **quête** est secondaire, elle s'articule autour de **4 grands t
 
 ## Quêtes de la faille
 
-Ces quêtes accompagne le passe de la faille et restent actives pendant toute la durée soit **12 semaines**. 
+Ces quêtes accompagne le [Passe de la faille](https://github.com/Drayzzer/GDD-Dead-By-Daylight-Jorxis/wiki/Passe-de-la-faille) et restent actives pendant toute la durée soit **12 semaines**. 
 
 Chaque semaine, un nouvel ensemble de quêtes se débloque.
 
